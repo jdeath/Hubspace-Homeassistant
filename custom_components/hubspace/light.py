@@ -29,6 +29,30 @@ NIGHT_LIGHT_MODE = "night-light"
 # HA effect label — distinct from sequence effect names such as ``nightlight``.
 NIGHT_LIGHT_EFFECT = "Night Light Mode"
 
+# Some devices (e.g. Home Decorators Collection pre-lit trees) run their effects
+# on the device MCU and report them with an ``-mcu`` suffix, such as
+# ``steady-warm-white-mcu``. Show them without the suffix in Home Assistant
+# and add it back when setting the effect.
+MCU_EFFECT_SUFFIX = "-mcu"
+
+
+def pretty_effect(name: str | None) -> str | None:
+    """Return the Home Assistant name for an API effect."""
+    if name and name.endswith(MCU_EFFECT_SUFFIX):
+        return name.removesuffix(MCU_EFFECT_SUFFIX)
+    return name
+
+
+def raw_effect(resource: Light, name: str | None) -> str | None:
+    """Map a Home Assistant effect name back to the API effect."""
+    if not name or not resource.effect:
+        return name
+    for group in resource.effect.effects.values() or []:
+        for raw in group:
+            if raw == name or pretty_effect(raw) == name:
+                return raw
+    return name
+
 
 class HubspaceLight(HubspaceBaseEntity, LightEntity):
     """Representation of an Afero light."""
@@ -217,6 +241,7 @@ class HubspaceLight(HubspaceBaseEntity, LightEntity):
             color_mode = NIGHT_LIGHT_MODE
             effect = None
         elif effect:
+            effect = raw_effect(self.resource, effect)
             color_mode = "sequence"
         elif (
             temperature and self.resource.supports_color_temperature
@@ -267,7 +292,7 @@ def build_effect_list(resource: Light) -> list[str] | None:
         effects.append(NIGHT_LIGHT_EFFECT)
     if resource.effect:
         for group in resource.effect.effects.values() or []:
-            effects.extend(group)
+            effects.extend(pretty_effect(e) for e in group)
     return effects or None
 
 
@@ -282,7 +307,7 @@ def current_ha_effect(resource: Light, *, channel: str | None = None) -> str | N
         and resource.effect
         and resource.effect.effect
     ):
-        return resource.effect.effect
+        return pretty_effect(resource.effect.effect)
     return None
 
 
