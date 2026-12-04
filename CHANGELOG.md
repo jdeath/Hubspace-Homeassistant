@@ -4,14 +4,19 @@ All notable changes to the Hubspace Home Assistant integration are documented he
 Release notes on GitHub Releases are kept in sync for recent versions so HACS update
 notifications stay useful.
 
-## Unreleased
+## 8.5.0
 
-- Pin aioafero to git commit `ee9e9e5` on branch `feat/brightness-presets-281`
-  (dev build) to add brightness control for lights that only offer
-  Low/Medium/High presets, such as the Grand Duchess Christmas tree
+- Require aioafero 9.5.0.
+- Add brightness control for lights that only offer Low/Medium/High presets,
+  such as the Grand Duchess Christmas tree
   ([#281](https://github.com/jdeath/Hubspace-Homeassistant/issues/281)). The
   light now has a brightness slider that snaps to the nearest preset, and
   preset changes made in the Hubspace app show up in Home Assistant.
+- Fix setup hanging and then being cancelled when the first device poll fails
+  ([#275](https://github.com/jdeath/Hubspace-Homeassistant/issues/275)). A
+  device whose version info can't be fetched no longer blocks setup, retries
+  wait at most 30 seconds until the first poll succeeds, and the error behind
+  "Lost connection to the Afero IoT API" is now logged.
 
 ## 8.4.0
 
