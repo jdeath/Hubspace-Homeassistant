@@ -17,6 +17,12 @@ notifications stay useful.
   device whose version info can't be fetched no longer blocks setup, retries
   wait at most 30 seconds until the first poll succeeds, and the error behind
   "Lost connection to the Afero IoT API" is now logged.
+- Show effects for lights that run them on the device, such as pre-lit
+  Christmas trees, without the `-mcu` suffix (`steady-warm-white` instead of
+  `steady-warm-white-mcu`)
+  ([#279](https://github.com/jdeath/Hubspace-Homeassistant/pull/279)). Effect
+  names that include the suffix are still accepted, so existing automations
+  keep working. Thanks to [@acdown87](https://github.com/acdown87).
 
 ## 8.4.0
 
