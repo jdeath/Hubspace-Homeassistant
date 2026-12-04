@@ -4,6 +4,18 @@ All notable changes to the Hubspace Home Assistant integration are documented he
 Release notes on GitHub Releases are kept in sync for recent versions so HACS update
 notifications stay useful.
 
+## 8.5.1
+
+- Fix Bluetooth-only devices, such as Defiant keypad deadbolts, being merged
+  into one Home Assistant device
+  ([#285](https://github.com/jdeath/Hubspace-Homeassistant/issues/285)). They
+  report their Wi-Fi MAC address as `none`, which was registered as a shared
+  connection. Devices that are already merged are split on startup: the
+  merged device keeps the lock it is named after, and each other lock gets its
+  own device. Entity IDs are unchanged, but automations that use device
+  triggers, conditions or actions for a lock that moved to a new device need
+  to be pointed at the new device.
+
 ## 8.5.0
 
 - Require aioafero 9.5.0.

@@ -17,6 +17,86 @@ from .const import DOMAIN
 if TYPE_CHECKING:
     from .bridge import HubspaceBridge  # pragma: nocover
 
+_MAC_CONNECTION_TYPES = frozenset({dr.CONNECTION_NETWORK_MAC, dr.CONNECTION_BLUETOOTH})
+
+
+def is_valid_mac(value: str | None) -> bool:
+    """Return True if the value can identify a device's radio.
+
+    Bluetooth-only devices, such as Defiant keypad deadbolts, report their
+    ``wifi-mac-address`` as "none". Home Assistant matches devices on shared
+    connections, so registering it would merge every such device into one
+    entry (#285).
+    """
+    return bool(value) and value != "none"
+
+
+def get_connections(hs_device: Device) -> set[tuple[str, str]]:
+    """Build the device registry connections for a Hubspace device."""
+    connections = set()
+    if is_valid_mac(hs_device.device_information.wifi_mac):
+        connections.add(
+            (
+                dr.CONNECTION_NETWORK_MAC,
+                dr.format_mac(hs_device.device_information.wifi_mac),
+            )
+        )
+    if is_valid_mac(hs_device.device_information.ble_mac):
+        connections.add((dr.CONNECTION_BLUETOOTH, hs_device.device_information.ble_mac))
+    return connections
+
+
+@callback
+def repair_merged_devices(
+    dev_reg: dr.DeviceRegistry,
+    config_entry_id: str,
+    hs_devices: list[Device],
+) -> None:
+    """Undo merges caused by placeholder MAC connections.
+
+    A merged entry carries the identifiers of several Hubspace devices. Keep
+    the one whose name matches the entry (else the first), and drop the
+    others, along with the placeholder connections and the dropped devices' own
+    addresses, which would otherwise match them back to this entry. The next
+    registration then creates a separate entry for each dropped device, and
+    its entities move there when they are added. Entity IDs are tied to unique
+    IDs and are kept. Run before devices are registered.
+    """
+    by_id = {
+        hs_device.device_information.parent_id: hs_device for hs_device in hs_devices
+    }
+    for device in dr.async_entries_for_config_entry(dev_reg, config_entry_id):
+        bad_connections = {
+            conn
+            for conn in device.connections
+            if conn[0] in _MAC_CONNECTION_TYPES and not is_valid_mac(conn[1])
+        }
+        ours = sorted(
+            ident
+            for ident in device.identifiers
+            if ident[0] == DOMAIN and ident[1] in by_id
+        )
+        if not bad_connections and len(ours) <= 1:
+            continue
+        drop: set[tuple[str, str]] = set()
+        if len(ours) > 1:
+            keep = next(
+                (
+                    ident
+                    for ident in ours
+                    if by_id[ident[1]].device_information.name == device.name
+                ),
+                ours[0],
+            )
+            drop = set(ours) - {keep}
+            for ident in drop:
+                bad_connections |= get_connections(by_id[ident[1]])
+        dev_reg.async_update_device(
+            device.id,
+            new_identifiers=device.identifiers - drop,
+            new_connections=device.connections - bad_connections,
+        )
+
 
 def get_device_by_identifier(
     device_reg: dr.DeviceRegistry,
@@ -46,15 +126,6 @@ async def async_setup_devices(bridge: HubspaceBridge):
     @callback
     def add_device(hs_device: Device) -> dr.DeviceEntry:
         """Register a Hubspace device in device registry."""
-        connections = []
-        if hs_device.device_information.wifi_mac:
-            connections.append(
-                (dr.CONNECTION_NETWORK_MAC, hs_device.device_information.wifi_mac)
-            )
-        if hs_device.device_information.ble_mac:
-            connections.append(
-                (dr.CONNECTION_BLUETOOTH, hs_device.device_information.ble_mac)
-            )
         return dev_reg.async_get_or_create(
             config_entry_id=entry.entry_id,
             identifiers={(DOMAIN, hs_device.device_information.parent_id)},
@@ -62,7 +133,7 @@ async def async_setup_devices(bridge: HubspaceBridge):
             model=hs_device.device_information.model
             or hs_device.device_information.default_name,
             manufacturer=hs_device.device_information.manufacturer,
-            connections=connections,
+            connections=get_connections(hs_device),
             sw_version=hs_device.device_information.version_data.get(
                 "applicationVersionString"
             )
@@ -87,6 +158,8 @@ async def async_setup_devices(bridge: HubspaceBridge):
                 remove_device(hs_device.device_information.parent_id)
         elif evt_type == EventType.RESOURCE_ADDED:
             add_device(hs_device)
+
+    repair_merged_devices(dev_reg, entry.entry_id, list(dev_controller))
 
     # create/update all current devices found in controllers
     known_devices = [add_device(hs_device) for hs_device in dev_controller]
