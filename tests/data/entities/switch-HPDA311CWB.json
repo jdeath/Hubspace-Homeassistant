@@ -1,0 +1,58 @@
+{
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "light.friendly_device_0": {
+    "unique_id": "feb5d9db-0562-478b-aaa0-00c889f0a758",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "brightness": null,
+      "color_mode": null,
+      "friendly_name": "friendly-device-0",
+      "supported_color_modes": ["brightness"],
+      "supported_features": 0
+    }
+  },
+  "light.friendly_device_0_2": {
+    "unique_id": "e2739f39-8698-4eb2-9bc9-049030df3d08",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "brightness": null,
+      "color_mode": null,
+      "friendly_name": "friendly-device-0",
+      "supported_color_modes": ["brightness"],
+      "supported_features": 0
+    }
+  },
+  "sensor.friendly_device_0_wifi_rssi": {
+    "unique_id": "feb5d9db-0562-478b-aaa0-00c889f0a758.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-49",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "friendly-device-0 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  }
+}

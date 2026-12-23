@@ -1,0 +1,42 @@
+cloud b8e4fe3c-1342-4476-af6b-91d897ff94af available=false
+  humidifier.humid state: "on" -> "unavailable"
+cloud b8e4fe3c-1342-4476-af6b-91d897ff94af humidity|auto-target=30
+  humidifier.humid humidity: 60 -> 30
+cloud b8e4fe3c-1342-4476-af6b-91d897ff94af humidity|auto-target=80
+  humidifier.humid humidity: 60 -> 80
+cloud b8e4fe3c-1342-4476-af6b-91d897ff94af humidity|current=0
+  humidifier.humid current_humidity: 58 -> 0
+cloud b8e4fe3c-1342-4476-af6b-91d897ff94af humidity|current=100
+  humidifier.humid current_humidity: 58 -> 100
+cloud b8e4fe3c-1342-4476-af6b-91d897ff94af power="off"
+  humidifier.humid state: "on" -> "off"
+cloud b8e4fe3c-1342-4476-af6b-91d897ff94af mode|humidifier-mode="wellness"
+  humidifier.humid mode: "manual" -> "wellness"
+cloud b8e4fe3c-1342-4476-af6b-91d897ff94af mode|humidifier-mode="sleep"
+  humidifier.humid mode: "manual" -> "sleep"
+cloud b8e4fe3c-1342-4476-af6b-91d897ff94af mode|humidifier-mode="auto"
+  humidifier.humid mode: "manual" -> "auto"
+cloud b8e4fe3c-1342-4476-af6b-91d897ff94af mode|humidifier-mode="plant-care"
+  humidifier.humid mode: "manual" -> "plant-care"
+call humidifier.humid turn_on {}
+  nothing
+call humidifier.humid turn_off {}
+  sent put b8e4fe3c-1342-4476-af6b-91d897ff94af/state power="off"
+  humidifier.humid state: "on" -> "off"
+call humidifier.humid set_mode {"mode": "auto"}
+  sent put b8e4fe3c-1342-4476-af6b-91d897ff94af/state mode|humidifier-mode="auto"
+  humidifier.humid mode: "manual" -> "auto"
+call humidifier.humid set_mode {"mode": "manual"}
+  nothing
+call humidifier.humid set_mode {"mode": "plant-care"}
+  sent put b8e4fe3c-1342-4476-af6b-91d897ff94af/state mode|humidifier-mode="plant-care"
+  humidifier.humid mode: "manual" -> "plant-care"
+call humidifier.humid set_mode {"mode": "sleep"}
+  sent put b8e4fe3c-1342-4476-af6b-91d897ff94af/state mode|humidifier-mode="sleep"
+  humidifier.humid mode: "manual" -> "sleep"
+call humidifier.humid set_mode {"mode": "wellness"}
+  sent put b8e4fe3c-1342-4476-af6b-91d897ff94af/state mode|humidifier-mode="wellness"
+  humidifier.humid mode: "manual" -> "wellness"
+call humidifier.humid set_humidity {"humidity": 45}
+  sent put b8e4fe3c-1342-4476-af6b-91d897ff94af/state humidity|auto-target=45
+  humidifier.humid humidity: 60 -> 45

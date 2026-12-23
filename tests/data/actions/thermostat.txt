@@ -1,0 +1,55 @@
+cloud cc770a99-25da-4888-8a09-2a569da5be08 available=false
+  climate.home_heat state: "heat" -> "unavailable"
+cloud cc770a99-25da-4888-8a09-2a569da5be08 mode="off"
+  climate.home_heat state: "heat" -> "off"
+cloud cc770a99-25da-4888-8a09-2a569da5be08 mode="auto"
+  climate.home_heat max_temp: 32 -> 37
+  climate.home_heat state: "heat" -> "heat_cool"
+  climate.home_heat temperature: 18 -> null
+cloud cc770a99-25da-4888-8a09-2a569da5be08 mode="fan"
+  climate.home_heat state: "heat" -> "fan_only"
+cloud cc770a99-25da-4888-8a09-2a569da5be08 mode="cool"
+  climate.home_heat max_temp: 32 -> 37
+  climate.home_heat min_temp: 4 -> 10
+  climate.home_heat state: "heat" -> "cool"
+  climate.home_heat temperature: 18 -> 26.5
+cloud cc770a99-25da-4888-8a09-2a569da5be08 fan-mode="on"
+  climate.home_heat fan_mode: "auto" -> "on"
+cloud cc770a99-25da-4888-8a09-2a569da5be08 fan-mode="intermittent"
+  climate.home_heat fan_mode: "auto" -> "intermittent"
+cloud cc770a99-25da-4888-8a09-2a569da5be08 current-system-state="heating"
+  climate.home_heat hvac_action: "off" -> "heating"
+cloud cc770a99-25da-4888-8a09-2a569da5be08 current-system-state="cooling"
+  climate.home_heat hvac_action: "off" -> "cooling"
+cloud cc770a99-25da-4888-8a09-2a569da5be08 temperature|heating-target=4
+  climate.home_heat temperature: 18 -> 4
+cloud cc770a99-25da-4888-8a09-2a569da5be08 temperature|heating-target=32
+  climate.home_heat temperature: 18 -> 32
+cloud cc770a99-25da-4888-8a09-2a569da5be08 temperature|current-temp=0
+  climate.home_heat current_temperature: 18.3 -> 0
+cloud cc770a99-25da-4888-8a09-2a569da5be08 temperature|current-temp=37
+  climate.home_heat current_temperature: 18.3 -> 37
+call climate.home_heat set_hvac_mode {"hvac_mode": "fan_only"}
+  sent put cc770a99-25da-4888-8a09-2a569da5be08/state mode="fan"
+  climate.home_heat state: "heat" -> "fan_only"
+call climate.home_heat set_hvac_mode {"hvac_mode": "heat"}
+  nothing
+call climate.home_heat set_hvac_mode {"hvac_mode": "off"}
+  sent put cc770a99-25da-4888-8a09-2a569da5be08/state mode="off"
+  climate.home_heat state: "heat" -> "off"
+call climate.home_heat set_fan_mode {"fan_mode": "auto"}
+  sent put cc770a99-25da-4888-8a09-2a569da5be08/state mode="fan"
+  climate.home_heat state: "heat" -> "fan_only"
+call climate.home_heat set_fan_mode {"fan_mode": "intermittent"}
+  sent put cc770a99-25da-4888-8a09-2a569da5be08/state fan-mode="intermittent"
+  sent put cc770a99-25da-4888-8a09-2a569da5be08/state mode="fan"
+  climate.home_heat fan_mode: "auto" -> "intermittent"
+  climate.home_heat state: "heat" -> "fan_only"
+call climate.home_heat set_fan_mode {"fan_mode": "on"}
+  sent put cc770a99-25da-4888-8a09-2a569da5be08/state fan-mode="on"
+  sent put cc770a99-25da-4888-8a09-2a569da5be08/state mode="fan"
+  climate.home_heat fan_mode: "auto" -> "on"
+  climate.home_heat state: "heat" -> "fan_only"
+call climate.home_heat set_temperature {"temperature": 21}
+  sent put cc770a99-25da-4888-8a09-2a569da5be08/state temperature|heating-target=21.0
+  climate.home_heat temperature: 18 -> 21.0

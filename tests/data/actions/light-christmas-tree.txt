@@ -1,0 +1,62 @@
+cloud 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5 available=false
+  light.christmas_tree state: "on" -> "unavailable"
+cloud 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5 color-sequence|preset="slow-fade-mcu"
+  light.christmas_tree effect: "steady-warm-white" -> "slow-fade"
+cloud 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5 color-sequence|preset="demo-mcu"
+  light.christmas_tree effect: "steady-warm-white" -> "demo"
+cloud 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5 color-sequence|preset="slow-fade-warm-white-mcu"
+  light.christmas_tree effect: "steady-warm-white" -> "slow-fade-warm-white"
+cloud 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5 color-sequence|preset="steady-multi-mcu"
+  light.christmas_tree effect: "steady-warm-white" -> "steady-multi"
+cloud 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5 color-sequence|preset="slow-fade-multi-mcu"
+  light.christmas_tree effect: "steady-warm-white" -> "slow-fade-multi"
+cloud 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5 color-sequence|preset="twinkle-warm-white-mcu"
+  light.christmas_tree effect: "steady-warm-white" -> "twinkle-warm-white"
+cloud 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5 color-sequence|preset="slow-color-variable-mcu"
+  light.christmas_tree effect: "steady-warm-white" -> "slow-color-variable"
+cloud 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5 color-sequence|preset="slow-flip-mcu"
+  light.christmas_tree effect: "steady-warm-white" -> "slow-flip"
+cloud 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5 brightness-presets="medium"
+  light.christmas_tree brightness: 84 -> 168
+cloud 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5 brightness-presets="high"
+  light.christmas_tree brightness: 84 -> 255
+cloud 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5 power="off"
+  light.christmas_tree brightness: 84 -> null
+  light.christmas_tree color_mode: "brightness" -> null
+  light.christmas_tree effect: "steady-warm-white" -> null
+  light.christmas_tree state: "on" -> "off"
+call light.christmas_tree turn_on {}
+  nothing
+call light.christmas_tree turn_off {}
+  sent put 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5/state power="off"
+  light.christmas_tree brightness: 84 -> null
+  light.christmas_tree color_mode: "brightness" -> null
+  light.christmas_tree effect: "steady-warm-white" -> null
+  light.christmas_tree state: "on" -> "off"
+call light.christmas_tree turn_on {"brightness": 100}
+  sent put 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5/state brightness-presets="medium"
+  light.christmas_tree brightness: 84 -> 168
+call light.christmas_tree turn_on {"effect": "demo"}
+  sent put 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5/state color-sequence|preset="demo-mcu"
+  light.christmas_tree effect: "steady-warm-white" -> "demo"
+call light.christmas_tree turn_on {"effect": "fast-flip"}
+  sent put 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5/state color-sequence|preset="fast-flip-mcu"
+  light.christmas_tree effect: "steady-warm-white" -> "fast-flip"
+call light.christmas_tree turn_on {"effect": "slow-color-variable"}
+  sent put 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5/state color-sequence|preset="slow-color-variable-mcu"
+  light.christmas_tree effect: "steady-warm-white" -> "slow-color-variable"
+call light.christmas_tree turn_on {"effect": "slow-fade"}
+  sent put 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5/state color-sequence|preset="slow-fade-mcu"
+  light.christmas_tree effect: "steady-warm-white" -> "slow-fade"
+call light.christmas_tree turn_on {"effect": "slow-fade-multi"}
+  sent put 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5/state color-sequence|preset="slow-fade-multi-mcu"
+  light.christmas_tree effect: "steady-warm-white" -> "slow-fade-multi"
+call light.christmas_tree turn_on {"effect": "slow-fade-warm-white"}
+  sent put 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5/state color-sequence|preset="slow-fade-warm-white-mcu"
+  light.christmas_tree effect: "steady-warm-white" -> "slow-fade-warm-white"
+call light.christmas_tree turn_on {"effect": "slow-flip"}
+  sent put 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5/state color-sequence|preset="slow-flip-mcu"
+  light.christmas_tree effect: "steady-warm-white" -> "slow-flip"
+call light.christmas_tree turn_on {"effect": "steady-multi"}
+  sent put 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5/state color-sequence|preset="steady-multi-mcu"
+  light.christmas_tree effect: "steady-warm-white" -> "steady-multi"

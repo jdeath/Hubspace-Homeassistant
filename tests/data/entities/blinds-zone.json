@@ -1,0 +1,45 @@
+{
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "cover.office_blinds_office_blinds": {
+    "unique_id": "0f6c2326-d4db-483f-855a-13800b0a8291",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "open",
+    "attributes": {
+      "current_position": 100,
+      "device_class": "blind",
+      "friendly_name": "Office Blinds Office Blinds",
+      "is_closed": false,
+      "supported_features": 15
+    }
+  },
+  "sensor.office_blinds_wifi_rssi": {
+    "unique_id": "0f6c2326-d4db-483f-855a-13800b0a8291.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-39",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "Office Blinds wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  }
+}

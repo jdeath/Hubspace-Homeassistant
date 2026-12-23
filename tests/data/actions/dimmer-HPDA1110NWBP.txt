@@ -1,0 +1,19 @@
+cloud ebda9f3b-05bc-4764-a9f7-e2d52f707130 available=false
+  light.laundry_room state: "off" -> "unavailable"
+cloud ebda9f3b-05bc-4764-a9f7-e2d52f707130 power|gang-1="on"
+  light.laundry_room brightness: null -> 255
+  light.laundry_room color_mode: null -> "brightness"
+  light.laundry_room state: "off" -> "on"
+call light.laundry_room turn_on {}
+  sent put ebda9f3b-05bc-4764-a9f7-e2d52f707130/state power|gang-1="on"
+  light.laundry_room brightness: null -> 255
+  light.laundry_room color_mode: null -> "brightness"
+  light.laundry_room state: "off" -> "on"
+call light.laundry_room turn_off {}
+  nothing
+call light.laundry_room turn_on {"brightness": 100}
+  sent put ebda9f3b-05bc-4764-a9f7-e2d52f707130/state power|gang-1="on"
+  sent put ebda9f3b-05bc-4764-a9f7-e2d52f707130/state brightness|gang-1=39
+  light.laundry_room brightness: null -> 99
+  light.laundry_room color_mode: null -> "brightness"
+  light.laundry_room state: "off" -> "on"

@@ -1,0 +1,102 @@
+{
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "light.ceiling_light_color": {
+    "unique_id": "9b91d984-6212-4cb2-aa20-bef41a26b5af.color",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "brightness": 3,
+      "color_mode": "rgb",
+      "effect": null,
+      "effect_list": [
+        "chill",
+        "christmas",
+        "clarity",
+        "dinner-party",
+        "fade-3",
+        "fade-7",
+        "flash",
+        "focus",
+        "getting-ready",
+        "july-4th",
+        "jump-3",
+        "jump-7",
+        "moonlight",
+        "nightlight",
+        "rainbow",
+        "sleep",
+        "valentines-day",
+        "wake-up"
+      ],
+      "friendly_name": "Ceiling Light  color",
+      "hs_color": [20.0, 44.706],
+      "rgb_color": [204, 242, 255],
+      "supported_color_modes": ["rgb"],
+      "supported_features": 4,
+      "xy_color": [0.365, 0.368]
+    }
+  },
+  "light.ceiling_light_white": {
+    "unique_id": "9b91d984-6212-4cb2-aa20-bef41a26b5af.white",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "brightness": null,
+      "color_mode": null,
+      "color_temp_kelvin": null,
+      "friendly_name": "Ceiling Light  white",
+      "hs_color": null,
+      "max_color_temp_kelvin": 6500,
+      "min_color_temp_kelvin": 2700,
+      "rgb_color": null,
+      "supported_color_modes": ["color_temp"],
+      "supported_features": 0,
+      "xy_color": null
+    }
+  },
+  "number.ceiling_light_effect_speed": {
+    "unique_id": "9b91d984-6212-4cb2-aa20-bef41a26b5af.('speed', 'color-sequence')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "0",
+    "attributes": {
+      "friendly_name": "Ceiling Light  Effect Speed",
+      "max": 10,
+      "min": -10,
+      "mode": "auto",
+      "step": 1,
+      "unit_of_measurement": "speed"
+    }
+  },
+  "sensor.ceiling_light_wifi_rssi": {
+    "unique_id": "9b91d984-6212-4cb2-aa20-bef41a26b5af.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-37",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "Ceiling Light  wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  }
+}

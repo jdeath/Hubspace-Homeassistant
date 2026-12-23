@@ -1,0 +1,94 @@
+{
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "light.vanity_bar_light": {
+    "unique_id": "8cf78a6c-98cd-4226-b5ff-47f3caf951d9",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "brightness": null,
+      "color_mode": "onoff",
+      "color_temp_kelvin": null,
+      "effect": "Night Light Mode",
+      "effect_list": [
+        "Night Light Mode",
+        "chill",
+        "christmas",
+        "cinco-de-mayo-fade",
+        "clarity",
+        "dinner-party",
+        "diwali-fade",
+        "easter-fade",
+        "fade-3",
+        "fade-7",
+        "flash",
+        "focus",
+        "getting-ready",
+        "halloween-fade",
+        "hanukkah-fade",
+        "july-4th",
+        "jump-3",
+        "jump-7",
+        "moonlight",
+        "nightlight",
+        "rainbow",
+        "sleep",
+        "sound-to-sleep",
+        "st-patricks-day-fade",
+        "valentines-day",
+        "wake-up"
+      ],
+      "friendly_name": "Vanity Bar Light",
+      "hs_color": null,
+      "max_color_temp_kelvin": 6500,
+      "min_color_temp_kelvin": 2700,
+      "rgb_color": null,
+      "supported_color_modes": ["color_temp", "rgb"],
+      "supported_features": 4,
+      "xy_color": null
+    }
+  },
+  "number.vanity_bar_light_effect_speed": {
+    "unique_id": "8cf78a6c-98cd-4226-b5ff-47f3caf951d9.('speed', 'color-sequence')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "10",
+    "attributes": {
+      "friendly_name": "Vanity Bar Light Effect Speed",
+      "max": 10,
+      "min": -10,
+      "mode": "auto",
+      "step": 1,
+      "unit_of_measurement": "speed"
+    }
+  },
+  "sensor.vanity_bar_light_wifi_rssi": {
+    "unique_id": "8cf78a6c-98cd-4226-b5ff-47f3caf951d9.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-47",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "Vanity Bar Light wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  }
+}

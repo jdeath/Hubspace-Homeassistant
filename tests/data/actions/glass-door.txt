@@ -1,0 +1,9 @@
+cloud 89d12e53-2c38-46b3-af2a-ced1ccc04c39 available=false
+  switch.front_door_switch state: "off" -> "unavailable"
+cloud 89d12e53-2c38-46b3-af2a-ced1ccc04c39 power="on"
+  switch.front_door_switch state: "off" -> "on"
+call switch.front_door_switch turn_on {}
+  sent put 89d12e53-2c38-46b3-af2a-ced1ccc04c39/state power="on"
+  switch.front_door_switch state: "off" -> "on"
+call switch.front_door_switch turn_off {}
+  nothing

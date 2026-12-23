@@ -1,0 +1,81 @@
+{
+  "binary_sensor.home_heat_filter_replacement": {
+    "unique_id": "cc770a99-25da-4888-8a09-2a569da5be08.filter-replacement|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "problem",
+      "friendly_name": "Home heat Filter Replacement"
+    }
+  },
+  "binary_sensor.home_heat_maximum_temperature_exceeded": {
+    "unique_id": "cc770a99-25da-4888-8a09-2a569da5be08.max-temp-exceeded|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "problem",
+      "friendly_name": "Home heat Maximum Temperature Exceeded"
+    }
+  },
+  "binary_sensor.home_heat_minimum_temperature_exceeded": {
+    "unique_id": "cc770a99-25da-4888-8a09-2a569da5be08.min-temp-exceeded|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "problem",
+      "friendly_name": "Home heat Minimum Temperature Exceeded"
+    }
+  },
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "climate.home_heat": {
+    "unique_id": "cc770a99-25da-4888-8a09-2a569da5be08",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "heat",
+    "attributes": {
+      "current_temperature": 18.3,
+      "fan_mode": "auto",
+      "fan_modes": ["auto", "intermittent", "on"],
+      "friendly_name": "Home heat",
+      "hvac_action": "off",
+      "hvac_modes": ["fan_only", "heat", "off"],
+      "max_temp": 32,
+      "min_temp": 4,
+      "supported_features": 9,
+      "target_temp_step": 0.5,
+      "temperature": 18
+    }
+  },
+  "sensor.home_heat_wifi_rssi": {
+    "unique_id": "cc770a99-25da-4888-8a09-2a569da5be08.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-32",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "Home heat wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  }
+}

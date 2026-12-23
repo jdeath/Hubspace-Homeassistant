@@ -1,0 +1,37 @@
+cloud 5240e1d0-958e-4861-a9cd-d273943a0d64 available=false
+  humidifier.server_closet_dehumidifier state: "on" -> "unavailable"
+cloud 5240e1d0-958e-4861-a9cd-d273943a0d64 humidity|current=0
+  humidifier.server_closet_dehumidifier current_humidity: 48 -> 0
+cloud 5240e1d0-958e-4861-a9cd-d273943a0d64 humidity|current=100
+  humidifier.server_closet_dehumidifier current_humidity: 48 -> 100
+cloud 5240e1d0-958e-4861-a9cd-d273943a0d64 humidity|target=35
+  humidifier.server_closet_dehumidifier humidity: 40 -> 35
+cloud 5240e1d0-958e-4861-a9cd-d273943a0d64 humidity|target=85
+  humidifier.server_closet_dehumidifier humidity: 40 -> 85
+cloud 5240e1d0-958e-4861-a9cd-d273943a0d64 mode|dehumidifier-mode="comfort"
+  humidifier.server_closet_dehumidifier mode: "set" -> "comfort"
+cloud 5240e1d0-958e-4861-a9cd-d273943a0d64 mode|dehumidifier-mode="dryer"
+  humidifier.server_closet_dehumidifier mode: "set" -> "dryer"
+cloud 5240e1d0-958e-4861-a9cd-d273943a0d64 mode|dehumidifier-mode="continuous"
+  humidifier.server_closet_dehumidifier mode: "set" -> "continuous"
+cloud 5240e1d0-958e-4861-a9cd-d273943a0d64 power="off"
+  humidifier.server_closet_dehumidifier state: "on" -> "off"
+call humidifier.server_closet_dehumidifier turn_on {}
+  nothing
+call humidifier.server_closet_dehumidifier turn_off {}
+  sent put 5240e1d0-958e-4861-a9cd-d273943a0d64/state power="off"
+  humidifier.server_closet_dehumidifier state: "on" -> "off"
+call humidifier.server_closet_dehumidifier set_mode {"mode": "comfort"}
+  sent put 5240e1d0-958e-4861-a9cd-d273943a0d64/state mode|dehumidifier-mode="comfort"
+  humidifier.server_closet_dehumidifier mode: "set" -> "comfort"
+call humidifier.server_closet_dehumidifier set_mode {"mode": "continuous"}
+  sent put 5240e1d0-958e-4861-a9cd-d273943a0d64/state mode|dehumidifier-mode="continuous"
+  humidifier.server_closet_dehumidifier mode: "set" -> "continuous"
+call humidifier.server_closet_dehumidifier set_mode {"mode": "dryer"}
+  sent put 5240e1d0-958e-4861-a9cd-d273943a0d64/state mode|dehumidifier-mode="dryer"
+  humidifier.server_closet_dehumidifier mode: "set" -> "dryer"
+call humidifier.server_closet_dehumidifier set_mode {"mode": "set"}
+  nothing
+call humidifier.server_closet_dehumidifier set_humidity {"humidity": 45}
+  sent put 5240e1d0-958e-4861-a9cd-d273943a0d64/state humidity|target=45
+  humidifier.server_closet_dehumidifier humidity: 40 -> 45

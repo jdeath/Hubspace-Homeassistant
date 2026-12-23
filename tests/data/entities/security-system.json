@@ -1,0 +1,509 @@
+{
+  "alarm_control_panel.helms_deep": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "disarmed",
+    "attributes": {
+      "changed_by": null,
+      "code_arm_required": false,
+      "code_format": "number",
+      "friendly_name": "Helms Deep",
+      "supported_features": 11
+    }
+  },
+  "binary_sensor.helms_deep_running_on_battery": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.battery-powered|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Helms Deep Running on battery"
+    }
+  },
+  "binary_sensor.helms_deep_sensor_1_cover_open": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-1.tampered|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Helms Deep - Sensor 1 Cover Open"
+    }
+  },
+  "binary_sensor.helms_deep_sensor_1_triggered": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-1.triggered|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Helms Deep - Sensor 1 Triggered"
+    }
+  },
+  "binary_sensor.helms_deep_sensor_2_cover_open": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-2.tampered|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Helms Deep - Sensor 2 Cover Open"
+    }
+  },
+  "binary_sensor.helms_deep_sensor_2_triggered": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-2.triggered|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "friendly_name": "Helms Deep - Sensor 2 Triggered"
+    }
+  },
+  "binary_sensor.helms_deep_sensor_4_cover_open": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-4.tampered|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Helms Deep - Sensor 4 Cover Open"
+    }
+  },
+  "binary_sensor.helms_deep_sensor_4_triggered": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-4.triggered|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Helms Deep - Sensor 4 Triggered"
+    }
+  },
+  "binary_sensor.main_keypad_cover_open": {
+    "unique_id": "1f31be19-b9b9-4ca8-8a22-20d0015ec2dd.tamper-detection|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Main Keypad Cover Open"
+    }
+  },
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "number.helms_deep_arm_exit_delay_away": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.('arm-exit-delay', 'away')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "30",
+    "attributes": {
+      "friendly_name": "Helms Deep Arm Exit Delay Away",
+      "max": 300,
+      "min": 0,
+      "mode": "auto",
+      "step": 1,
+      "unit_of_measurement": "seconds"
+    }
+  },
+  "number.helms_deep_arm_exit_delay_home": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.('arm-exit-delay', 'stay')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "0",
+    "attributes": {
+      "friendly_name": "Helms Deep Arm Exit Delay Home",
+      "max": 300,
+      "min": 0,
+      "mode": "auto",
+      "step": 1,
+      "unit_of_measurement": "seconds"
+    }
+  },
+  "number.helms_deep_bypass_time": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.('temporary-bypass-time', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "60",
+    "attributes": {
+      "friendly_name": "Helms Deep Bypass Time",
+      "max": 300,
+      "min": 10,
+      "mode": "auto",
+      "step": 1,
+      "unit_of_measurement": "seconds"
+    }
+  },
+  "number.helms_deep_disarm_entry_delay": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.('disarm-entry-delay', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "60",
+    "attributes": {
+      "friendly_name": "Helms Deep Disarm Entry Delay",
+      "max": 300,
+      "min": 1,
+      "mode": "auto",
+      "step": 1,
+      "unit_of_measurement": "seconds"
+    }
+  },
+  "number.helms_deep_siren_timeout": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.('siren-alarm-timeout', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "180",
+    "attributes": {
+      "friendly_name": "Helms Deep Siren Timeout",
+      "max": 600,
+      "min": 0,
+      "mode": "auto",
+      "step": 30,
+      "unit_of_measurement": "seconds"
+    }
+  },
+  "select.helms_deep_alarm_noise": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.('song-id', 'alarm')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "preset-01",
+    "attributes": {
+      "friendly_name": "Helms Deep Alarm Noise",
+      "options": [
+        "preset-01",
+        "preset-02",
+        "preset-03",
+        "preset-04",
+        "preset-05",
+        "preset-06",
+        "preset-07",
+        "preset-08",
+        "preset-09",
+        "preset-10",
+        "preset-11",
+        "preset-12",
+        "preset-13"
+      ]
+    }
+  },
+  "select.helms_deep_alarm_volume": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.('volume', 'siren')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "volume-04",
+    "attributes": {
+      "friendly_name": "Helms Deep Alarm Volume",
+      "options": [
+        "volume-00",
+        "volume-01",
+        "volume-02",
+        "volume-03",
+        "volume-04"
+      ]
+    }
+  },
+  "select.helms_deep_chime_noise": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.('song-id', 'chime')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "preset-02",
+    "attributes": {
+      "friendly_name": "Helms Deep Chime Noise",
+      "options": [
+        "preset-01",
+        "preset-02",
+        "preset-03",
+        "preset-04",
+        "preset-05",
+        "preset-06",
+        "preset-07",
+        "preset-08",
+        "preset-09",
+        "preset-10",
+        "preset-11",
+        "preset-12",
+        "preset-13"
+      ]
+    }
+  },
+  "select.helms_deep_chime_volume": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.('volume', 'chime')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "volume-01",
+    "attributes": {
+      "friendly_name": "Helms Deep Chime Volume",
+      "options": [
+        "volume-00",
+        "volume-01",
+        "volume-02",
+        "volume-03",
+        "volume-04"
+      ]
+    }
+  },
+  "select.helms_deep_enable_temporary_bypass": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.('bypass-allowed', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "now-allowed",
+    "attributes": {
+      "friendly_name": "Helms Deep Enable Temporary Bypass",
+      "options": ["allowed", "now-allowed"]
+    }
+  },
+  "select.helms_deep_entry_delay_volume": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.('volume', 'entry-delay')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "volume-01",
+    "attributes": {
+      "friendly_name": "Helms Deep Entry Delay Volume",
+      "options": [
+        "volume-00",
+        "volume-01",
+        "volume-02",
+        "volume-03",
+        "volume-04"
+      ]
+    }
+  },
+  "select.helms_deep_exit_delay_volume_away": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.('volume', 'exit-delay-away')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "volume-01",
+    "attributes": {
+      "friendly_name": "Helms Deep Exit Delay Volume Away",
+      "options": [
+        "volume-00",
+        "volume-01",
+        "volume-02",
+        "volume-03",
+        "volume-04"
+      ]
+    }
+  },
+  "select.helms_deep_exit_delay_volume_home": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.('volume', 'exit-delay-stay')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "volume-01",
+    "attributes": {
+      "friendly_name": "Helms Deep Exit Delay Volume Home",
+      "options": [
+        "volume-00",
+        "volume-01",
+        "volume-02",
+        "volume-03",
+        "volume-04"
+      ]
+    }
+  },
+  "select.helms_deep_sensor_1_alarming_state": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-1.('triggerType', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Home/Away",
+    "attributes": {
+      "friendly_name": "Helms Deep - Sensor 1 Alarming State",
+      "options": ["Away", "Home", "Home/Away", "Off"]
+    }
+  },
+  "select.helms_deep_sensor_1_bypass": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-1.('bypassType', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Off",
+    "attributes": {
+      "friendly_name": "Helms Deep - Sensor 1 Bypass",
+      "options": ["Manual", "Off", "On"]
+    }
+  },
+  "select.helms_deep_sensor_1_chime": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-1.('chirpMode', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Off",
+    "attributes": {
+      "friendly_name": "Helms Deep - Sensor 1 Chime",
+      "options": ["Off", "On"]
+    }
+  },
+  "select.helms_deep_sensor_2_alarming_state": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-2.('triggerType', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Home/Away",
+    "attributes": {
+      "friendly_name": "Helms Deep - Sensor 2 Alarming State",
+      "options": ["Away", "Home", "Home/Away", "Off"]
+    }
+  },
+  "select.helms_deep_sensor_2_bypass": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-2.('bypassType', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Off",
+    "attributes": {
+      "friendly_name": "Helms Deep - Sensor 2 Bypass",
+      "options": ["Manual", "Off", "On"]
+    }
+  },
+  "select.helms_deep_sensor_2_chime": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-2.('chirpMode', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Off",
+    "attributes": {
+      "friendly_name": "Helms Deep - Sensor 2 Chime",
+      "options": ["Off", "On"]
+    }
+  },
+  "select.helms_deep_sensor_4_alarming_state": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-4.('triggerType', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Home/Away",
+    "attributes": {
+      "friendly_name": "Helms Deep - Sensor 4 Alarming State",
+      "options": ["Away", "Home", "Home/Away", "Off"]
+    }
+  },
+  "select.helms_deep_sensor_4_bypass": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-4.('bypassType', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Off",
+    "attributes": {
+      "friendly_name": "Helms Deep - Sensor 4 Bypass",
+      "options": ["Manual", "Off", "On"]
+    }
+  },
+  "select.helms_deep_sensor_4_chime": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-4.('chirpMode', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "On",
+    "attributes": {
+      "friendly_name": "Helms Deep - Sensor 4 Chime",
+      "options": ["Off", "On"]
+    }
+  },
+  "select.main_keypad_buzzer_volume": {
+    "unique_id": "1f31be19-b9b9-4ca8-8a22-20d0015ec2dd.('volume', 'buzzer-volume')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "volume-02",
+    "attributes": {
+      "friendly_name": "Main Keypad Buzzer Volume",
+      "options": [
+        "volume-00",
+        "volume-01",
+        "volume-02",
+        "volume-03",
+        "volume-04"
+      ]
+    }
+  },
+  "sensor.helms_deep_battery_level": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.battery-level",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "5",
+    "attributes": {
+      "device_class": "battery",
+      "friendly_name": "Helms Deep battery-level",
+      "state_class": "measurement",
+      "unit_of_measurement": "%"
+    }
+  },
+  "sensor.helms_deep_disarmed_by": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.disarmed-by",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "pin-1",
+    "attributes": {
+      "friendly_name": "Helms Deep disarmed-by"
+    }
+  },
+  "sensor.helms_deep_history_event": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.history-event",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "sensor-triggered",
+    "attributes": {
+      "friendly_name": "Helms Deep history-event"
+    }
+  },
+  "sensor.helms_deep_sensor_1_battery_level": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-1.battery-level",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "100",
+    "attributes": {
+      "device_class": "battery",
+      "friendly_name": "Helms Deep - Sensor 1 battery-level",
+      "state_class": "measurement",
+      "unit_of_measurement": "%"
+    }
+  },
+  "sensor.helms_deep_sensor_2_battery_level": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-2.battery-level",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "100",
+    "attributes": {
+      "device_class": "battery",
+      "friendly_name": "Helms Deep - Sensor 2 battery-level",
+      "state_class": "measurement",
+      "unit_of_measurement": "%"
+    }
+  },
+  "sensor.helms_deep_sensor_4_battery_level": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc-sensor-4.battery-level",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "100",
+    "attributes": {
+      "device_class": "battery",
+      "friendly_name": "Helms Deep - Sensor 4 battery-level",
+      "state_class": "measurement",
+      "unit_of_measurement": "%"
+    }
+  },
+  "sensor.helms_deep_wifi_rssi": {
+    "unique_id": "7f4e4c01-e799-45c5-9b1a-385433a78edc.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-34",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "Helms Deep wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  },
+  "sensor.main_keypad_battery_level": {
+    "unique_id": "1f31be19-b9b9-4ca8-8a22-20d0015ec2dd.battery-level",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "90",
+    "attributes": {
+      "device_class": "battery",
+      "friendly_name": "Main Keypad battery-level",
+      "state_class": "measurement",
+      "unit_of_measurement": "%"
+    }
+  }
+}

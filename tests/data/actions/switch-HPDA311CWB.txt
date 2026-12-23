@@ -1,0 +1,38 @@
+cloud feb5d9db-0562-478b-aaa0-00c889f0a758 available=false
+  light.friendly_device_0 state: "off" -> "unavailable"
+cloud feb5d9db-0562-478b-aaa0-00c889f0a758 power="on"
+  light.friendly_device_0 brightness: null -> 255
+  light.friendly_device_0 color_mode: null -> "brightness"
+  light.friendly_device_0 state: "off" -> "on"
+cloud e2739f39-8698-4eb2-9bc9-049030df3d08 available=false
+  light.friendly_device_0_2 state: "off" -> "unavailable"
+cloud e2739f39-8698-4eb2-9bc9-049030df3d08 power="on"
+  light.friendly_device_0_2 brightness: null -> 255
+  light.friendly_device_0_2 color_mode: null -> "brightness"
+  light.friendly_device_0_2 state: "off" -> "on"
+call light.friendly_device_0 turn_on {}
+  sent put feb5d9db-0562-478b-aaa0-00c889f0a758/state power="on"
+  light.friendly_device_0 brightness: null -> 255
+  light.friendly_device_0 color_mode: null -> "brightness"
+  light.friendly_device_0 state: "off" -> "on"
+call light.friendly_device_0 turn_off {}
+  nothing
+call light.friendly_device_0 turn_on {"brightness": 100}
+  sent put feb5d9db-0562-478b-aaa0-00c889f0a758/state power="on"
+  sent put feb5d9db-0562-478b-aaa0-00c889f0a758/state brightness=39
+  light.friendly_device_0 brightness: null -> 99
+  light.friendly_device_0 color_mode: null -> "brightness"
+  light.friendly_device_0 state: "off" -> "on"
+call light.friendly_device_0_2 turn_on {}
+  sent put e2739f39-8698-4eb2-9bc9-049030df3d08/state power="on"
+  light.friendly_device_0_2 brightness: null -> 255
+  light.friendly_device_0_2 color_mode: null -> "brightness"
+  light.friendly_device_0_2 state: "off" -> "on"
+call light.friendly_device_0_2 turn_off {}
+  nothing
+call light.friendly_device_0_2 turn_on {"brightness": 100}
+  sent put e2739f39-8698-4eb2-9bc9-049030df3d08/state power="on"
+  sent put e2739f39-8698-4eb2-9bc9-049030df3d08/state brightness=39
+  light.friendly_device_0_2 brightness: null -> 99
+  light.friendly_device_0_2 color_mode: null -> "brightness"
+  light.friendly_device_0_2 state: "off" -> "on"

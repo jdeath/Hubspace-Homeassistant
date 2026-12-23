@@ -1,0 +1,18 @@
+cloud 0f6c2326-d4db-483f-855a-13800b0a8291 available=false
+  cover.office_blinds_office_blinds state: "open" -> "unavailable"
+cloud 0f6c2326-d4db-483f-855a-13800b0a8291 blinds-open|blinds-open-1=0
+  cover.office_blinds_office_blinds current_position: 100 -> 0
+  cover.office_blinds_office_blinds is_closed: false -> true
+  cover.office_blinds_office_blinds state: "open" -> "closed"
+call cover.office_blinds_office_blinds open_cover {}
+  sent put 0f6c2326-d4db-483f-855a-13800b0a8291/state blinds-open|blinds-open-1=100
+call cover.office_blinds_office_blinds close_cover {}
+  sent put 0f6c2326-d4db-483f-855a-13800b0a8291/state blinds-open|blinds-open-1=0
+  cover.office_blinds_office_blinds current_position: 100 -> 0
+  cover.office_blinds_office_blinds is_closed: false -> true
+  cover.office_blinds_office_blinds state: "open" -> "closed"
+call cover.office_blinds_office_blinds stop_cover {}
+  sent put 0f6c2326-d4db-483f-855a-13800b0a8291/state stop-moving="stop"
+call cover.office_blinds_office_blinds set_cover_position {"position": 42}
+  sent put 0f6c2326-d4db-483f-855a-13800b0a8291/state blinds-open|blinds-open-1=50
+  cover.office_blinds_office_blinds current_position: 100 -> 50

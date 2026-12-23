@@ -1,0 +1,155 @@
+cloud 8cf78a6c-98cd-4226-b5ff-47f3caf951d9 available=false
+  light.vanity_bar_light state: "on" -> "unavailable"
+cloud 8cf78a6c-98cd-4226-b5ff-47f3caf951d9 color-mode="circadian-rhythm"
+  light.vanity_bar_light brightness: null -> 255
+  light.vanity_bar_light color_mode: "onoff" -> "rgb"
+  light.vanity_bar_light effect: "Night Light Mode" -> null
+  light.vanity_bar_light hs_color: null -> [100.0, 356.235]
+  light.vanity_bar_light rgb_color: null -> [0, 16, 255]
+  light.vanity_bar_light xy_color: null -> [0.298, 0.697]
+cloud 8cf78a6c-98cd-4226-b5ff-47f3caf951d9 color-mode="sequence"
+  light.vanity_bar_light brightness: null -> 255
+  light.vanity_bar_light color_mode: "onoff" -> "rgb"
+  light.vanity_bar_light effect: "Night Light Mode" -> "rainbow"
+  light.vanity_bar_light hs_color: null -> [100.0, 356.235]
+  light.vanity_bar_light rgb_color: null -> [0, 16, 255]
+  light.vanity_bar_light xy_color: null -> [0.298, 0.697]
+cloud 8cf78a6c-98cd-4226-b5ff-47f3caf951d9 color-mode="white"
+  light.vanity_bar_light brightness: null -> 255
+  light.vanity_bar_light color_mode: "onoff" -> "color_temp"
+  light.vanity_bar_light color_temp_kelvin: null -> 3500
+  light.vanity_bar_light effect: "Night Light Mode" -> null
+  light.vanity_bar_light hs_color: null -> [27.173, 44.774]
+  light.vanity_bar_light rgb_color: null -> [141, 193, 255]
+  light.vanity_bar_light xy_color: null -> [0.374, 0.453]
+cloud 8cf78a6c-98cd-4226-b5ff-47f3caf951d9 color-mode="color"
+  light.vanity_bar_light brightness: null -> 255
+  light.vanity_bar_light color_mode: "onoff" -> "rgb"
+  light.vanity_bar_light effect: "Night Light Mode" -> null
+  light.vanity_bar_light hs_color: null -> [100.0, 356.235]
+  light.vanity_bar_light rgb_color: null -> [0, 16, 255]
+  light.vanity_bar_light xy_color: null -> [0.298, 0.697]
+cloud 8cf78a6c-98cd-4226-b5ff-47f3caf951d9 power="off"
+  light.vanity_bar_light color_mode: "onoff" -> null
+  light.vanity_bar_light effect: "Night Light Mode" -> null
+  light.vanity_bar_light state: "on" -> "off"
+call light.vanity_bar_light turn_on {}
+  nothing
+call light.vanity_bar_light turn_off {}
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state power="off"
+  light.vanity_bar_light color_mode: "onoff" -> null
+  light.vanity_bar_light effect: "Night Light Mode" -> null
+  light.vanity_bar_light state: "on" -> "off"
+call light.vanity_bar_light turn_on {"brightness": 100}
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state brightness=39
+call light.vanity_bar_light turn_on {"color_temp_kelvin": 2700}
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-mode="white"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-temperature="2700"
+  light.vanity_bar_light brightness: null -> 255
+  light.vanity_bar_light color_mode: "onoff" -> "color_temp"
+  light.vanity_bar_light color_temp_kelvin: null -> 2700
+  light.vanity_bar_light effect: "Night Light Mode" -> null
+  light.vanity_bar_light hs_color: null -> [28.395, 65.723]
+  light.vanity_bar_light rgb_color: null -> [167, 255, 87]
+  light.vanity_bar_light xy_color: null -> [0.388, 0.525]
+call light.vanity_bar_light turn_on {"color_temp_kelvin": 6500}
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-mode="white"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-temperature="6500"
+  light.vanity_bar_light brightness: null -> 255
+  light.vanity_bar_light color_mode: "onoff" -> "color_temp"
+  light.vanity_bar_light color_temp_kelvin: null -> 6500
+  light.vanity_bar_light effect: "Night Light Mode" -> null
+  light.vanity_bar_light hs_color: null -> [1.944, 49.231]
+  light.vanity_bar_light rgb_color: null -> [250, 254, 255]
+  light.vanity_bar_light xy_color: null -> [0.326, 0.333]
+call light.vanity_bar_light turn_on {"rgb_color": [10, 20, 30]}
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-mode="color"
+  light.vanity_bar_light brightness: null -> 255
+  light.vanity_bar_light color_mode: "onoff" -> "rgb"
+  light.vanity_bar_light effect: "Night Light Mode" -> null
+  light.vanity_bar_light hs_color: null -> [210.0, 66.667]
+  light.vanity_bar_light rgb_color: null -> [10, 20, 30]
+  light.vanity_bar_light xy_color: null -> [0.211, 0.25]
+call light.vanity_bar_light turn_on {"rgb_color": [10, 20, 30], "brightness": 100}
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-mode="color"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state brightness=39
+  light.vanity_bar_light brightness: null -> 99
+  light.vanity_bar_light color_mode: "onoff" -> "rgb"
+  light.vanity_bar_light effect: "Night Light Mode" -> null
+  light.vanity_bar_light hs_color: null -> [210.0, 66.667]
+  light.vanity_bar_light rgb_color: null -> [10, 20, 30]
+  light.vanity_bar_light xy_color: null -> [0.211, 0.25]
+call light.vanity_bar_light turn_on {"effect": "Night Light Mode"}
+  nothing
+call light.vanity_bar_light turn_on {"effect": "chill"}
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-mode="sequence"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-sequence|preset="custom"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-sequence|custom="chill"
+  light.vanity_bar_light brightness: null -> 255
+  light.vanity_bar_light color_mode: "onoff" -> "rgb"
+  light.vanity_bar_light effect: "Night Light Mode" -> "chill"
+  light.vanity_bar_light hs_color: null -> [100.0, 356.235]
+  light.vanity_bar_light rgb_color: null -> [0, 16, 255]
+  light.vanity_bar_light xy_color: null -> [0.298, 0.697]
+call light.vanity_bar_light turn_on {"effect": "christmas"}
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-mode="sequence"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-sequence|preset="custom"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-sequence|custom="christmas"
+  light.vanity_bar_light brightness: null -> 255
+  light.vanity_bar_light color_mode: "onoff" -> "rgb"
+  light.vanity_bar_light effect: "Night Light Mode" -> "christmas"
+  light.vanity_bar_light hs_color: null -> [100.0, 356.235]
+  light.vanity_bar_light rgb_color: null -> [0, 16, 255]
+  light.vanity_bar_light xy_color: null -> [0.298, 0.697]
+call light.vanity_bar_light turn_on {"effect": "cinco-de-mayo-fade"}
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-mode="sequence"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-sequence|preset="custom"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-sequence|custom="cinco-de-mayo-fade"
+  light.vanity_bar_light brightness: null -> 255
+  light.vanity_bar_light color_mode: "onoff" -> "rgb"
+  light.vanity_bar_light effect: "Night Light Mode" -> "cinco-de-mayo-fade"
+  light.vanity_bar_light hs_color: null -> [100.0, 356.235]
+  light.vanity_bar_light rgb_color: null -> [0, 16, 255]
+  light.vanity_bar_light xy_color: null -> [0.298, 0.697]
+call light.vanity_bar_light turn_on {"effect": "clarity"}
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-mode="sequence"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-sequence|preset="custom"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-sequence|custom="clarity"
+  light.vanity_bar_light brightness: null -> 255
+  light.vanity_bar_light color_mode: "onoff" -> "rgb"
+  light.vanity_bar_light effect: "Night Light Mode" -> "clarity"
+  light.vanity_bar_light hs_color: null -> [100.0, 356.235]
+  light.vanity_bar_light rgb_color: null -> [0, 16, 255]
+  light.vanity_bar_light xy_color: null -> [0.298, 0.697]
+call light.vanity_bar_light turn_on {"effect": "dinner-party"}
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-mode="sequence"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-sequence|preset="custom"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-sequence|custom="dinner-party"
+  light.vanity_bar_light brightness: null -> 255
+  light.vanity_bar_light color_mode: "onoff" -> "rgb"
+  light.vanity_bar_light effect: "Night Light Mode" -> "dinner-party"
+  light.vanity_bar_light hs_color: null -> [100.0, 356.235]
+  light.vanity_bar_light rgb_color: null -> [0, 16, 255]
+  light.vanity_bar_light xy_color: null -> [0.298, 0.697]
+call light.vanity_bar_light turn_on {"effect": "diwali-fade"}
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-mode="sequence"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-sequence|preset="custom"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-sequence|custom="diwali-fade"
+  light.vanity_bar_light brightness: null -> 255
+  light.vanity_bar_light color_mode: "onoff" -> "rgb"
+  light.vanity_bar_light effect: "Night Light Mode" -> "diwali-fade"
+  light.vanity_bar_light hs_color: null -> [100.0, 356.235]
+  light.vanity_bar_light rgb_color: null -> [0, 16, 255]
+  light.vanity_bar_light xy_color: null -> [0.298, 0.697]
+call light.vanity_bar_light turn_on {"effect": "easter-fade"}
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-mode="sequence"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-sequence|preset="custom"
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state color-sequence|custom="easter-fade"
+  light.vanity_bar_light brightness: null -> 255
+  light.vanity_bar_light color_mode: "onoff" -> "rgb"
+  light.vanity_bar_light effect: "Night Light Mode" -> "easter-fade"
+  light.vanity_bar_light hs_color: null -> [100.0, 356.235]
+  light.vanity_bar_light rgb_color: null -> [0, 16, 255]
+  light.vanity_bar_light xy_color: null -> [0.298, 0.697]

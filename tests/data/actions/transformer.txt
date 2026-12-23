@@ -1,0 +1,25 @@
+cloud f9aa07e9-a4ce-46b4-b6bc-ad3bc070bc90 available=false
+  switch.friendly_device_6_zone_1 state: "off" -> "unavailable"
+  switch.friendly_device_6_zone_2 state: "on" -> "unavailable"
+  switch.friendly_device_6_zone_3 state: "off" -> "unavailable"
+cloud f9aa07e9-a4ce-46b4-b6bc-ad3bc070bc90 toggle|zone-2="off"
+  switch.friendly_device_6_zone_2 state: "on" -> "off"
+cloud f9aa07e9-a4ce-46b4-b6bc-ad3bc070bc90 toggle|zone-3="on"
+  switch.friendly_device_6_zone_3 state: "off" -> "on"
+cloud f9aa07e9-a4ce-46b4-b6bc-ad3bc070bc90 toggle|zone-1="on"
+  switch.friendly_device_6_zone_1 state: "off" -> "on"
+call switch.friendly_device_6_zone_1 turn_on {}
+  sent put f9aa07e9-a4ce-46b4-b6bc-ad3bc070bc90/state toggle|zone-1="on"
+  switch.friendly_device_6_zone_1 state: "off" -> "on"
+call switch.friendly_device_6_zone_1 turn_off {}
+  nothing
+call switch.friendly_device_6_zone_2 turn_on {}
+  nothing
+call switch.friendly_device_6_zone_2 turn_off {}
+  sent put f9aa07e9-a4ce-46b4-b6bc-ad3bc070bc90/state toggle|zone-2="off"
+  switch.friendly_device_6_zone_2 state: "on" -> "off"
+call switch.friendly_device_6_zone_3 turn_on {}
+  sent put f9aa07e9-a4ce-46b4-b6bc-ad3bc070bc90/state toggle|zone-3="on"
+  switch.friendly_device_6_zone_3 state: "off" -> "on"
+call switch.friendly_device_6_zone_3 turn_off {}
+  nothing

@@ -1,0 +1,119 @@
+cloud 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6 available=false
+  light.kitchen_counter_light_2_color state: "on" -> "unavailable"
+  light.kitchen_counter_light_2_white state: "on" -> "unavailable"
+cloud 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6 brightness|color=1
+  light.kitchen_counter_light_2_color brightness: 255 -> 3
+cloud 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6 brightness|white=1
+  light.kitchen_counter_light_2_white brightness: 255 -> 3
+cloud 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6 toggle|color="off"
+  light.kitchen_counter_light_2_color brightness: 255 -> null
+  light.kitchen_counter_light_2_color color_mode: "rgb" -> null
+  light.kitchen_counter_light_2_color hs_color: [100.0, 2.588] -> null
+  light.kitchen_counter_light_2_color rgb_color: [0, 11, 255] -> null
+  light.kitchen_counter_light_2_color state: "on" -> "off"
+  light.kitchen_counter_light_2_color xy_color: [0.301, 0.699] -> null
+cloud 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6 toggle|white="off"
+  light.kitchen_counter_light_2_white brightness: 255 -> null
+  light.kitchen_counter_light_2_white color_mode: "color_temp" -> null
+  light.kitchen_counter_light_2_white color_temp_kelvin: 2200 -> null
+  light.kitchen_counter_light_2_white hs_color: [29.797, 84.644] -> null
+  light.kitchen_counter_light_2_white rgb_color: [146, 255, 39] -> null
+  light.kitchen_counter_light_2_white state: "on" -> "off"
+  light.kitchen_counter_light_2_white xy_color: [0.388, 0.579] -> null
+cloud 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6 color-mode="sequence"
+  light.kitchen_counter_light_2_color effect: null -> "cinco-de-mayo-fade"
+cloud 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6 color-rgb={"color-rgb": {"r": 10, "g": 20, "b": 30}}
+  light.kitchen_counter_light_2_color hs_color: [100.0, 2.588] -> [210.0, 66.667]
+  light.kitchen_counter_light_2_color rgb_color: [0, 11, 255] -> [10, 20, 30]
+  light.kitchen_counter_light_2_color xy_color: [0.301, 0.699] -> [0.211, 0.25]
+cloud 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6 color-temperature=6500
+  light.kitchen_counter_light_2_white color_temp_kelvin: 2200 -> 6500
+  light.kitchen_counter_light_2_white hs_color: [29.797, 84.644] -> [1.944, 49.231]
+  light.kitchen_counter_light_2_white rgb_color: [146, 255, 39] -> [250, 254, 255]
+  light.kitchen_counter_light_2_white xy_color: [0.388, 0.579] -> [0.326, 0.333]
+call light.kitchen_counter_light_2_color turn_on {}
+  nothing
+call light.kitchen_counter_light_2_color turn_off {}
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state toggle|color="off"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-mode="white"
+  light.kitchen_counter_light_2_color brightness: 255 -> null
+  light.kitchen_counter_light_2_color color_mode: "rgb" -> null
+  light.kitchen_counter_light_2_color hs_color: [100.0, 2.588] -> null
+  light.kitchen_counter_light_2_color rgb_color: [0, 11, 255] -> null
+  light.kitchen_counter_light_2_color state: "on" -> "off"
+  light.kitchen_counter_light_2_color xy_color: [0.301, 0.699] -> null
+call light.kitchen_counter_light_2_color turn_on {"brightness": 100}
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state brightness|color=39
+  light.kitchen_counter_light_2_color brightness: 255 -> 99
+call light.kitchen_counter_light_2_color turn_on {"rgb_color": [10, 20, 30]}
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  light.kitchen_counter_light_2_color hs_color: [100.0, 2.588] -> [210.0, 66.667]
+  light.kitchen_counter_light_2_color rgb_color: [0, 11, 255] -> [10, 20, 30]
+  light.kitchen_counter_light_2_color xy_color: [0.301, 0.699] -> [0.211, 0.25]
+call light.kitchen_counter_light_2_color turn_on {"rgb_color": [10, 20, 30], "brightness": 100}
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state brightness|color=39
+  light.kitchen_counter_light_2_color brightness: 255 -> 99
+  light.kitchen_counter_light_2_color hs_color: [100.0, 2.588] -> [210.0, 66.667]
+  light.kitchen_counter_light_2_color rgb_color: [0, 11, 255] -> [10, 20, 30]
+  light.kitchen_counter_light_2_color xy_color: [0.301, 0.699] -> [0.211, 0.25]
+call light.kitchen_counter_light_2_color turn_on {"effect": "chill"}
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-mode="sequence"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-sequence|preset="custom"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-sequence|custom="chill"
+  light.kitchen_counter_light_2_color effect: null -> "chill"
+call light.kitchen_counter_light_2_color turn_on {"effect": "christmas"}
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-mode="sequence"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-sequence|preset="custom"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-sequence|custom="christmas"
+  light.kitchen_counter_light_2_color effect: null -> "christmas"
+call light.kitchen_counter_light_2_color turn_on {"effect": "cinco-de-mayo-fade"}
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-mode="sequence"
+  light.kitchen_counter_light_2_color effect: null -> "cinco-de-mayo-fade"
+call light.kitchen_counter_light_2_color turn_on {"effect": "clarity"}
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-mode="sequence"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-sequence|preset="custom"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-sequence|custom="clarity"
+  light.kitchen_counter_light_2_color effect: null -> "clarity"
+call light.kitchen_counter_light_2_color turn_on {"effect": "dinner-party"}
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-mode="sequence"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-sequence|preset="custom"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-sequence|custom="dinner-party"
+  light.kitchen_counter_light_2_color effect: null -> "dinner-party"
+call light.kitchen_counter_light_2_color turn_on {"effect": "diwali-fade"}
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-mode="sequence"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-sequence|preset="custom"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-sequence|custom="diwali-fade"
+  light.kitchen_counter_light_2_color effect: null -> "diwali-fade"
+call light.kitchen_counter_light_2_color turn_on {"effect": "easter-fade"}
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-mode="sequence"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-sequence|preset="custom"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-sequence|custom="easter-fade"
+  light.kitchen_counter_light_2_color effect: null -> "easter-fade"
+call light.kitchen_counter_light_2_color turn_on {"effect": "fade-3"}
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-mode="sequence"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-sequence|preset="fade-3"
+  light.kitchen_counter_light_2_color effect: null -> "fade-3"
+call light.kitchen_counter_light_2_white turn_on {}
+  nothing
+call light.kitchen_counter_light_2_white turn_off {}
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state toggle|white="off"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-mode="color"
+  light.kitchen_counter_light_2_white brightness: 255 -> null
+  light.kitchen_counter_light_2_white color_mode: "color_temp" -> null
+  light.kitchen_counter_light_2_white color_temp_kelvin: 2200 -> null
+  light.kitchen_counter_light_2_white hs_color: [29.797, 84.644] -> null
+  light.kitchen_counter_light_2_white rgb_color: [146, 255, 39] -> null
+  light.kitchen_counter_light_2_white state: "on" -> "off"
+  light.kitchen_counter_light_2_white xy_color: [0.388, 0.579] -> null
+call light.kitchen_counter_light_2_white turn_on {"brightness": 100}
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state brightness|white=39
+  light.kitchen_counter_light_2_white brightness: 255 -> 99
+call light.kitchen_counter_light_2_white turn_on {"color_temp_kelvin": 2200}
+  nothing
+call light.kitchen_counter_light_2_white turn_on {"color_temp_kelvin": 6500}
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-temperature="6500"
+  light.kitchen_counter_light_2_white color_temp_kelvin: 2200 -> 6500
+  light.kitchen_counter_light_2_white hs_color: [29.797, 84.644] -> [1.944, 49.231]
+  light.kitchen_counter_light_2_white rgb_color: [146, 255, 39] -> [250, 254, 255]
+  light.kitchen_counter_light_2_white xy_color: [0.388, 0.579] -> [0.326, 0.333]

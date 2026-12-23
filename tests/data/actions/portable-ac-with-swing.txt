@@ -1,0 +1,49 @@
+cloud c31e1854-87de-47a7-ac62-f1cefe3ecba4 available=false
+  climate.aircon state: "cool" -> "unavailable"
+  switch.aircon_switch state: "off" -> "unavailable"
+cloud c31e1854-87de-47a7-ac62-f1cefe3ecba4 temperature|cooling-target=16.0
+  climate.aircon temperature: 21.0 -> 16.0
+cloud c31e1854-87de-47a7-ac62-f1cefe3ecba4 temperature|cooling-target=31.0
+  climate.aircon temperature: 21.0 -> 31.0
+cloud c31e1854-87de-47a7-ac62-f1cefe3ecba4 mode="fan"
+  climate.aircon hvac_action: null -> "fan"
+  climate.aircon max_temp: 31.0 -> null
+  climate.aircon min_temp: 16.0 -> null
+  climate.aircon state: "cool" -> "fan_only"
+  climate.aircon temperature: 21.0 -> null
+cloud c31e1854-87de-47a7-ac62-f1cefe3ecba4 mode="dehumidify"
+  climate.aircon state: "cool" -> "dry"
+  climate.aircon temperature: 21.0 -> null
+cloud c31e1854-87de-47a7-ac62-f1cefe3ecba4 mode="heat"
+  climate.aircon state: "cool" -> "heat"
+  climate.aircon temperature: 21.0 -> 31.0
+cloud c31e1854-87de-47a7-ac62-f1cefe3ecba4 power="on"
+  switch.aircon_switch state: "off" -> "on"
+cloud c31e1854-87de-47a7-ac62-f1cefe3ecba4 temperature|current-temp=0.0
+  climate.aircon current_temperature: 21.0 -> 0.0
+cloud c31e1854-87de-47a7-ac62-f1cefe3ecba4 temperature|current-temp=50.0
+  climate.aircon current_temperature: 21.0 -> 50.0
+call climate.aircon set_hvac_mode {"hvac_mode": "cool"}
+  sent put c31e1854-87de-47a7-ac62-f1cefe3ecba4/state mode="cool"
+call climate.aircon set_hvac_mode {"hvac_mode": "dry"}
+  sent put c31e1854-87de-47a7-ac62-f1cefe3ecba4/state mode="dehumidify"
+  climate.aircon state: "cool" -> "dry"
+  climate.aircon temperature: 21.0 -> null
+call climate.aircon set_hvac_mode {"hvac_mode": "fan_only"}
+  sent put c31e1854-87de-47a7-ac62-f1cefe3ecba4/state mode="fan"
+  climate.aircon hvac_action: null -> "fan"
+  climate.aircon max_temp: 31.0 -> null
+  climate.aircon min_temp: 16.0 -> null
+  climate.aircon state: "cool" -> "fan_only"
+  climate.aircon temperature: 21.0 -> null
+call climate.aircon set_hvac_mode {"hvac_mode": "heat"}
+  sent put c31e1854-87de-47a7-ac62-f1cefe3ecba4/state mode="heat"
+  climate.aircon state: "cool" -> "heat"
+  climate.aircon temperature: 21.0 -> 31.0
+call climate.aircon set_temperature {"temperature": 21}
+  nothing
+call switch.aircon_switch turn_on {}
+  sent put c31e1854-87de-47a7-ac62-f1cefe3ecba4/state power="on"
+  switch.aircon_switch state: "off" -> "on"
+call switch.aircon_switch turn_off {}
+  nothing

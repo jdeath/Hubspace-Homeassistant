@@ -1,0 +1,48 @@
+cloud 67fc0e41-9e20-47b4-b015-cad08df65f7c available=false
+  climate.steve_ac state: "auto" -> "unavailable"
+  switch.steve_ac_switch state: "off" -> "unavailable"
+cloud 67fc0e41-9e20-47b4-b015-cad08df65f7c temperature|current-temp=-18.0
+  climate.steve_ac current_temperature: 82 -> -18.0
+cloud 67fc0e41-9e20-47b4-b015-cad08df65f7c temperature|current-temp=53.0
+  climate.steve_ac current_temperature: 82 -> 53.0
+cloud 67fc0e41-9e20-47b4-b015-cad08df65f7c temperature|cooling-target=16.0
+  climate.steve_ac temperature: 60 -> 16.0
+cloud 67fc0e41-9e20-47b4-b015-cad08df65f7c temperature|cooling-target=30.0
+  climate.steve_ac temperature: 60 -> 30.0
+cloud 67fc0e41-9e20-47b4-b015-cad08df65f7c mode="fan"
+  climate.steve_ac hvac_action: null -> "fan"
+  climate.steve_ac max_temp: 86 -> null
+  climate.steve_ac min_temp: 60 -> null
+  climate.steve_ac state: "auto" -> "fan_only"
+  climate.steve_ac temperature: 60 -> null
+cloud 67fc0e41-9e20-47b4-b015-cad08df65f7c mode="cool"
+  climate.steve_ac state: "auto" -> "cool"
+cloud 67fc0e41-9e20-47b4-b015-cad08df65f7c mode="dehumidify"
+  climate.steve_ac state: "auto" -> "dry"
+  climate.steve_ac temperature: 60 -> null
+cloud 67fc0e41-9e20-47b4-b015-cad08df65f7c power="on"
+  switch.steve_ac_switch state: "off" -> "on"
+call climate.steve_ac set_hvac_mode {"hvac_mode": "auto"}
+  sent put 67fc0e41-9e20-47b4-b015-cad08df65f7c/state mode="auto-cool"
+call climate.steve_ac set_hvac_mode {"hvac_mode": "cool"}
+  sent put 67fc0e41-9e20-47b4-b015-cad08df65f7c/state mode="cool"
+  climate.steve_ac state: "auto" -> "cool"
+call climate.steve_ac set_hvac_mode {"hvac_mode": "dry"}
+  sent put 67fc0e41-9e20-47b4-b015-cad08df65f7c/state mode="dehumidify"
+  climate.steve_ac state: "auto" -> "dry"
+  climate.steve_ac temperature: 60 -> null
+call climate.steve_ac set_hvac_mode {"hvac_mode": "fan_only"}
+  sent put 67fc0e41-9e20-47b4-b015-cad08df65f7c/state mode="fan"
+  climate.steve_ac hvac_action: null -> "fan"
+  climate.steve_ac max_temp: 86 -> null
+  climate.steve_ac min_temp: 60 -> null
+  climate.steve_ac state: "auto" -> "fan_only"
+  climate.steve_ac temperature: 60 -> null
+call climate.steve_ac set_temperature {"temperature": 70}
+  sent put 67fc0e41-9e20-47b4-b015-cad08df65f7c/state temperature|cooling-target=70.0
+  climate.steve_ac temperature: 60 -> 70.0
+call switch.steve_ac_switch turn_on {}
+  sent put 67fc0e41-9e20-47b4-b015-cad08df65f7c/state power="on"
+  switch.steve_ac_switch state: "off" -> "on"
+call switch.steve_ac_switch turn_off {}
+  nothing

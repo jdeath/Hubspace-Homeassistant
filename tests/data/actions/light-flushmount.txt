@@ -1,0 +1,133 @@
+cloud 9b91d984-6212-4cb2-aa20-bef41a26b5af available=false
+  light.ceiling_light_color state: "on" -> "unavailable"
+  light.ceiling_light_white state: "off" -> "unavailable"
+cloud 9b91d984-6212-4cb2-aa20-bef41a26b5af brightness|color=100
+  light.ceiling_light_color brightness: 3 -> 255
+cloud 9b91d984-6212-4cb2-aa20-bef41a26b5af toggle|color="off"
+  light.ceiling_light_color brightness: 3 -> null
+  light.ceiling_light_color color_mode: "rgb" -> null
+  light.ceiling_light_color hs_color: [20.0, 44.706] -> null
+  light.ceiling_light_color rgb_color: [204, 242, 255] -> null
+  light.ceiling_light_color state: "on" -> "off"
+  light.ceiling_light_color xy_color: [0.365, 0.368] -> null
+cloud 9b91d984-6212-4cb2-aa20-bef41a26b5af toggle|white="on"
+  light.ceiling_light_white brightness: null -> 255
+  light.ceiling_light_white color_mode: null -> "color_temp"
+  light.ceiling_light_white color_temp_kelvin: null -> 3000
+  light.ceiling_light_white hs_color: null -> [27.825, 56.895]
+  light.ceiling_light_white rgb_color: null -> [110, 177, 255]
+  light.ceiling_light_white state: "off" -> "on"
+  light.ceiling_light_white xy_color: null -> [0.383, 0.496]
+cloud 9b91d984-6212-4cb2-aa20-bef41a26b5af color-mode="sequence"
+  light.ceiling_light_color effect: null -> "sleep"
+cloud 9b91d984-6212-4cb2-aa20-bef41a26b5af color-rgb={"color-rgb": {"r": 10, "g": 20, "b": 30}}
+  light.ceiling_light_color hs_color: [20.0, 44.706] -> [210.0, 66.667]
+  light.ceiling_light_color rgb_color: [204, 242, 255] -> [10, 20, 30]
+  light.ceiling_light_color xy_color: [0.365, 0.368] -> [0.211, 0.25]
+call light.ceiling_light_color turn_on {}
+  nothing
+call light.ceiling_light_color turn_off {}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state toggle|color="off"
+  light.ceiling_light_color brightness: 3 -> null
+  light.ceiling_light_color color_mode: "rgb" -> null
+  light.ceiling_light_color hs_color: [20.0, 44.706] -> null
+  light.ceiling_light_color rgb_color: [204, 242, 255] -> null
+  light.ceiling_light_color state: "on" -> "off"
+  light.ceiling_light_color xy_color: [0.365, 0.368] -> null
+call light.ceiling_light_color turn_on {"brightness": 100}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state brightness|color=39
+  light.ceiling_light_color brightness: 3 -> 99
+call light.ceiling_light_color turn_on {"rgb_color": [10, 20, 30]}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  light.ceiling_light_color hs_color: [20.0, 44.706] -> [210.0, 66.667]
+  light.ceiling_light_color rgb_color: [204, 242, 255] -> [10, 20, 30]
+  light.ceiling_light_color xy_color: [0.365, 0.368] -> [0.211, 0.25]
+call light.ceiling_light_color turn_on {"rgb_color": [10, 20, 30], "brightness": 100}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state brightness|color=39
+  light.ceiling_light_color brightness: 3 -> 99
+  light.ceiling_light_color hs_color: [20.0, 44.706] -> [210.0, 66.667]
+  light.ceiling_light_color rgb_color: [204, 242, 255] -> [10, 20, 30]
+  light.ceiling_light_color xy_color: [0.365, 0.368] -> [0.211, 0.25]
+call light.ceiling_light_color turn_on {"effect": "chill"}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-mode="sequence"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-sequence|preset="custom"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-sequence|custom="chill"
+  light.ceiling_light_color effect: null -> "chill"
+call light.ceiling_light_color turn_on {"effect": "christmas"}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-mode="sequence"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-sequence|preset="custom"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-sequence|custom="christmas"
+  light.ceiling_light_color effect: null -> "christmas"
+call light.ceiling_light_color turn_on {"effect": "clarity"}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-mode="sequence"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-sequence|preset="custom"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-sequence|custom="clarity"
+  light.ceiling_light_color effect: null -> "clarity"
+call light.ceiling_light_color turn_on {"effect": "dinner-party"}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-mode="sequence"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-sequence|preset="custom"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-sequence|custom="dinner-party"
+  light.ceiling_light_color effect: null -> "dinner-party"
+call light.ceiling_light_color turn_on {"effect": "fade-3"}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-mode="sequence"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-sequence|preset="fade-3"
+  light.ceiling_light_color effect: null -> "fade-3"
+call light.ceiling_light_color turn_on {"effect": "fade-7"}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-mode="sequence"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-sequence|preset="fade-7"
+  light.ceiling_light_color effect: null -> "fade-7"
+call light.ceiling_light_color turn_on {"effect": "flash"}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-mode="sequence"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-sequence|preset="flash"
+  light.ceiling_light_color effect: null -> "flash"
+call light.ceiling_light_color turn_on {"effect": "focus"}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-mode="sequence"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-sequence|preset="custom"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-sequence|custom="focus"
+  light.ceiling_light_color effect: null -> "focus"
+call light.ceiling_light_white turn_on {}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state toggle|white="on"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-mode="mixed"
+  light.ceiling_light_white brightness: null -> 255
+  light.ceiling_light_white color_mode: null -> "color_temp"
+  light.ceiling_light_white color_temp_kelvin: null -> 3000
+  light.ceiling_light_white hs_color: null -> [27.825, 56.895]
+  light.ceiling_light_white rgb_color: null -> [110, 177, 255]
+  light.ceiling_light_white state: "off" -> "on"
+  light.ceiling_light_white xy_color: null -> [0.383, 0.496]
+call light.ceiling_light_white turn_off {}
+  nothing
+call light.ceiling_light_white turn_on {"brightness": 100}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state toggle|white="on"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-mode="mixed"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state brightness|white=39
+  light.ceiling_light_white brightness: null -> 99
+  light.ceiling_light_white color_mode: null -> "color_temp"
+  light.ceiling_light_white color_temp_kelvin: null -> 3000
+  light.ceiling_light_white hs_color: null -> [27.825, 56.895]
+  light.ceiling_light_white rgb_color: null -> [110, 177, 255]
+  light.ceiling_light_white state: "off" -> "on"
+  light.ceiling_light_white xy_color: null -> [0.383, 0.496]
+call light.ceiling_light_white turn_on {"color_temp_kelvin": 2700}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state toggle|white="on"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-mode="mixed"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-temperature="2700"
+  light.ceiling_light_white brightness: null -> 255
+  light.ceiling_light_white color_mode: null -> "color_temp"
+  light.ceiling_light_white color_temp_kelvin: null -> 2700
+  light.ceiling_light_white hs_color: null -> [28.395, 65.723]
+  light.ceiling_light_white rgb_color: null -> [167, 255, 87]
+  light.ceiling_light_white state: "off" -> "on"
+  light.ceiling_light_white xy_color: null -> [0.388, 0.525]
+call light.ceiling_light_white turn_on {"color_temp_kelvin": 6500}
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state toggle|white="on"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-mode="mixed"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-temperature="6500"
+  light.ceiling_light_white brightness: null -> 255
+  light.ceiling_light_white color_mode: null -> "color_temp"
+  light.ceiling_light_white color_temp_kelvin: null -> 6500
+  light.ceiling_light_white hs_color: null -> [1.944, 49.231]
+  light.ceiling_light_white rgb_color: null -> [250, 254, 255]
+  light.ceiling_light_white state: "off" -> "on"
+  light.ceiling_light_white xy_color: null -> [0.326, 0.333]

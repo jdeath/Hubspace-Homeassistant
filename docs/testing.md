@@ -54,6 +54,30 @@ Do these steps in order the first time you run tests on a machine.
 
 **Inspect CI matrix without running tests:** `python scripts/phcc_matrix.py --github-matrix`.
 
+## Entities for every device dump
+
+`tests/test_entities_e2e.py` sets up Home Assistant with every dump in
+`tests/device_dumps/` and compares all entities (ID, unique ID, state, attributes)
+with `tests/data/entities/`. It also checks that cloud updates reach each sensor,
+binary sensor, number and select, and that setting a number or select sends the
+right value to the cloud.
+
+After adding a dump, or changing entities on purpose, regenerate the files and
+review the diff. Every changed line is something users can see:
+
+```bash
+UPDATE_ENTITIES=1 uv run tox -e <pyXXX-haYYYYMM> -- tests/test_entities_e2e.py::test_entities
+```
+
+`tests/test_entity_actions_e2e.py` does the same for what the devices are for: lights,
+locks, fans, climate, covers, valves and so on. `tests/data/actions/` lists how they
+follow the cloud, what every action sends, and what changes after it. It also checks
+refused actions, a restart, and a device that leaves and returns. To regenerate:
+
+```bash
+UPDATE_ENTITIES=1 uv run tox -e <pyXXX-haYYYYMM> -- tests/test_entity_actions_e2e.py::test_actions
+```
+
 ## Overview
 
 Tests use [tox](https://tox.wiki/) with one environment per supported **Home Assistant release month**. Each environment installs:

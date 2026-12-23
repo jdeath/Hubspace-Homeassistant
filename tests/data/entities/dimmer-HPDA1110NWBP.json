@@ -1,0 +1,45 @@
+{
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "light.laundry_room": {
+    "unique_id": "ebda9f3b-05bc-4764-a9f7-e2d52f707130",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "brightness": null,
+      "color_mode": null,
+      "friendly_name": "Laundry Room",
+      "supported_color_modes": ["brightness"],
+      "supported_features": 0
+    }
+  },
+  "sensor.laundry_room_wifi_rssi": {
+    "unique_id": "ebda9f3b-05bc-4764-a9f7-e2d52f707130.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-66",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "Laundry Room wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  }
+}

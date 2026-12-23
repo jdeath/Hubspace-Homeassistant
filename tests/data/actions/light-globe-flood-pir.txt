@@ -1,0 +1,155 @@
+cloud c12e2c2c-c009-41bb-963f-d4f3a77d6928 available=false
+  light.motion_light state: "off" -> "unavailable"
+  switch.motion_light_light_sensor_enabled state: "on" -> "unavailable"
+  switch.motion_light_motion_detection_enabled state: "on" -> "unavailable"
+cloud c12e2c2c-c009-41bb-963f-d4f3a77d6928 toggle|light-sensor-enabled="off"
+  switch.motion_light_light_sensor_enabled state: "on" -> "off"
+cloud c12e2c2c-c009-41bb-963f-d4f3a77d6928 toggle|motion-detection-enabled="off"
+  switch.motion_light_motion_detection_enabled state: "on" -> "off"
+cloud c12e2c2c-c009-41bb-963f-d4f3a77d6928 power="on"
+  light.motion_light brightness: null -> 128
+  light.motion_light color_mode: null -> "white"
+  light.motion_light state: "off" -> "on"
+call light.motion_light turn_on {}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state power="on"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-mode="white"
+  light.motion_light brightness: null -> 128
+  light.motion_light color_mode: null -> "white"
+  light.motion_light state: "off" -> "on"
+call light.motion_light turn_off {}
+  nothing
+call light.motion_light turn_on {"brightness": 100}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state power="on"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-mode="white"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state brightness=39
+  light.motion_light brightness: null -> 99
+  light.motion_light color_mode: null -> "white"
+  light.motion_light state: "off" -> "on"
+call light.motion_light turn_on {"rgb_color": [10, 20, 30]}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state power="on"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-mode="color"
+  light.motion_light brightness: null -> 128
+  light.motion_light color_mode: null -> "rgb"
+  light.motion_light hs_color: null -> [210.0, 66.667]
+  light.motion_light rgb_color: null -> [10, 20, 30]
+  light.motion_light state: "off" -> "on"
+  light.motion_light xy_color: null -> [0.211, 0.25]
+call light.motion_light turn_on {"rgb_color": [10, 20, 30], "brightness": 100}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state power="on"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-mode="color"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state brightness=39
+  light.motion_light brightness: null -> 99
+  light.motion_light color_mode: null -> "rgb"
+  light.motion_light hs_color: null -> [210.0, 66.667]
+  light.motion_light rgb_color: null -> [10, 20, 30]
+  light.motion_light state: "off" -> "on"
+  light.motion_light xy_color: null -> [0.211, 0.25]
+call light.motion_light turn_on {"white": 100}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state power="on"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-mode="white"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state brightness=39
+  light.motion_light brightness: null -> 99
+  light.motion_light color_mode: null -> "white"
+  light.motion_light state: "off" -> "on"
+call light.motion_light turn_on {"effect": "christmas"}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state power="on"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-mode="sequence"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-sequence|preset="custom"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-sequence|custom="christmas"
+  light.motion_light brightness: null -> 128
+  light.motion_light color_mode: null -> "rgb"
+  light.motion_light effect: null -> "christmas"
+  light.motion_light hs_color: null -> [56.786, 87.843]
+  light.motion_light rgb_color: null -> [243, 255, 31]
+  light.motion_light state: "off" -> "on"
+  light.motion_light xy_color: null -> [0.456, 0.5]
+call light.motion_light turn_on {"effect": "fade-3"}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state power="on"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-mode="sequence"
+  light.motion_light brightness: null -> 128
+  light.motion_light color_mode: null -> "rgb"
+  light.motion_light effect: null -> "fade-3"
+  light.motion_light hs_color: null -> [56.786, 87.843]
+  light.motion_light rgb_color: null -> [243, 255, 31]
+  light.motion_light state: "off" -> "on"
+  light.motion_light xy_color: null -> [0.456, 0.5]
+call light.motion_light turn_on {"effect": "fade-7"}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state power="on"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-mode="sequence"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-sequence|preset="fade-7"
+  light.motion_light brightness: null -> 128
+  light.motion_light color_mode: null -> "rgb"
+  light.motion_light effect: null -> "fade-7"
+  light.motion_light hs_color: null -> [56.786, 87.843]
+  light.motion_light rgb_color: null -> [243, 255, 31]
+  light.motion_light state: "off" -> "on"
+  light.motion_light xy_color: null -> [0.456, 0.5]
+call light.motion_light turn_on {"effect": "flash"}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state power="on"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-mode="sequence"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-sequence|preset="flash"
+  light.motion_light brightness: null -> 128
+  light.motion_light color_mode: null -> "rgb"
+  light.motion_light effect: null -> "flash"
+  light.motion_light hs_color: null -> [56.786, 87.843]
+  light.motion_light rgb_color: null -> [243, 255, 31]
+  light.motion_light state: "off" -> "on"
+  light.motion_light xy_color: null -> [0.456, 0.5]
+call light.motion_light turn_on {"effect": "july-4th"}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state power="on"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-mode="sequence"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-sequence|preset="custom"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-sequence|custom="july-4th"
+  light.motion_light brightness: null -> 128
+  light.motion_light color_mode: null -> "rgb"
+  light.motion_light effect: null -> "july-4th"
+  light.motion_light hs_color: null -> [56.786, 87.843]
+  light.motion_light rgb_color: null -> [243, 255, 31]
+  light.motion_light state: "off" -> "on"
+  light.motion_light xy_color: null -> [0.456, 0.5]
+call light.motion_light turn_on {"effect": "jump-3"}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state power="on"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-mode="sequence"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-sequence|preset="jump-3"
+  light.motion_light brightness: null -> 128
+  light.motion_light color_mode: null -> "rgb"
+  light.motion_light effect: null -> "jump-3"
+  light.motion_light hs_color: null -> [56.786, 87.843]
+  light.motion_light rgb_color: null -> [243, 255, 31]
+  light.motion_light state: "off" -> "on"
+  light.motion_light xy_color: null -> [0.456, 0.5]
+call light.motion_light turn_on {"effect": "jump-7"}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state power="on"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-mode="sequence"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-sequence|preset="jump-7"
+  light.motion_light brightness: null -> 128
+  light.motion_light color_mode: null -> "rgb"
+  light.motion_light effect: null -> "jump-7"
+  light.motion_light hs_color: null -> [56.786, 87.843]
+  light.motion_light rgb_color: null -> [243, 255, 31]
+  light.motion_light state: "off" -> "on"
+  light.motion_light xy_color: null -> [0.456, 0.5]
+call light.motion_light turn_on {"effect": "rainbow"}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state power="on"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-mode="sequence"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-sequence|preset="custom"
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-sequence|custom="rainbow"
+  light.motion_light brightness: null -> 128
+  light.motion_light color_mode: null -> "rgb"
+  light.motion_light effect: null -> "rainbow"
+  light.motion_light hs_color: null -> [56.786, 87.843]
+  light.motion_light rgb_color: null -> [243, 255, 31]
+  light.motion_light state: "off" -> "on"
+  light.motion_light xy_color: null -> [0.456, 0.5]
+call switch.motion_light_light_sensor_enabled turn_on {}
+  nothing
+call switch.motion_light_light_sensor_enabled turn_off {}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state toggle|light-sensor-enabled="off"
+  switch.motion_light_light_sensor_enabled state: "on" -> "off"
+call switch.motion_light_motion_detection_enabled turn_on {}
+  nothing
+call switch.motion_light_motion_detection_enabled turn_off {}
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state toggle|motion-detection-enabled="off"
+  switch.motion_light_motion_detection_enabled state: "on" -> "off"

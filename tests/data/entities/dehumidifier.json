@@ -1,0 +1,119 @@
+{
+  "binary_sensor.server_closet_dehumidifier_check_filter": {
+    "unique_id": "5240e1d0-958e-4861-a9cd-d273943a0d64.error|check-filter",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "problem",
+      "friendly_name": "Server Closet Dehumidifier Check Filter"
+    }
+  },
+  "binary_sensor.server_closet_dehumidifier_eeprom_error": {
+    "unique_id": "5240e1d0-958e-4861-a9cd-d273943a0d64.error|eeprom",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "problem",
+      "friendly_name": "Server Closet Dehumidifier EEPROM Error"
+    }
+  },
+  "binary_sensor.server_closet_dehumidifier_evaporator_temperature_sensor_failed": {
+    "unique_id": "5240e1d0-958e-4861-a9cd-d273943a0d64.error|evaporator-temperature-sensor-failed",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "problem",
+      "friendly_name": "Server Closet Dehumidifier Evaporator Temperature Sensor Failed"
+    }
+  },
+  "binary_sensor.server_closet_dehumidifier_indoor_temperature_sensor_failed": {
+    "unique_id": "5240e1d0-958e-4861-a9cd-d273943a0d64.error|indoor-temperature-sensor-failed",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Server Closet Dehumidifier Indoor Temperature Sensor Failed"
+    }
+  },
+  "binary_sensor.server_closet_dehumidifier_water_tray_full": {
+    "unique_id": "5240e1d0-958e-4861-a9cd-d273943a0d64.error|water-tray-full",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "moisture",
+      "friendly_name": "Server Closet Dehumidifier Water Tray Full"
+    }
+  },
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "humidifier.server_closet_dehumidifier": {
+    "unique_id": "5240e1d0-958e-4861-a9cd-d273943a0d64",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "available_modes": ["comfort", "continuous", "dryer", "set"],
+      "current_humidity": 48,
+      "device_class": "dehumidifier",
+      "friendly_name": "Server Closet Dehumidifier",
+      "humidity": 40,
+      "max_humidity": 85,
+      "min_humidity": 35,
+      "mode": "set",
+      "supported_features": 1,
+      "target_humidity_step": 5
+    }
+  },
+  "select.server_closet_dehumidifier_fan_speed": {
+    "unique_id": "5240e1d0-958e-4861-a9cd-d273943a0d64.('fan-speed', 'dehumidifier-fan-speed')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "fan-speed-2-100",
+    "attributes": {
+      "friendly_name": "Server Closet Dehumidifier Fan Speed",
+      "options": ["fan-speed-2-050", "fan-speed-2-100"]
+    }
+  },
+  "select.server_closet_dehumidifier_pump": {
+    "unique_id": "5240e1d0-958e-4861-a9cd-d273943a0d64.('pump', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "friendly_name": "Server Closet Dehumidifier Pump",
+      "options": ["off", "on"]
+    }
+  },
+  "sensor.server_closet_dehumidifier_wifi_rssi": {
+    "unique_id": "5240e1d0-958e-4861-a9cd-d273943a0d64.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-70",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "Server Closet Dehumidifier wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  }
+}

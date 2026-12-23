@@ -1,0 +1,67 @@
+{
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "light.dining_room_light_1_main": {
+    "unique_id": "d3e61c24-eca8-4f29-86b2-a8eec1d97fed-light-main",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "brightness": 255,
+      "color_mode": "color_temp",
+      "color_temp_kelvin": 3000,
+      "friendly_name": "Dining Room Light 1 main",
+      "hs_color": [27.825, 56.895],
+      "max_color_temp_kelvin": 6500,
+      "min_color_temp_kelvin": 2700,
+      "rgb_color": [110, 177, 255],
+      "supported_color_modes": ["color_temp", "rgb"],
+      "supported_features": 0,
+      "xy_color": [0.383, 0.496]
+    }
+  },
+  "light.dining_room_light_1_trim": {
+    "unique_id": "d3e61c24-eca8-4f29-86b2-a8eec1d97fed-light-trim",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "brightness": null,
+      "color_mode": null,
+      "friendly_name": "Dining Room Light 1 trim",
+      "hs_color": null,
+      "rgb_color": null,
+      "supported_color_modes": ["rgb", "white"],
+      "supported_features": 0,
+      "xy_color": null
+    }
+  },
+  "sensor.dining_room_light_1_wifi_rssi": {
+    "unique_id": "d3e61c24-eca8-4f29-86b2-a8eec1d97fed.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-70",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "Dining Room Light 1 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  }
+}

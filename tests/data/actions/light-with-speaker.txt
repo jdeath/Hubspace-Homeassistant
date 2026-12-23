@@ -1,0 +1,168 @@
+cloud 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f available=false
+  light.office_bathroom_light state: "on" -> "unavailable"
+  switch.office_bathroom_light_speaker_power state: "off" -> "unavailable"
+cloud 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f power="off"
+  light.office_bathroom_light brightness: 76 -> null
+  light.office_bathroom_light color_mode: "color_temp" -> null
+  light.office_bathroom_light color_temp_kelvin: 2700 -> null
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> null
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> null
+  light.office_bathroom_light state: "on" -> "off"
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> null
+cloud 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f color-mode="sequence"
+  light.office_bathroom_light color_mode: "color_temp" -> "rgb"
+  light.office_bathroom_light color_temp_kelvin: 2700 -> null
+  light.office_bathroom_light effect: null -> "rainbow"
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> [307.423, 38.039]
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> [158, 243, 255]
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> [0.239, 0.371]
+cloud 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f color-mode="color"
+  light.office_bathroom_light color_mode: "color_temp" -> "rgb"
+  light.office_bathroom_light color_temp_kelvin: 2700 -> null
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> [307.423, 38.039]
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> [158, 243, 255]
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> [0.239, 0.371]
+cloud 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f color-mode="individual"
+  light.office_bathroom_light color_mode: "color_temp" -> "rgb"
+  light.office_bathroom_light color_temp_kelvin: 2700 -> null
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> [307.423, 38.039]
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> [158, 243, 255]
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> [0.239, 0.371]
+cloud 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f color-mode="night-light"
+  light.office_bathroom_light brightness: 76 -> null
+  light.office_bathroom_light color_mode: "color_temp" -> "onoff"
+  light.office_bathroom_light color_temp_kelvin: 2700 -> null
+  light.office_bathroom_light effect: null -> "Night Light Mode"
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> null
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> null
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> null
+cloud 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f color-temperature=6500
+  light.office_bathroom_light color_temp_kelvin: 2700 -> 6500
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> [1.944, 49.231]
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> [250, 254, 255]
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> [0.326, 0.333]
+cloud 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f toggle|speaker-power="on"
+  switch.office_bathroom_light_speaker_power state: "off" -> "on"
+cloud 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f brightness=1
+  light.office_bathroom_light brightness: 76 -> 3
+cloud 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f brightness=100
+  light.office_bathroom_light brightness: 76 -> 255
+call light.office_bathroom_light turn_on {}
+  nothing
+call light.office_bathroom_light turn_off {}
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state power="off"
+  light.office_bathroom_light brightness: 76 -> null
+  light.office_bathroom_light color_mode: "color_temp" -> null
+  light.office_bathroom_light color_temp_kelvin: 2700 -> null
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> null
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> null
+  light.office_bathroom_light state: "on" -> "off"
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> null
+call light.office_bathroom_light turn_on {"brightness": 100}
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state brightness=39
+  light.office_bathroom_light brightness: 76 -> 99
+call light.office_bathroom_light turn_on {"color_temp_kelvin": 2700}
+  nothing
+call light.office_bathroom_light turn_on {"color_temp_kelvin": 6500}
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-temperature="6500"
+  light.office_bathroom_light color_temp_kelvin: 2700 -> 6500
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> [1.944, 49.231]
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> [250, 254, 255]
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> [0.326, 0.333]
+call light.office_bathroom_light turn_on {"rgb_color": [10, 20, 30]}
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-mode="color"
+  light.office_bathroom_light color_mode: "color_temp" -> "rgb"
+  light.office_bathroom_light color_temp_kelvin: 2700 -> null
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> [210.0, 66.667]
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> [10, 20, 30]
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> [0.211, 0.25]
+call light.office_bathroom_light turn_on {"rgb_color": [10, 20, 30], "brightness": 100}
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-mode="color"
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state brightness=39
+  light.office_bathroom_light brightness: 76 -> 99
+  light.office_bathroom_light color_mode: "color_temp" -> "rgb"
+  light.office_bathroom_light color_temp_kelvin: 2700 -> null
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> [210.0, 66.667]
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> [10, 20, 30]
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> [0.211, 0.25]
+call light.office_bathroom_light turn_on {"effect": "Night Light Mode"}
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-mode="night-light"
+  light.office_bathroom_light brightness: 76 -> null
+  light.office_bathroom_light color_mode: "color_temp" -> "onoff"
+  light.office_bathroom_light color_temp_kelvin: 2700 -> null
+  light.office_bathroom_light effect: null -> "Night Light Mode"
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> null
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> null
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> null
+call light.office_bathroom_light turn_on {"effect": "blue-green"}
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-mode="sequence"
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-sequence|preset="blue-green"
+  light.office_bathroom_light color_mode: "color_temp" -> "rgb"
+  light.office_bathroom_light color_temp_kelvin: 2700 -> null
+  light.office_bathroom_light effect: null -> "blue-green"
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> [307.423, 38.039]
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> [158, 243, 255]
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> [0.239, 0.371]
+call light.office_bathroom_light turn_on {"effect": "christmas"}
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-mode="sequence"
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-sequence|preset="custom"
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-sequence|custom="christmas"
+  light.office_bathroom_light color_mode: "color_temp" -> "rgb"
+  light.office_bathroom_light color_temp_kelvin: 2700 -> null
+  light.office_bathroom_light effect: null -> "christmas"
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> [307.423, 38.039]
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> [158, 243, 255]
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> [0.239, 0.371]
+call light.office_bathroom_light turn_on {"effect": "fade-3"}
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-mode="sequence"
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-sequence|preset="fade-3"
+  light.office_bathroom_light color_mode: "color_temp" -> "rgb"
+  light.office_bathroom_light color_temp_kelvin: 2700 -> null
+  light.office_bathroom_light effect: null -> "fade-3"
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> [307.423, 38.039]
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> [158, 243, 255]
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> [0.239, 0.371]
+call light.office_bathroom_light turn_on {"effect": "fade-7"}
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-mode="sequence"
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-sequence|preset="fade-7"
+  light.office_bathroom_light color_mode: "color_temp" -> "rgb"
+  light.office_bathroom_light color_temp_kelvin: 2700 -> null
+  light.office_bathroom_light effect: null -> "fade-7"
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> [307.423, 38.039]
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> [158, 243, 255]
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> [0.239, 0.371]
+call light.office_bathroom_light turn_on {"effect": "flash"}
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-mode="sequence"
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-sequence|preset="flash"
+  light.office_bathroom_light color_mode: "color_temp" -> "rgb"
+  light.office_bathroom_light color_temp_kelvin: 2700 -> null
+  light.office_bathroom_light effect: null -> "flash"
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> [307.423, 38.039]
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> [158, 243, 255]
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> [0.239, 0.371]
+call light.office_bathroom_light turn_on {"effect": "green-red"}
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-mode="sequence"
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-sequence|preset="green-red"
+  light.office_bathroom_light color_mode: "color_temp" -> "rgb"
+  light.office_bathroom_light color_temp_kelvin: 2700 -> null
+  light.office_bathroom_light effect: null -> "green-red"
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> [307.423, 38.039]
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> [158, 243, 255]
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> [0.239, 0.371]
+call light.office_bathroom_light turn_on {"effect": "july-4th"}
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-mode="sequence"
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-sequence|preset="custom"
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state color-sequence|custom="july-4th"
+  light.office_bathroom_light color_mode: "color_temp" -> "rgb"
+  light.office_bathroom_light color_temp_kelvin: 2700 -> null
+  light.office_bathroom_light effect: null -> "july-4th"
+  light.office_bathroom_light hs_color: [28.395, 65.723] -> [307.423, 38.039]
+  light.office_bathroom_light rgb_color: [167, 255, 87] -> [158, 243, 255]
+  light.office_bathroom_light xy_color: [0.388, 0.525] -> [0.239, 0.371]
+call switch.office_bathroom_light_speaker_power turn_on {}
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state toggle|speaker-power="on"
+  switch.office_bathroom_light_speaker_power state: "off" -> "on"
+call switch.office_bathroom_light_speaker_power turn_off {}
+  nothing

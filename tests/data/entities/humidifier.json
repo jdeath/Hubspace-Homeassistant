@@ -1,0 +1,135 @@
+{
+  "binary_sensor.humid_filter_replacement_needed": {
+    "unique_id": "b8e4fe3c-1342-4476-af6b-91d897ff94af.error|humidifier-filter-replacement-needed",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "problem",
+      "friendly_name": "Humid Filter Replacement Needed"
+    }
+  },
+  "binary_sensor.humid_low_water": {
+    "unique_id": "b8e4fe3c-1342-4476-af6b-91d897ff94af.error|low-water-alert",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "problem",
+      "friendly_name": "Humid Low Water"
+    }
+  },
+  "binary_sensor.humid_tank_cleaning_needed": {
+    "unique_id": "b8e4fe3c-1342-4476-af6b-91d897ff94af.error|tank-cleaning-needed",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "problem",
+      "friendly_name": "Humid Tank Cleaning Needed"
+    }
+  },
+  "binary_sensor.humid_water_tank_lifted": {
+    "unique_id": "b8e4fe3c-1342-4476-af6b-91d897ff94af.error|water-tank-lifted",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "problem",
+      "friendly_name": "Humid Water Tank Lifted"
+    }
+  },
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "humidifier.humid": {
+    "unique_id": "b8e4fe3c-1342-4476-af6b-91d897ff94af",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "available_modes": ["auto", "manual", "plant-care", "sleep", "wellness"],
+      "current_humidity": 58,
+      "device_class": "humidifier",
+      "friendly_name": "Humid",
+      "humidity": 60,
+      "max_humidity": 80,
+      "min_humidity": 30,
+      "mode": "manual",
+      "supported_features": 1,
+      "target_humidity_step": 5
+    }
+  },
+  "select.humid_dark_mode": {
+    "unique_id": "b8e4fe3c-1342-4476-af6b-91d897ff94af.('dark-mode', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Humid Dark Mode",
+      "options": ["off", "on"]
+    }
+  },
+  "select.humid_mist_level": {
+    "unique_id": "b8e4fe3c-1342-4476-af6b-91d897ff94af.('atomization-level', 'humidifier')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "level-2",
+    "attributes": {
+      "friendly_name": "Humid Mist Level",
+      "options": ["level-1", "level-2", "level-3"]
+    }
+  },
+  "select.humid_plant_care_target": {
+    "unique_id": "b8e4fe3c-1342-4476-af6b-91d897ff94af.('humidity', 'plant-care-target')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "adaptables",
+    "attributes": {
+      "friendly_name": "Humid Plant Care Target",
+      "options": ["adaptables", "cacti-succulents", "sub-tropical", "tropical"]
+    }
+  },
+  "select.humid_wellness_target": {
+    "unique_id": "b8e4fe3c-1342-4476-af6b-91d897ff94af.('humidity', 'wellness-target')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "wellness-sleep",
+    "attributes": {
+      "friendly_name": "Humid Wellness Target",
+      "options": [
+        "cold-flu",
+        "congestion-cough",
+        "skin-hydration",
+        "wellness-sleep"
+      ]
+    }
+  },
+  "sensor.humid_wifi_rssi": {
+    "unique_id": "b8e4fe3c-1342-4476-af6b-91d897ff94af.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-37",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "Humid wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+cloud 698e8a63-e8cb-4335-ba6b-83ca69d378f2 available=false
+  lock.friendly_device_0 state: "locked" -> "unavailable"
+cloud 698e8a63-e8cb-4335-ba6b-83ca69d378f2 lock-control="unlocked"
+  lock.friendly_device_0 state: "locked" -> "open"
+cloud 698e8a63-e8cb-4335-ba6b-83ca69d378f2 lock-control="locking"
+  lock.friendly_device_0 state: "locked" -> "locking"
+cloud 698e8a63-e8cb-4335-ba6b-83ca69d378f2 lock-control="unlocking"
+  lock.friendly_device_0 state: "locked" -> "opening"
+cloud 6659e78e-bafc-410b-86af-2d77d97e72a4 available=false
+  lock.friendly_device_0_2 state: "locked" -> "unavailable"
+cloud 6659e78e-bafc-410b-86af-2d77d97e72a4 lock-control="unlocked"
+  lock.friendly_device_0_2 state: "locked" -> "open"
+cloud 6659e78e-bafc-410b-86af-2d77d97e72a4 lock-control="locking"
+  lock.friendly_device_0_2 state: "locked" -> "locking"
+cloud 6659e78e-bafc-410b-86af-2d77d97e72a4 lock-control="unlocking"
+  lock.friendly_device_0_2 state: "locked" -> "opening"
+call lock.friendly_device_0 lock {}
+  sent put 698e8a63-e8cb-4335-ba6b-83ca69d378f2/state lock-control="locking"
+  lock.friendly_device_0 state: "locked" -> "locking"
+call lock.friendly_device_0 unlock {}
+  sent put 698e8a63-e8cb-4335-ba6b-83ca69d378f2/state lock-control="unlocking"
+  lock.friendly_device_0 state: "locked" -> "opening"
+call lock.friendly_device_0_2 lock {}
+  sent put 6659e78e-bafc-410b-86af-2d77d97e72a4/state lock-control="locking"
+  lock.friendly_device_0_2 state: "locked" -> "locking"
+call lock.friendly_device_0_2 unlock {}
+  sent put 6659e78e-bafc-410b-86af-2d77d97e72a4/state lock-control="unlocking"
+  lock.friendly_device_0_2 state: "locked" -> "opening"

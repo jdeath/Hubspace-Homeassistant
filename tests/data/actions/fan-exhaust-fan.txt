@@ -1,0 +1,158 @@
+cloud 44620d02-8b62-49ce-afe8-1ea8f15e0ec5 available=false
+  switch.r3_closet_humidity_detection_enabled state: "off" -> "unavailable"
+  switch.r3_closet_humidity_sensor_led state: "off" -> "unavailable"
+  switch.r3_closet_motion_detection_enabled_exhaust_fan state: "on" -> "unavailable"
+  switch.r3_closet_motion_sensor_led state: "on" -> "unavailable"
+  switch.r3_closet_speaker_power state: "on" -> "unavailable"
+cloud 44620d02-8b62-49ce-afe8-1ea8f15e0ec5 toggle|humidity-sensor-led="on"
+  switch.r3_closet_humidity_sensor_led state: "off" -> "on"
+cloud 44620d02-8b62-49ce-afe8-1ea8f15e0ec5 toggle|motion-sensor-led="off"
+  switch.r3_closet_motion_sensor_led state: "on" -> "off"
+cloud 44620d02-8b62-49ce-afe8-1ea8f15e0ec5 toggle|humidity-detection-enabled="on"
+  switch.r3_closet_humidity_detection_enabled state: "off" -> "on"
+cloud 44620d02-8b62-49ce-afe8-1ea8f15e0ec5 toggle|speaker-power="off"
+  switch.r3_closet_speaker_power state: "on" -> "off"
+cloud 44620d02-8b62-49ce-afe8-1ea8f15e0ec5 toggle|motion-detection-enabled-exhaust-fan="off"
+  switch.r3_closet_motion_detection_enabled_exhaust_fan state: "on" -> "off"
+cloud 239cad23-b667-49a3-b11a-a077beb50e80 available=false
+  fan.r3_closet state: "off" -> "unavailable"
+cloud 239cad23-b667-49a3-b11a-a077beb50e80 power|fan-power="on"
+  fan.r3_closet state: "off" -> "on"
+cloud 239cad23-b667-49a3-b11a-a077beb50e80 fan-speed|exhaust-fan-speed="fan-speed-2-050"
+  fan.r3_closet percentage: 100 -> 50
+cloud c6627fad-38a3-4643-928c-bb03c801f717 available=false
+  light.r3_closet state: "on" -> "unavailable"
+cloud c6627fad-38a3-4643-928c-bb03c801f717 brightness=1
+  light.r3_closet brightness: 128 -> 3
+cloud c6627fad-38a3-4643-928c-bb03c801f717 brightness=100
+  light.r3_closet brightness: 128 -> 255
+cloud c6627fad-38a3-4643-928c-bb03c801f717 color-mode="night-light"
+  light.r3_closet brightness: 128 -> null
+  light.r3_closet color_mode: "color_temp" -> "onoff"
+  light.r3_closet color_temp_kelvin: 3500 -> null
+  light.r3_closet effect: null -> "Night Light Mode"
+  light.r3_closet hs_color: [27.173, 44.774] -> null
+  light.r3_closet rgb_color: [141, 193, 255] -> null
+  light.r3_closet xy_color: [0.374, 0.453] -> null
+cloud c6627fad-38a3-4643-928c-bb03c801f717 color-mode="color"
+  light.r3_closet color_mode: "color_temp" -> "rgb"
+  light.r3_closet color_temp_kelvin: 3500 -> null
+  light.r3_closet hs_color: [27.173, 44.774] -> [0.0, 100.0]
+  light.r3_closet rgb_color: [141, 193, 255] -> [0, 0, 255]
+  light.r3_closet xy_color: [0.374, 0.453] -> [0.299, 0.701]
+cloud c6627fad-38a3-4643-928c-bb03c801f717 power|light-power="off"
+  light.r3_closet brightness: 128 -> null
+  light.r3_closet color_mode: "color_temp" -> null
+  light.r3_closet color_temp_kelvin: 3500 -> null
+  light.r3_closet hs_color: [27.173, 44.774] -> null
+  light.r3_closet rgb_color: [141, 193, 255] -> null
+  light.r3_closet state: "on" -> "off"
+  light.r3_closet xy_color: [0.374, 0.453] -> null
+cloud c6627fad-38a3-4643-928c-bb03c801f717 color-temperature=2700
+  light.r3_closet color_temp_kelvin: 3500 -> 2700
+  light.r3_closet hs_color: [27.173, 44.774] -> [28.395, 65.723]
+  light.r3_closet rgb_color: [141, 193, 255] -> [167, 255, 87]
+  light.r3_closet xy_color: [0.374, 0.453] -> [0.388, 0.525]
+cloud c6627fad-38a3-4643-928c-bb03c801f717 color-temperature=6500
+  light.r3_closet color_temp_kelvin: 3500 -> 6500
+  light.r3_closet hs_color: [27.173, 44.774] -> [1.944, 49.231]
+  light.r3_closet rgb_color: [141, 193, 255] -> [250, 254, 255]
+  light.r3_closet xy_color: [0.374, 0.453] -> [0.326, 0.333]
+call fan.r3_closet turn_on {}
+  sent put 239cad23-b667-49a3-b11a-a077beb50e80/state power|fan-power="on"
+  fan.r3_closet state: "off" -> "on"
+call fan.r3_closet turn_off {}
+  nothing
+call fan.r3_closet set_percentage {"percentage": 0}
+  nothing
+call fan.r3_closet set_percentage {"percentage": 34}
+  sent put 239cad23-b667-49a3-b11a-a077beb50e80/state power|fan-power="on"
+  sent put 239cad23-b667-49a3-b11a-a077beb50e80/state fan-speed|exhaust-fan-speed="fan-speed-2-050"
+  fan.r3_closet percentage: 100 -> 50
+  fan.r3_closet state: "off" -> "on"
+call fan.r3_closet set_percentage {"percentage": 100}
+  sent put 239cad23-b667-49a3-b11a-a077beb50e80/state power|fan-power="on"
+  fan.r3_closet state: "off" -> "on"
+call fan.r3_closet turn_on {"percentage": 50}
+  sent put 239cad23-b667-49a3-b11a-a077beb50e80/state power|fan-power="on"
+  sent put 239cad23-b667-49a3-b11a-a077beb50e80/state fan-speed|exhaust-fan-speed="fan-speed-2-050"
+  fan.r3_closet percentage: 100 -> 50
+  fan.r3_closet state: "off" -> "on"
+call light.r3_closet turn_on {}
+  nothing
+call light.r3_closet turn_off {}
+  sent put c6627fad-38a3-4643-928c-bb03c801f717/state power|light-power="off"
+  light.r3_closet brightness: 128 -> null
+  light.r3_closet color_mode: "color_temp" -> null
+  light.r3_closet color_temp_kelvin: 3500 -> null
+  light.r3_closet hs_color: [27.173, 44.774] -> null
+  light.r3_closet rgb_color: [141, 193, 255] -> null
+  light.r3_closet state: "on" -> "off"
+  light.r3_closet xy_color: [0.374, 0.453] -> null
+call light.r3_closet turn_on {"brightness": 100}
+  sent put c6627fad-38a3-4643-928c-bb03c801f717/state brightness=39
+  light.r3_closet brightness: 128 -> 99
+call light.r3_closet turn_on {"color_temp_kelvin": 2700}
+  sent put c6627fad-38a3-4643-928c-bb03c801f717/state color-temperature="2700"
+  light.r3_closet color_temp_kelvin: 3500 -> 2700
+  light.r3_closet hs_color: [27.173, 44.774] -> [28.395, 65.723]
+  light.r3_closet rgb_color: [141, 193, 255] -> [167, 255, 87]
+  light.r3_closet xy_color: [0.374, 0.453] -> [0.388, 0.525]
+call light.r3_closet turn_on {"color_temp_kelvin": 6500}
+  sent put c6627fad-38a3-4643-928c-bb03c801f717/state color-temperature="6500"
+  light.r3_closet color_temp_kelvin: 3500 -> 6500
+  light.r3_closet hs_color: [27.173, 44.774] -> [1.944, 49.231]
+  light.r3_closet rgb_color: [141, 193, 255] -> [250, 254, 255]
+  light.r3_closet xy_color: [0.374, 0.453] -> [0.326, 0.333]
+call light.r3_closet turn_on {"rgb_color": [10, 20, 30]}
+  sent put c6627fad-38a3-4643-928c-bb03c801f717/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put c6627fad-38a3-4643-928c-bb03c801f717/state color-mode="color"
+  light.r3_closet color_mode: "color_temp" -> "rgb"
+  light.r3_closet color_temp_kelvin: 3500 -> null
+  light.r3_closet hs_color: [27.173, 44.774] -> [210.0, 66.667]
+  light.r3_closet rgb_color: [141, 193, 255] -> [10, 20, 30]
+  light.r3_closet xy_color: [0.374, 0.453] -> [0.211, 0.25]
+call light.r3_closet turn_on {"rgb_color": [10, 20, 30], "brightness": 100}
+  sent put c6627fad-38a3-4643-928c-bb03c801f717/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put c6627fad-38a3-4643-928c-bb03c801f717/state color-mode="color"
+  sent put c6627fad-38a3-4643-928c-bb03c801f717/state brightness=39
+  light.r3_closet brightness: 128 -> 99
+  light.r3_closet color_mode: "color_temp" -> "rgb"
+  light.r3_closet color_temp_kelvin: 3500 -> null
+  light.r3_closet hs_color: [27.173, 44.774] -> [210.0, 66.667]
+  light.r3_closet rgb_color: [141, 193, 255] -> [10, 20, 30]
+  light.r3_closet xy_color: [0.374, 0.453] -> [0.211, 0.25]
+call light.r3_closet turn_on {"effect": "Night Light Mode"}
+  sent put c6627fad-38a3-4643-928c-bb03c801f717/state color-mode="night-light"
+  light.r3_closet brightness: 128 -> null
+  light.r3_closet color_mode: "color_temp" -> "onoff"
+  light.r3_closet color_temp_kelvin: 3500 -> null
+  light.r3_closet effect: null -> "Night Light Mode"
+  light.r3_closet hs_color: [27.173, 44.774] -> null
+  light.r3_closet rgb_color: [141, 193, 255] -> null
+  light.r3_closet xy_color: [0.374, 0.453] -> null
+call switch.r3_closet_humidity_detection_enabled turn_on {}
+  sent put 44620d02-8b62-49ce-afe8-1ea8f15e0ec5/state toggle|humidity-detection-enabled="on"
+  switch.r3_closet_humidity_detection_enabled state: "off" -> "on"
+call switch.r3_closet_humidity_detection_enabled turn_off {}
+  nothing
+call switch.r3_closet_humidity_sensor_led turn_on {}
+  sent put 44620d02-8b62-49ce-afe8-1ea8f15e0ec5/state toggle|humidity-sensor-led="on"
+  switch.r3_closet_humidity_sensor_led state: "off" -> "on"
+call switch.r3_closet_humidity_sensor_led turn_off {}
+  nothing
+call switch.r3_closet_motion_detection_enabled_exhaust_fan turn_on {}
+  nothing
+call switch.r3_closet_motion_detection_enabled_exhaust_fan turn_off {}
+  sent put 44620d02-8b62-49ce-afe8-1ea8f15e0ec5/state toggle|motion-detection-enabled-exhaust-fan="off"
+  switch.r3_closet_motion_detection_enabled_exhaust_fan state: "on" -> "off"
+call switch.r3_closet_motion_sensor_led turn_on {}
+  nothing
+call switch.r3_closet_motion_sensor_led turn_off {}
+  sent put 44620d02-8b62-49ce-afe8-1ea8f15e0ec5/state toggle|motion-sensor-led="off"
+  switch.r3_closet_motion_sensor_led state: "on" -> "off"
+call switch.r3_closet_speaker_power turn_on {}
+  nothing
+call switch.r3_closet_speaker_power turn_off {}
+  sent put 44620d02-8b62-49ce-afe8-1ea8f15e0ec5/state toggle|speaker-power="off"
+  switch.r3_closet_speaker_power state: "on" -> "off"

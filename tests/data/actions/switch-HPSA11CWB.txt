@@ -1,0 +1,9 @@
+cloud e7828752-34ee-492e-a44a-5a6b8c9dce60 available=false
+  switch.basement_furnace_switch state: "off" -> "unavailable"
+cloud e7828752-34ee-492e-a44a-5a6b8c9dce60 power="on"
+  switch.basement_furnace_switch state: "off" -> "on"
+call switch.basement_furnace_switch turn_on {}
+  sent put e7828752-34ee-492e-a44a-5a6b8c9dce60/state power="on"
+  switch.basement_furnace_switch state: "off" -> "on"
+call switch.basement_furnace_switch turn_off {}
+  nothing

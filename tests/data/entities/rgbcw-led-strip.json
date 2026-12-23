@@ -1,0 +1,109 @@
+{
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "light.kitchen_counter_light_2_color": {
+    "unique_id": "6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6.color",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "brightness": 255,
+      "color_mode": "rgb",
+      "effect": null,
+      "effect_list": [
+        "chill",
+        "christmas",
+        "cinco-de-mayo-fade",
+        "clarity",
+        "dinner-party",
+        "diwali-fade",
+        "easter-fade",
+        "fade-3",
+        "fade-7",
+        "flash",
+        "focus",
+        "getting-ready",
+        "halloween-fade",
+        "hanukkah-fade",
+        "july-4th",
+        "jump-3",
+        "jump-7",
+        "moonlight",
+        "nightlight",
+        "rainbow",
+        "sleep",
+        "sound-to-sleep",
+        "st-patricks-day-fade",
+        "valentines-day",
+        "wake-up"
+      ],
+      "friendly_name": "Kitchen Counter Light 2 color",
+      "hs_color": [100.0, 2.588],
+      "rgb_color": [0, 11, 255],
+      "supported_color_modes": ["rgb"],
+      "supported_features": 4,
+      "xy_color": [0.301, 0.699]
+    }
+  },
+  "light.kitchen_counter_light_2_white": {
+    "unique_id": "6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6.white",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "brightness": 255,
+      "color_mode": "color_temp",
+      "color_temp_kelvin": 2200,
+      "friendly_name": "Kitchen Counter Light 2 white",
+      "hs_color": [29.797, 84.644],
+      "max_color_temp_kelvin": 6500,
+      "min_color_temp_kelvin": 2200,
+      "rgb_color": [146, 255, 39],
+      "supported_color_modes": ["color_temp"],
+      "supported_features": 0,
+      "xy_color": [0.388, 0.579]
+    }
+  },
+  "number.kitchen_counter_light_2_effect_speed": {
+    "unique_id": "6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6.('speed', 'color-sequence')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "10",
+    "attributes": {
+      "friendly_name": "Kitchen Counter Light 2 Effect Speed",
+      "max": 10,
+      "min": -10,
+      "mode": "auto",
+      "step": 1,
+      "unit_of_measurement": "speed"
+    }
+  },
+  "sensor.kitchen_counter_light_2_wifi_rssi": {
+    "unique_id": "6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-53",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "Kitchen Counter Light 2 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  }
+}

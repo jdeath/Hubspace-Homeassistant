@@ -1,0 +1,50 @@
+{
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "sensor.smart_blinds_gateway_wifi_rssi": {
+    "unique_id": "2f513922-1b10-401a-8b6e-9a010de5766d.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-39",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "Smart Blinds Gateway  wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  },
+  "sensor.smart_blinds_gateway_wifi_setup_state": {
+    "unique_id": "2f513922-1b10-401a-8b6e-9a010de5766d.wifi-setup-state",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "connected",
+    "attributes": {
+      "friendly_name": "Smart Blinds Gateway  wifi-setup-state"
+    }
+  },
+  "sensor.smart_blinds_gateway_wifi_steady_state": {
+    "unique_id": "2f513922-1b10-401a-8b6e-9a010de5766d.wifi-steady-state",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "connected",
+    "attributes": {
+      "friendly_name": "Smart Blinds Gateway  wifi-steady-state"
+    }
+  }
+}

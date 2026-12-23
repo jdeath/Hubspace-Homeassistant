@@ -1,0 +1,48 @@
+cloud 8d0414d6-a7f7-4bdb-99d5-d866318ff559 available=false
+  climate.garage_ac state: "auto" -> "unavailable"
+  switch.garage_ac_switch state: "off" -> "unavailable"
+cloud 8d0414d6-a7f7-4bdb-99d5-d866318ff559 power="on"
+  switch.garage_ac_switch state: "off" -> "on"
+cloud 8d0414d6-a7f7-4bdb-99d5-d866318ff559 temperature|current-temp=-18
+  climate.garage_ac current_temperature: 35 -> -18
+cloud 8d0414d6-a7f7-4bdb-99d5-d866318ff559 temperature|current-temp=53
+  climate.garage_ac current_temperature: 35 -> 53
+cloud 8d0414d6-a7f7-4bdb-99d5-d866318ff559 temperature|cooling-target=16
+  climate.garage_ac temperature: 22 -> 16
+cloud 8d0414d6-a7f7-4bdb-99d5-d866318ff559 temperature|cooling-target=30
+  climate.garage_ac temperature: 22 -> 30
+cloud 8d0414d6-a7f7-4bdb-99d5-d866318ff559 mode="fan"
+  climate.garage_ac hvac_action: null -> "fan"
+  climate.garage_ac max_temp: 30 -> null
+  climate.garage_ac min_temp: 16 -> null
+  climate.garage_ac state: "auto" -> "fan_only"
+  climate.garage_ac temperature: 22 -> null
+cloud 8d0414d6-a7f7-4bdb-99d5-d866318ff559 mode="dehumidify"
+  climate.garage_ac state: "auto" -> "dry"
+  climate.garage_ac temperature: 22 -> null
+cloud 8d0414d6-a7f7-4bdb-99d5-d866318ff559 mode="cool"
+  climate.garage_ac state: "auto" -> "cool"
+call climate.garage_ac set_hvac_mode {"hvac_mode": "auto"}
+  sent put 8d0414d6-a7f7-4bdb-99d5-d866318ff559/state mode="auto-cool"
+call climate.garage_ac set_hvac_mode {"hvac_mode": "cool"}
+  sent put 8d0414d6-a7f7-4bdb-99d5-d866318ff559/state mode="cool"
+  climate.garage_ac state: "auto" -> "cool"
+call climate.garage_ac set_hvac_mode {"hvac_mode": "dry"}
+  sent put 8d0414d6-a7f7-4bdb-99d5-d866318ff559/state mode="dehumidify"
+  climate.garage_ac state: "auto" -> "dry"
+  climate.garage_ac temperature: 22 -> null
+call climate.garage_ac set_hvac_mode {"hvac_mode": "fan_only"}
+  sent put 8d0414d6-a7f7-4bdb-99d5-d866318ff559/state mode="fan"
+  climate.garage_ac hvac_action: null -> "fan"
+  climate.garage_ac max_temp: 30 -> null
+  climate.garage_ac min_temp: 16 -> null
+  climate.garage_ac state: "auto" -> "fan_only"
+  climate.garage_ac temperature: 22 -> null
+call climate.garage_ac set_temperature {"temperature": 21}
+  sent put 8d0414d6-a7f7-4bdb-99d5-d866318ff559/state temperature|cooling-target=21.0
+  climate.garage_ac temperature: 22 -> 21.0
+call switch.garage_ac_switch turn_on {}
+  sent put 8d0414d6-a7f7-4bdb-99d5-d866318ff559/state power="on"
+  switch.garage_ac_switch state: "off" -> "on"
+call switch.garage_ac_switch turn_off {}
+  nothing

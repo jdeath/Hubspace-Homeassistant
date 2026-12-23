@@ -1,0 +1,105 @@
+{
+  "binary_sensor.garage_ac_indoor_temperature_sensor_failed": {
+    "unique_id": "8d0414d6-a7f7-4bdb-99d5-d866318ff559.error|indoor-temperature-sensor-failed",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Garage AC Indoor Temperature Sensor Failed"
+    }
+  },
+  "binary_sensor.garage_ac_water_tray_full": {
+    "unique_id": "8d0414d6-a7f7-4bdb-99d5-d866318ff559.error|water-tray-full",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "moisture",
+      "friendly_name": "Garage AC Water Tray Full"
+    }
+  },
+  "binary_sensor.garage_ac_water_tray_full_2": {
+    "unique_id": "8d0414d6-a7f7-4bdb-99d5-d866318ff559.error|indoor-coil-temperature-sensor-failed",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Garage AC Water Tray Full"
+    }
+  },
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "climate.garage_ac": {
+    "unique_id": "8d0414d6-a7f7-4bdb-99d5-d866318ff559",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "auto",
+    "attributes": {
+      "current_temperature": 35,
+      "friendly_name": "Garage AC",
+      "hvac_modes": ["auto", "cool", "dry", "fan_only"],
+      "max_temp": 30,
+      "min_temp": 16,
+      "supported_features": 1,
+      "target_temp_step": 0.5,
+      "temperature": 22
+    }
+  },
+  "select.garage_ac_fan_speed": {
+    "unique_id": "8d0414d6-a7f7-4bdb-99d5-d866318ff559.('fan-speed', 'ac-fan-speed')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "fan-speed-auto",
+    "attributes": {
+      "friendly_name": "Garage AC Fan Speed",
+      "options": ["fan-speed-2-050", "fan-speed-2-100", "fan-speed-auto"]
+    }
+  },
+  "select.garage_ac_sleep_mode": {
+    "unique_id": "8d0414d6-a7f7-4bdb-99d5-d866318ff559.('sleep', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Garage AC Sleep Mode",
+      "options": ["off", "on"]
+    }
+  },
+  "sensor.garage_ac_wifi_rssi": {
+    "unique_id": "8d0414d6-a7f7-4bdb-99d5-d866318ff559.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-68",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "Garage AC wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  },
+  "switch.garage_ac_switch": {
+    "unique_id": "8d0414d6-a7f7-4bdb-99d5-d866318ff559-portable-ac-power",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Garage AC Switch"
+    }
+  }
+}

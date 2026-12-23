@@ -1,0 +1,105 @@
+{
+  "binary_sensor.steve_ac_indoor_temperature_sensor_failed": {
+    "unique_id": "67fc0e41-9e20-47b4-b015-cad08df65f7c.error|indoor-temperature-sensor-failed",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Steve AC Indoor Temperature Sensor Failed"
+    }
+  },
+  "binary_sensor.steve_ac_water_tray_full": {
+    "unique_id": "67fc0e41-9e20-47b4-b015-cad08df65f7c.error|water-tray-full",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "moisture",
+      "friendly_name": "Steve AC Water Tray Full"
+    }
+  },
+  "binary_sensor.steve_ac_water_tray_full_2": {
+    "unique_id": "67fc0e41-9e20-47b4-b015-cad08df65f7c.error|indoor-coil-temperature-sensor-failed",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Steve AC Water Tray Full"
+    }
+  },
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "climate.steve_ac": {
+    "unique_id": "67fc0e41-9e20-47b4-b015-cad08df65f7c",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "auto",
+    "attributes": {
+      "current_temperature": 82,
+      "friendly_name": "Steve AC",
+      "hvac_modes": ["auto", "cool", "dry", "fan_only"],
+      "max_temp": 86,
+      "min_temp": 60,
+      "supported_features": 1,
+      "target_temp_step": 1,
+      "temperature": 60
+    }
+  },
+  "select.steve_ac_fan_speed": {
+    "unique_id": "67fc0e41-9e20-47b4-b015-cad08df65f7c.('fan-speed', 'ac-fan-speed')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "fan-speed-auto",
+    "attributes": {
+      "friendly_name": "Steve AC Fan Speed",
+      "options": ["fan-speed-2-050", "fan-speed-2-100", "fan-speed-auto"]
+    }
+  },
+  "select.steve_ac_sleep_mode": {
+    "unique_id": "67fc0e41-9e20-47b4-b015-cad08df65f7c.('sleep', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Steve AC Sleep Mode",
+      "options": ["off", "on"]
+    }
+  },
+  "sensor.steve_ac_wifi_rssi": {
+    "unique_id": "67fc0e41-9e20-47b4-b015-cad08df65f7c.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-78",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "Steve AC wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  },
+  "switch.steve_ac_switch": {
+    "unique_id": "67fc0e41-9e20-47b4-b015-cad08df65f7c-portable-ac-power",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Steve AC Switch"
+    }
+  }
+}

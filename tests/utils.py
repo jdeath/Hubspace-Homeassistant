@@ -1,10 +1,12 @@
 """Assists in executing tests by making it easy to load data dumps."""
 
 import asyncio
+import copy
 import datetime
 import json
 from pathlib import Path
 from typing import Any
+from unittest.mock import AsyncMock
 
 from aioafero import AferoCapability, AferoDevice, AferoState, TemperatureUnit, v1
 from aioafero.device import SplitDeviceId
@@ -183,6 +185,14 @@ def _patch_event_gather(mocker, events, *, return_value: list | None = None) -> 
         "gather_discovery_data",
         new=mocker.AsyncMock(return_value=return_value or []),
     )
+
+
+async def accept_states(method: str, url: str, **kwargs) -> AsyncMock:
+    """Answer a state write like the cloud does, by returning the states."""
+    response = AsyncMock()
+    response.status = 200
+    response.json.return_value = copy.deepcopy(kwargs.get("json", {}))
+    return response
 
 
 def get_mocked_bridge(mocker) -> v1.AferoBridgeV1:

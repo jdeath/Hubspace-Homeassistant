@@ -1,0 +1,50 @@
+cloud 60eb18c9-8510-4bcd-be3f-493dfb351268 available=false
+  valve.friendly_device_0_spigot_1 state: "closed" -> "unavailable"
+  valve.friendly_device_0_spigot_2 state: "open" -> "unavailable"
+cloud 60eb18c9-8510-4bcd-be3f-493dfb351268 toggle|spigot-1="on"
+  valve.friendly_device_0_spigot_1 current_position: 0 -> 100
+  valve.friendly_device_0_spigot_1 is_closed: true -> false
+  valve.friendly_device_0_spigot_1 state: "closed" -> "open"
+cloud 60eb18c9-8510-4bcd-be3f-493dfb351268 toggle|spigot-2="off"
+  valve.friendly_device_0_spigot_2 current_position: 100 -> 0
+  valve.friendly_device_0_spigot_2 is_closed: false -> true
+  valve.friendly_device_0_spigot_2 state: "open" -> "closed"
+cloud c2943f90-d2e6-48c7-a636-a86bd317ec36 available=false
+  valve.friendly_device_0_spigot_1_2 state: "closed" -> "unavailable"
+  valve.friendly_device_0_spigot_2_2 state: "closed" -> "unavailable"
+cloud c2943f90-d2e6-48c7-a636-a86bd317ec36 toggle|spigot-1="on"
+  valve.friendly_device_0_spigot_1_2 current_position: 0 -> 100
+  valve.friendly_device_0_spigot_1_2 is_closed: true -> false
+  valve.friendly_device_0_spigot_1_2 state: "closed" -> "open"
+cloud c2943f90-d2e6-48c7-a636-a86bd317ec36 toggle|spigot-2="on"
+  valve.friendly_device_0_spigot_2_2 current_position: 0 -> 100
+  valve.friendly_device_0_spigot_2_2 is_closed: true -> false
+  valve.friendly_device_0_spigot_2_2 state: "closed" -> "open"
+call valve.friendly_device_0_spigot_1 open_valve {}
+  sent put 60eb18c9-8510-4bcd-be3f-493dfb351268/state toggle|spigot-1="on"
+  valve.friendly_device_0_spigot_1 current_position: 0 -> 100
+  valve.friendly_device_0_spigot_1 is_closed: true -> false
+  valve.friendly_device_0_spigot_1 state: "closed" -> "open"
+call valve.friendly_device_0_spigot_1 close_valve {}
+  nothing
+call valve.friendly_device_0_spigot_1_2 open_valve {}
+  sent put c2943f90-d2e6-48c7-a636-a86bd317ec36/state toggle|spigot-1="on"
+  valve.friendly_device_0_spigot_1_2 current_position: 0 -> 100
+  valve.friendly_device_0_spigot_1_2 is_closed: true -> false
+  valve.friendly_device_0_spigot_1_2 state: "closed" -> "open"
+call valve.friendly_device_0_spigot_1_2 close_valve {}
+  nothing
+call valve.friendly_device_0_spigot_2 open_valve {}
+  nothing
+call valve.friendly_device_0_spigot_2 close_valve {}
+  sent put 60eb18c9-8510-4bcd-be3f-493dfb351268/state toggle|spigot-2="off"
+  valve.friendly_device_0_spigot_2 current_position: 100 -> 0
+  valve.friendly_device_0_spigot_2 is_closed: false -> true
+  valve.friendly_device_0_spigot_2 state: "open" -> "closed"
+call valve.friendly_device_0_spigot_2_2 open_valve {}
+  sent put c2943f90-d2e6-48c7-a636-a86bd317ec36/state toggle|spigot-2="on"
+  valve.friendly_device_0_spigot_2_2 current_position: 0 -> 100
+  valve.friendly_device_0_spigot_2_2 is_closed: true -> false
+  valve.friendly_device_0_spigot_2_2 state: "closed" -> "open"
+call valve.friendly_device_0_spigot_2_2 close_valve {}
+  nothing

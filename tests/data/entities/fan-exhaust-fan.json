@@ -1,0 +1,172 @@
+{
+  "binary_sensor.r3_closet_humidity_threshold_met": {
+    "unique_id": "44620d02-8b62-49ce-afe8-1ea8f15e0ec5.humidity-threshold-met|humidity-threshold-met",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "moisture",
+      "friendly_name": "R3 Closet Humidity Threshold Met"
+    }
+  },
+  "binary_sensor.r3_closet_motion_detection": {
+    "unique_id": "44620d02-8b62-49ce-afe8-1ea8f15e0ec5.motion-detection|motion-detection",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "device_class": "occupancy",
+      "friendly_name": "R3 Closet Motion Detection"
+    }
+  },
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "fan.r3_closet": {
+    "unique_id": "239cad23-b667-49a3-b11a-a077beb50e80",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "R3 Closet",
+      "percentage": 100,
+      "percentage_step": 50.0,
+      "preset_mode": null,
+      "preset_modes": null,
+      "supported_features": 49
+    }
+  },
+  "light.r3_closet": {
+    "unique_id": "c6627fad-38a3-4643-928c-bb03c801f717",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "brightness": 128,
+      "color_mode": "color_temp",
+      "color_temp_kelvin": 3500,
+      "effect": null,
+      "effect_list": ["Night Light Mode"],
+      "friendly_name": "R3 Closet",
+      "hs_color": [27.173, 44.774],
+      "max_color_temp_kelvin": 6500,
+      "min_color_temp_kelvin": 2700,
+      "rgb_color": [141, 193, 255],
+      "supported_color_modes": ["color_temp", "rgb"],
+      "supported_features": 4,
+      "xy_color": [0.374, 0.453]
+    }
+  },
+  "number.r3_closet_auto_off_timer": {
+    "unique_id": "44620d02-8b62-49ce-afe8-1ea8f15e0ec5.('auto-off-timer', 'auto-off')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "1200",
+    "attributes": {
+      "friendly_name": "R3 Closet Auto Off Timer",
+      "max": 1800,
+      "min": 60,
+      "mode": "auto",
+      "step": 60,
+      "unit_of_measurement": "seconds"
+    }
+  },
+  "select.r3_closet_humidity_sensitivity": {
+    "unique_id": "44620d02-8b62-49ce-afe8-1ea8f15e0ec5.('sensitivity', 'humidity-sensitivity')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "3-medium",
+    "attributes": {
+      "friendly_name": "R3 Closet Humidity Sensitivity",
+      "options": [
+        "1-low",
+        "2-low-medium",
+        "3-medium",
+        "4-medium-high",
+        "5-high"
+      ]
+    }
+  },
+  "select.r3_closet_motion_action": {
+    "unique_id": "44620d02-8b62-49ce-afe8-1ea8f15e0ec5.('motion-action', 'exhaust-fan')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "light",
+    "attributes": {
+      "friendly_name": "R3 Closet Motion Action",
+      "options": ["both", "fan", "light"]
+    }
+  },
+  "sensor.r3_closet_wifi_rssi": {
+    "unique_id": "44620d02-8b62-49ce-afe8-1ea8f15e0ec5.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-65",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "R3 Closet wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  },
+  "switch.r3_closet_humidity_detection_enabled": {
+    "unique_id": "44620d02-8b62-49ce-afe8-1ea8f15e0ec5-exhaust-fan-humidity-detection-enabled.humidity-detection-enabled",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "R3 Closet humidity-detection-enabled"
+    }
+  },
+  "switch.r3_closet_humidity_sensor_led": {
+    "unique_id": "44620d02-8b62-49ce-afe8-1ea8f15e0ec5-exhaust-fan-humidity-sensor-led.humidity-sensor-led",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "R3 Closet humidity-sensor-led"
+    }
+  },
+  "switch.r3_closet_motion_detection_enabled_exhaust_fan": {
+    "unique_id": "44620d02-8b62-49ce-afe8-1ea8f15e0ec5-exhaust-fan-motion-detection-enabled-exhaust-fan.motion-detection-enabled-exhaust-fan",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "friendly_name": "R3 Closet motion-detection-enabled-exhaust-fan"
+    }
+  },
+  "switch.r3_closet_motion_sensor_led": {
+    "unique_id": "44620d02-8b62-49ce-afe8-1ea8f15e0ec5-exhaust-fan-motion-sensor-led.motion-sensor-led",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "friendly_name": "R3 Closet motion-sensor-led"
+    }
+  },
+  "switch.r3_closet_speaker_power": {
+    "unique_id": "44620d02-8b62-49ce-afe8-1ea8f15e0ec5-exhaust-fan-speaker-power.speaker-power",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "friendly_name": "R3 Closet speaker-power"
+    }
+  }
+}

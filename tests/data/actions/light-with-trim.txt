@@ -1,0 +1,132 @@
+cloud d3e61c24-eca8-4f29-86b2-a8eec1d97fed available=false
+  light.dining_room_light_1_main state: "on" -> "unavailable"
+  light.dining_room_light_1_trim state: "off" -> "unavailable"
+cloud d3e61c24-eca8-4f29-86b2-a8eec1d97fed power|trim="on"
+  light.dining_room_light_1_trim brightness: null -> 255
+  light.dining_room_light_1_trim color_mode: null -> "white"
+  light.dining_room_light_1_trim state: "off" -> "on"
+cloud d3e61c24-eca8-4f29-86b2-a8eec1d97fed color-mode|main="circadian-rhythm"
+  light.dining_room_light_1_main color_mode: "color_temp" -> "rgb"
+  light.dining_room_light_1_main color_temp_kelvin: 3000 -> null
+  light.dining_room_light_1_main hs_color: [27.825, 56.895] -> [100.0, 12.0]
+  light.dining_room_light_1_main rgb_color: [110, 177, 255] -> [0, 255, 51]
+  light.dining_room_light_1_main xy_color: [0.383, 0.496] -> [0.313, 0.685]
+cloud d3e61c24-eca8-4f29-86b2-a8eec1d97fed color-mode|main="sequence"
+  light.dining_room_light_1_main color_mode: "color_temp" -> "rgb"
+  light.dining_room_light_1_main color_temp_kelvin: 3000 -> null
+  light.dining_room_light_1_main hs_color: [27.825, 56.895] -> [100.0, 12.0]
+  light.dining_room_light_1_main rgb_color: [110, 177, 255] -> [0, 255, 51]
+  light.dining_room_light_1_main xy_color: [0.383, 0.496] -> [0.313, 0.685]
+cloud d3e61c24-eca8-4f29-86b2-a8eec1d97fed color-mode|main="color"
+  light.dining_room_light_1_main color_mode: "color_temp" -> "rgb"
+  light.dining_room_light_1_main color_temp_kelvin: 3000 -> null
+  light.dining_room_light_1_main hs_color: [27.825, 56.895] -> [100.0, 12.0]
+  light.dining_room_light_1_main rgb_color: [110, 177, 255] -> [0, 255, 51]
+  light.dining_room_light_1_main xy_color: [0.383, 0.496] -> [0.313, 0.685]
+cloud d3e61c24-eca8-4f29-86b2-a8eec1d97fed color-temperature|main=2700
+  light.dining_room_light_1_main color_temp_kelvin: 3000 -> 2700
+  light.dining_room_light_1_main hs_color: [27.825, 56.895] -> [28.395, 65.723]
+  light.dining_room_light_1_main rgb_color: [110, 177, 255] -> [167, 255, 87]
+  light.dining_room_light_1_main xy_color: [0.383, 0.496] -> [0.388, 0.525]
+cloud d3e61c24-eca8-4f29-86b2-a8eec1d97fed color-temperature|main=6500
+  light.dining_room_light_1_main color_temp_kelvin: 3000 -> 6500
+  light.dining_room_light_1_main hs_color: [27.825, 56.895] -> [1.944, 49.231]
+  light.dining_room_light_1_main rgb_color: [110, 177, 255] -> [250, 254, 255]
+  light.dining_room_light_1_main xy_color: [0.383, 0.496] -> [0.326, 0.333]
+cloud d3e61c24-eca8-4f29-86b2-a8eec1d97fed brightness|main=1
+  light.dining_room_light_1_main brightness: 255 -> 3
+cloud d3e61c24-eca8-4f29-86b2-a8eec1d97fed power|main="off"
+  light.dining_room_light_1_main brightness: 255 -> null
+  light.dining_room_light_1_main color_mode: "color_temp" -> null
+  light.dining_room_light_1_main color_temp_kelvin: 3000 -> null
+  light.dining_room_light_1_main hs_color: [27.825, 56.895] -> null
+  light.dining_room_light_1_main rgb_color: [110, 177, 255] -> null
+  light.dining_room_light_1_main state: "on" -> "off"
+  light.dining_room_light_1_main xy_color: [0.383, 0.496] -> null
+call light.dining_room_light_1_main turn_on {}
+  nothing
+call light.dining_room_light_1_main turn_off {}
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state power|main="off"
+  light.dining_room_light_1_main brightness: 255 -> null
+  light.dining_room_light_1_main color_mode: "color_temp" -> null
+  light.dining_room_light_1_main color_temp_kelvin: 3000 -> null
+  light.dining_room_light_1_main hs_color: [27.825, 56.895] -> null
+  light.dining_room_light_1_main rgb_color: [110, 177, 255] -> null
+  light.dining_room_light_1_main state: "on" -> "off"
+  light.dining_room_light_1_main xy_color: [0.383, 0.496] -> null
+call light.dining_room_light_1_main turn_on {"brightness": 100}
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state brightness|main=39
+  light.dining_room_light_1_main brightness: 255 -> 99
+call light.dining_room_light_1_main turn_on {"color_temp_kelvin": 2700}
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state color-temperature|main="2700"
+  light.dining_room_light_1_main color_temp_kelvin: 3000 -> 2700
+  light.dining_room_light_1_main hs_color: [27.825, 56.895] -> [28.395, 65.723]
+  light.dining_room_light_1_main rgb_color: [110, 177, 255] -> [167, 255, 87]
+  light.dining_room_light_1_main xy_color: [0.383, 0.496] -> [0.388, 0.525]
+call light.dining_room_light_1_main turn_on {"color_temp_kelvin": 6500}
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state color-temperature|main="6500"
+  light.dining_room_light_1_main color_temp_kelvin: 3000 -> 6500
+  light.dining_room_light_1_main hs_color: [27.825, 56.895] -> [1.944, 49.231]
+  light.dining_room_light_1_main rgb_color: [110, 177, 255] -> [250, 254, 255]
+  light.dining_room_light_1_main xy_color: [0.383, 0.496] -> [0.326, 0.333]
+call light.dining_room_light_1_main turn_on {"rgb_color": [10, 20, 30]}
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state color-rgb|main={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state color-mode|main="color"
+  light.dining_room_light_1_main color_mode: "color_temp" -> "rgb"
+  light.dining_room_light_1_main color_temp_kelvin: 3000 -> null
+  light.dining_room_light_1_main hs_color: [27.825, 56.895] -> [210.0, 66.667]
+  light.dining_room_light_1_main rgb_color: [110, 177, 255] -> [10, 20, 30]
+  light.dining_room_light_1_main xy_color: [0.383, 0.496] -> [0.211, 0.25]
+call light.dining_room_light_1_main turn_on {"rgb_color": [10, 20, 30], "brightness": 100}
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state color-rgb|main={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state color-mode|main="color"
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state brightness|main=39
+  light.dining_room_light_1_main brightness: 255 -> 99
+  light.dining_room_light_1_main color_mode: "color_temp" -> "rgb"
+  light.dining_room_light_1_main color_temp_kelvin: 3000 -> null
+  light.dining_room_light_1_main hs_color: [27.825, 56.895] -> [210.0, 66.667]
+  light.dining_room_light_1_main rgb_color: [110, 177, 255] -> [10, 20, 30]
+  light.dining_room_light_1_main xy_color: [0.383, 0.496] -> [0.211, 0.25]
+call light.dining_room_light_1_trim turn_on {}
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state power|trim="on"
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state color-mode|trim="white"
+  light.dining_room_light_1_trim brightness: null -> 255
+  light.dining_room_light_1_trim color_mode: null -> "white"
+  light.dining_room_light_1_trim state: "off" -> "on"
+call light.dining_room_light_1_trim turn_off {}
+  nothing
+call light.dining_room_light_1_trim turn_on {"brightness": 100}
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state power|trim="on"
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state color-mode|trim="white"
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state brightness|trim=39
+  light.dining_room_light_1_trim brightness: null -> 99
+  light.dining_room_light_1_trim color_mode: null -> "white"
+  light.dining_room_light_1_trim state: "off" -> "on"
+call light.dining_room_light_1_trim turn_on {"rgb_color": [10, 20, 30]}
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state power|trim="on"
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state color-rgb|trim={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state color-mode|trim="color"
+  light.dining_room_light_1_trim brightness: null -> 255
+  light.dining_room_light_1_trim color_mode: null -> "rgb"
+  light.dining_room_light_1_trim hs_color: null -> [210.0, 66.667]
+  light.dining_room_light_1_trim rgb_color: null -> [10, 20, 30]
+  light.dining_room_light_1_trim state: "off" -> "on"
+  light.dining_room_light_1_trim xy_color: null -> [0.211, 0.25]
+call light.dining_room_light_1_trim turn_on {"rgb_color": [10, 20, 30], "brightness": 100}
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state power|trim="on"
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state color-rgb|trim={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state color-mode|trim="color"
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state brightness|trim=39
+  light.dining_room_light_1_trim brightness: null -> 99
+  light.dining_room_light_1_trim color_mode: null -> "rgb"
+  light.dining_room_light_1_trim hs_color: null -> [210.0, 66.667]
+  light.dining_room_light_1_trim rgb_color: null -> [10, 20, 30]
+  light.dining_room_light_1_trim state: "off" -> "on"
+  light.dining_room_light_1_trim xy_color: null -> [0.211, 0.25]
+call light.dining_room_light_1_trim turn_on {"white": 100}
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state power|trim="on"
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state color-mode|trim="white"
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state brightness|trim=39
+  light.dining_room_light_1_trim brightness: null -> 99
+  light.dining_room_light_1_trim color_mode: null -> "white"
+  light.dining_room_light_1_trim state: "off" -> "on"

@@ -1,0 +1,26 @@
+cloud 7f4e4c01-e799-45c5-9b1a-385433a78edc available=false
+  alarm_control_panel.helms_deep state: "disarmed" -> "unavailable"
+cloud 7f4e4c01-e799-45c5-9b1a-385433a78edc alarm-state="arm-away"
+  alarm_control_panel.helms_deep state: "disarmed" -> "armed_away"
+cloud 7f4e4c01-e799-45c5-9b1a-385433a78edc alarm-state="learning"
+  alarm_control_panel.helms_deep state: "disarmed" -> "unknown"
+cloud 7f4e4c01-e799-45c5-9b1a-385433a78edc alarm-state="alarming"
+  alarm_control_panel.helms_deep state: "disarmed" -> "triggered"
+cloud 7f4e4c01-e799-45c5-9b1a-385433a78edc alarm-state="alarming-sos"
+  alarm_control_panel.helms_deep state: "disarmed" -> "triggered"
+cloud 7f4e4c01-e799-45c5-9b1a-385433a78edc alarm-state="arm-stay"
+  alarm_control_panel.helms_deep state: "disarmed" -> "armed_home"
+cloud 7f4e4c01-e799-45c5-9b1a-385433a78edc alarm-state="arm-started-stay"
+  alarm_control_panel.helms_deep state: "disarmed" -> "arming"
+cloud 7f4e4c01-e799-45c5-9b1a-385433a78edc alarm-state="triggered"
+  alarm_control_panel.helms_deep state: "disarmed" -> "pending"
+cloud 7f4e4c01-e799-45c5-9b1a-385433a78edc alarm-state="arm-started-away"
+  alarm_control_panel.helms_deep state: "disarmed" -> "arming"
+call alarm_control_panel.helms_deep alarm_arm_home {}
+  raised HomeAssistantError: Request failed: Sensors are open or unavailable: Helms Deep - Sensor 2 (Triggered)
+call alarm_control_panel.helms_deep alarm_arm_away {}
+  raised HomeAssistantError: Request failed: Sensors are open or unavailable: Helms Deep - Sensor 2 (Triggered)
+call alarm_control_panel.helms_deep alarm_trigger {}
+  sent put 7f4e4c01-e799-45c5-9b1a-385433a78edc/state siren-action={"security-siren-action": {"command": 5, "resultCode": 0}}
+call alarm_control_panel.helms_deep alarm_disarm {"code": "1234"}
+  sent put 7f4e4c01-e799-45c5-9b1a-385433a78edc/state disarm="1234"

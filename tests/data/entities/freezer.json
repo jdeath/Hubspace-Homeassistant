@@ -1,0 +1,72 @@
+{
+  "binary_sensor.friendly_device_0_freezer_high_temp_alert": {
+    "unique_id": "eacfca4b-4f4b-4ee2-aa64-e1052fa9cea7.error|freezer-high-temperature-alert",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "problem",
+      "friendly_name": "friendly-device-0 Freezer High Temp Alert"
+    }
+  },
+  "binary_sensor.friendly_device_0_fridge_high_temp_alert": {
+    "unique_id": "eacfca4b-4f4b-4ee2-aa64-e1052fa9cea7.error|fridge-high-temperature-alert",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "device_class": "problem",
+      "friendly_name": "friendly-device-0 Fridge High Temp Alert"
+    }
+  },
+  "binary_sensor.friendly_device_0_mcu_communication_failure": {
+    "unique_id": "eacfca4b-4f4b-4ee2-aa64-e1052fa9cea7.error|mcu-communication-failure",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "problem",
+      "friendly_name": "friendly-device-0 MCU Communication Failure"
+    }
+  },
+  "binary_sensor.friendly_device_0_sensor_failure": {
+    "unique_id": "eacfca4b-4f4b-4ee2-aa64-e1052fa9cea7.error|temperature-sensor-failure",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "device_class": "problem",
+      "friendly_name": "friendly-device-0 Sensor Failure"
+    }
+  },
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "sensor.friendly_device_0_wifi_rssi": {
+    "unique_id": "eacfca4b-4f4b-4ee2-aa64-e1052fa9cea7.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-71",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "friendly-device-0 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+cloud 066c0e38-c49b-4f60-b805-486dc07cab74 available=false
+  fan.friendly_device_2 state: "on" -> "unavailable"
+cloud 066c0e38-c49b-4f60-b805-486dc07cab74 toggle|comfort-breeze="disabled"
+  fan.friendly_device_2 preset_mode: "breeze" -> null
+cloud 066c0e38-c49b-4f60-b805-486dc07cab74 fan-speed|fan-speed="fan-speed-6-033"
+  fan.friendly_device_2 percentage: 50 -> 33
+cloud 066c0e38-c49b-4f60-b805-486dc07cab74 fan-speed|fan-speed="fan-speed-6-100"
+  fan.friendly_device_2 percentage: 50 -> 100
+cloud 066c0e38-c49b-4f60-b805-486dc07cab74 fan-speed|fan-speed="fan-speed-6-016"
+  fan.friendly_device_2 percentage: 50 -> 16
+cloud 066c0e38-c49b-4f60-b805-486dc07cab74 fan-speed|fan-speed="fan-speed-6-000"
+  fan.friendly_device_2 percentage: 50 -> 0
+cloud 066c0e38-c49b-4f60-b805-486dc07cab74 fan-speed|fan-speed="fan-speed-6-083"
+  fan.friendly_device_2 percentage: 50 -> 83
+cloud 066c0e38-c49b-4f60-b805-486dc07cab74 fan-speed|fan-speed="fan-speed-6-066"
+  fan.friendly_device_2 percentage: 50 -> 66
+cloud 066c0e38-c49b-4f60-b805-486dc07cab74 fan-reverse|fan-reverse="forward"
+  fan.friendly_device_2 direction: "reverse" -> "forward"
+cloud 066c0e38-c49b-4f60-b805-486dc07cab74 power|fan-power="off"
+  fan.friendly_device_2 state: "on" -> "off"
+cloud 3a0c5015-c19d-417f-8e08-e71cd5bc221b available=false
+  light.friendly_device_2 state: "on" -> "unavailable"
+cloud 3a0c5015-c19d-417f-8e08-e71cd5bc221b power|light-power="off"
+  light.friendly_device_2 brightness: 115 -> null
+  light.friendly_device_2 color_mode: "color_temp" -> null
+  light.friendly_device_2 color_temp_kelvin: 3000 -> null
+  light.friendly_device_2 hs_color: [27.825, 56.895] -> null
+  light.friendly_device_2 rgb_color: [110, 177, 255] -> null
+  light.friendly_device_2 state: "on" -> "off"
+  light.friendly_device_2 xy_color: [0.383, 0.496] -> null
+cloud 3a0c5015-c19d-417f-8e08-e71cd5bc221b color-temperature="6500K"
+  light.friendly_device_2 color_temp_kelvin: 3000 -> 6500
+  light.friendly_device_2 hs_color: [27.825, 56.895] -> [1.944, 49.231]
+  light.friendly_device_2 rgb_color: [110, 177, 255] -> [250, 254, 255]
+  light.friendly_device_2 xy_color: [0.383, 0.496] -> [0.326, 0.333]
+cloud 3a0c5015-c19d-417f-8e08-e71cd5bc221b color-temperature="2700K"
+  light.friendly_device_2 color_temp_kelvin: 3000 -> 2700
+  light.friendly_device_2 hs_color: [27.825, 56.895] -> [28.395, 65.723]
+  light.friendly_device_2 rgb_color: [110, 177, 255] -> [167, 255, 87]
+  light.friendly_device_2 xy_color: [0.383, 0.496] -> [0.388, 0.525]
+cloud 3a0c5015-c19d-417f-8e08-e71cd5bc221b color-temperature="5000K"
+  light.friendly_device_2 color_temp_kelvin: 3000 -> 5000
+  light.friendly_device_2 hs_color: [27.825, 56.895] -> [19.243, 27.001]
+  light.friendly_device_2 rgb_color: [110, 177, 255] -> [206, 228, 255]
+  light.friendly_device_2 xy_color: [0.383, 0.496] -> [0.349, 0.371]
+cloud 3a0c5015-c19d-417f-8e08-e71cd5bc221b color-temperature="4000K"
+  light.friendly_device_2 color_temp_kelvin: 3000 -> 4000
+  light.friendly_device_2 hs_color: [27.825, 56.895] -> [26.812, 34.87]
+  light.friendly_device_2 rgb_color: [110, 177, 255] -> [166, 206, 255]
+  light.friendly_device_2 xy_color: [0.383, 0.496] -> [0.365, 0.42]
+cloud 3a0c5015-c19d-417f-8e08-e71cd5bc221b color-temperature="3500K"
+  light.friendly_device_2 color_temp_kelvin: 3000 -> 3500
+  light.friendly_device_2 hs_color: [27.825, 56.895] -> [27.173, 44.774]
+  light.friendly_device_2 rgb_color: [110, 177, 255] -> [141, 193, 255]
+  light.friendly_device_2 xy_color: [0.383, 0.496] -> [0.374, 0.453]
+cloud 3a0c5015-c19d-417f-8e08-e71cd5bc221b brightness=1
+  light.friendly_device_2 brightness: 115 -> 3
+cloud 3a0c5015-c19d-417f-8e08-e71cd5bc221b brightness=100
+  light.friendly_device_2 brightness: 115 -> 255
+call fan.friendly_device_2 turn_on {}
+  sent put 066c0e38-c49b-4f60-b805-486dc07cab74/state toggle|comfort-breeze="disabled"
+  fan.friendly_device_2 preset_mode: "breeze" -> null
+call fan.friendly_device_2 turn_off {}
+  sent put 066c0e38-c49b-4f60-b805-486dc07cab74/state power|fan-power="off"
+  fan.friendly_device_2 state: "on" -> "off"
+call fan.friendly_device_2 set_percentage {"percentage": 0}
+  sent put 066c0e38-c49b-4f60-b805-486dc07cab74/state power|fan-power="off"
+  fan.friendly_device_2 state: "on" -> "off"
+call fan.friendly_device_2 set_percentage {"percentage": 34}
+  sent put 066c0e38-c49b-4f60-b805-486dc07cab74/state fan-speed|fan-speed="fan-speed-6-050"
+call fan.friendly_device_2 set_percentage {"percentage": 100}
+  sent put 066c0e38-c49b-4f60-b805-486dc07cab74/state fan-speed|fan-speed="fan-speed-6-100"
+  fan.friendly_device_2 percentage: 50 -> 100
+call fan.friendly_device_2 turn_on {"percentage": 50}
+  sent put 066c0e38-c49b-4f60-b805-486dc07cab74/state toggle|comfort-breeze="disabled"
+  fan.friendly_device_2 preset_mode: "breeze" -> null
+call fan.friendly_device_2 set_direction {"direction": "forward"}
+  sent put 066c0e38-c49b-4f60-b805-486dc07cab74/state fan-reverse|fan-reverse="forward"
+  fan.friendly_device_2 direction: "reverse" -> "forward"
+call fan.friendly_device_2 set_direction {"direction": "reverse"}
+  nothing
+call fan.friendly_device_2 set_preset_mode {"preset_mode": "breeze"}
+  nothing
+call light.friendly_device_2 turn_on {}
+  nothing
+call light.friendly_device_2 turn_off {}
+  sent put 3a0c5015-c19d-417f-8e08-e71cd5bc221b/state power|light-power="off"
+  light.friendly_device_2 brightness: 115 -> null
+  light.friendly_device_2 color_mode: "color_temp" -> null
+  light.friendly_device_2 color_temp_kelvin: 3000 -> null
+  light.friendly_device_2 hs_color: [27.825, 56.895] -> null
+  light.friendly_device_2 rgb_color: [110, 177, 255] -> null
+  light.friendly_device_2 state: "on" -> "off"
+  light.friendly_device_2 xy_color: [0.383, 0.496] -> null
+call light.friendly_device_2 turn_on {"brightness": 100}
+  sent put 3a0c5015-c19d-417f-8e08-e71cd5bc221b/state brightness=39
+  light.friendly_device_2 brightness: 115 -> 99
+call light.friendly_device_2 turn_on {"color_temp_kelvin": 2700}
+  sent put 3a0c5015-c19d-417f-8e08-e71cd5bc221b/state color-temperature="2700K"
+  light.friendly_device_2 color_temp_kelvin: 3000 -> 2700
+  light.friendly_device_2 hs_color: [27.825, 56.895] -> [28.395, 65.723]
+  light.friendly_device_2 rgb_color: [110, 177, 255] -> [167, 255, 87]
+  light.friendly_device_2 xy_color: [0.383, 0.496] -> [0.388, 0.525]
+call light.friendly_device_2 turn_on {"color_temp_kelvin": 6500}
+  sent put 3a0c5015-c19d-417f-8e08-e71cd5bc221b/state color-temperature="6500K"
+  light.friendly_device_2 color_temp_kelvin: 3000 -> 6500
+  light.friendly_device_2 hs_color: [27.825, 56.895] -> [1.944, 49.231]
+  light.friendly_device_2 rgb_color: [110, 177, 255] -> [250, 254, 255]
+  light.friendly_device_2 xy_color: [0.383, 0.496] -> [0.326, 0.333]

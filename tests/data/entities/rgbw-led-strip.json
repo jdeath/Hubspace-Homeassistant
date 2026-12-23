@@ -1,0 +1,74 @@
+{
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "light.friendly_device_6": {
+    "unique_id": "5413fdac-abf6-466e-bebe-3f5d322f2ead",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "brightness": 255,
+      "color_mode": "white",
+      "effect": null,
+      "effect_list": [
+        "christmas",
+        "fade-3",
+        "fade-7",
+        "flash",
+        "july-4th",
+        "jump-3",
+        "jump-7",
+        "rainbow",
+        "valentines-day"
+      ],
+      "friendly_name": "friendly-device-6",
+      "hs_color": null,
+      "rgb_color": null,
+      "supported_color_modes": ["rgb", "white"],
+      "supported_features": 4,
+      "xy_color": null
+    }
+  },
+  "number.friendly_device_6_effect_speed": {
+    "unique_id": "5413fdac-abf6-466e-bebe-3f5d322f2ead.('speed', 'color-sequence')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "0",
+    "attributes": {
+      "friendly_name": "friendly-device-6 Effect Speed",
+      "max": 10,
+      "min": -10,
+      "mode": "auto",
+      "step": 1,
+      "unit_of_measurement": "speed"
+    }
+  },
+  "sensor.friendly_device_6_wifi_rssi": {
+    "unique_id": "5413fdac-abf6-466e-bebe-3f5d322f2ead.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-66",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "friendly-device-6 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  }
+}

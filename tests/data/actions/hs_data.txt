@@ -1,0 +1,440 @@
+cloud aaea5524-0c90-434c-8da0-132cbcb3be74 available=false
+  switch.smart_stake_timer_switch state: "off" -> "unavailable"
+cloud aaea5524-0c90-434c-8da0-132cbcb3be74 power="on"
+  switch.smart_stake_timer_switch state: "off" -> "on"
+cloud 5880057c-d57b-4ad7-bb19-416cfff3866e available=false
+  light.driveway_right state: "on" -> "unavailable"
+cloud 5880057c-d57b-4ad7-bb19-416cfff3866e color-temperature=2200
+  light.driveway_right color_temp_kelvin: 5000 -> 2200
+  light.driveway_right hs_color: [19.243, 27.001] -> [29.797, 84.644]
+  light.driveway_right rgb_color: [206, 228, 255] -> [146, 255, 39]
+  light.driveway_right xy_color: [0.349, 0.371] -> [0.388, 0.579]
+cloud 5880057c-d57b-4ad7-bb19-416cfff3866e color-temperature=6500
+  light.driveway_right color_temp_kelvin: 5000 -> 6500
+  light.driveway_right hs_color: [19.243, 27.001] -> [1.944, 49.231]
+  light.driveway_right rgb_color: [206, 228, 255] -> [250, 254, 255]
+  light.driveway_right xy_color: [0.349, 0.371] -> [0.326, 0.333]
+cloud 5880057c-d57b-4ad7-bb19-416cfff3866e brightness=1
+  light.driveway_right brightness: 255 -> 3
+cloud 5880057c-d57b-4ad7-bb19-416cfff3866e power="off"
+  light.driveway_right brightness: 255 -> null
+  light.driveway_right color_mode: "color_temp" -> null
+  light.driveway_right color_temp_kelvin: 5000 -> null
+  light.driveway_right hs_color: [19.243, 27.001] -> null
+  light.driveway_right rgb_color: [206, 228, 255] -> null
+  light.driveway_right state: "on" -> "off"
+  light.driveway_right xy_color: [0.349, 0.371] -> null
+cloud 5880057c-d57b-4ad7-bb19-416cfff3866e color-mode="sequence"
+  light.driveway_right color_mode: "color_temp" -> "rgb"
+  light.driveway_right color_temp_kelvin: 5000 -> null
+  light.driveway_right effect: null -> "rainbow"
+  light.driveway_right hs_color: [19.243, 27.001] -> [0.0, 100.0]
+  light.driveway_right rgb_color: [206, 228, 255] -> [0, 0, 255]
+  light.driveway_right xy_color: [0.349, 0.371] -> [0.299, 0.701]
+cloud 5880057c-d57b-4ad7-bb19-416cfff3866e color-mode="color"
+  light.driveway_right color_mode: "color_temp" -> "rgb"
+  light.driveway_right color_temp_kelvin: 5000 -> null
+  light.driveway_right hs_color: [19.243, 27.001] -> [0.0, 100.0]
+  light.driveway_right rgb_color: [206, 228, 255] -> [0, 0, 255]
+  light.driveway_right xy_color: [0.349, 0.371] -> [0.299, 0.701]
+cloud 20a7b6d8-37aa-4b4e-a70e-23b9131d923d available=false
+  light.driveway_left state: "on" -> "unavailable"
+cloud 20a7b6d8-37aa-4b4e-a70e-23b9131d923d color-temperature=2200
+  light.driveway_left color_temp_kelvin: 5000 -> 2200
+  light.driveway_left hs_color: [19.243, 27.001] -> [29.797, 84.644]
+  light.driveway_left rgb_color: [206, 228, 255] -> [146, 255, 39]
+  light.driveway_left xy_color: [0.349, 0.371] -> [0.388, 0.579]
+cloud 20a7b6d8-37aa-4b4e-a70e-23b9131d923d color-temperature=6500
+  light.driveway_left color_temp_kelvin: 5000 -> 6500
+  light.driveway_left hs_color: [19.243, 27.001] -> [1.944, 49.231]
+  light.driveway_left rgb_color: [206, 228, 255] -> [250, 254, 255]
+  light.driveway_left xy_color: [0.349, 0.371] -> [0.326, 0.333]
+cloud 20a7b6d8-37aa-4b4e-a70e-23b9131d923d brightness=1
+  light.driveway_left brightness: 255 -> 3
+cloud 20a7b6d8-37aa-4b4e-a70e-23b9131d923d power="off"
+  light.driveway_left brightness: 255 -> null
+  light.driveway_left color_mode: "color_temp" -> null
+  light.driveway_left color_temp_kelvin: 5000 -> null
+  light.driveway_left hs_color: [19.243, 27.001] -> null
+  light.driveway_left rgb_color: [206, 228, 255] -> null
+  light.driveway_left state: "on" -> "off"
+  light.driveway_left xy_color: [0.349, 0.371] -> null
+cloud 20a7b6d8-37aa-4b4e-a70e-23b9131d923d color-mode="sequence"
+  light.driveway_left color_mode: "color_temp" -> "rgb"
+  light.driveway_left color_temp_kelvin: 5000 -> null
+  light.driveway_left effect: null -> "fade-7"
+  light.driveway_left hs_color: [19.243, 27.001] -> [277.143, 41.176]
+  light.driveway_left rgb_color: [206, 228, 255] -> [150, 215, 255]
+  light.driveway_left xy_color: [0.349, 0.371] -> [0.21, 0.313]
+cloud 20a7b6d8-37aa-4b4e-a70e-23b9131d923d color-mode="color"
+  light.driveway_left color_mode: "color_temp" -> "rgb"
+  light.driveway_left color_temp_kelvin: 5000 -> null
+  light.driveway_left hs_color: [19.243, 27.001] -> [277.143, 41.176]
+  light.driveway_left rgb_color: [206, 228, 255] -> [150, 215, 255]
+  light.driveway_left xy_color: [0.349, 0.371] -> [0.21, 0.313]
+cloud 965cf635-002b-4c94-900b-9933e063b578 available=false
+  fan.office_fan state: "off" -> "unavailable"
+cloud 965cf635-002b-4c94-900b-9933e063b578 toggle|comfort-breeze="enabled"
+  fan.office_fan preset_mode: null -> "breeze"
+cloud 965cf635-002b-4c94-900b-9933e063b578 fan-speed|fan-speed="fan-speed-6-033"
+  fan.office_fan percentage: 66 -> 33
+cloud 965cf635-002b-4c94-900b-9933e063b578 fan-speed|fan-speed="fan-speed-6-100"
+  fan.office_fan percentage: 66 -> 100
+cloud 965cf635-002b-4c94-900b-9933e063b578 fan-speed|fan-speed="fan-speed-6-016"
+  fan.office_fan percentage: 66 -> 16
+cloud 965cf635-002b-4c94-900b-9933e063b578 fan-speed|fan-speed="fan-speed-6-050"
+  fan.office_fan percentage: 66 -> 50
+cloud 965cf635-002b-4c94-900b-9933e063b578 fan-speed|fan-speed="fan-speed-6-000"
+  fan.office_fan percentage: 66 -> 0
+cloud 965cf635-002b-4c94-900b-9933e063b578 fan-speed|fan-speed="fan-speed-6-083"
+  fan.office_fan percentage: 66 -> 83
+cloud 965cf635-002b-4c94-900b-9933e063b578 fan-reverse|fan-reverse="forward"
+  fan.office_fan direction: "reverse" -> "forward"
+cloud 965cf635-002b-4c94-900b-9933e063b578 power|fan-power="on"
+  fan.office_fan state: "off" -> "on"
+cloud bc5e86f4-e575-499d-aff8-1a0023be277e available=false
+  light.office_fan state: "on" -> "unavailable"
+cloud bc5e86f4-e575-499d-aff8-1a0023be277e power|light-power="off"
+  light.office_fan brightness: 204 -> null
+  light.office_fan color_mode: "color_temp" -> null
+  light.office_fan color_temp_kelvin: 3500 -> null
+  light.office_fan hs_color: [27.173, 44.774] -> null
+  light.office_fan rgb_color: [141, 193, 255] -> null
+  light.office_fan state: "on" -> "off"
+  light.office_fan xy_color: [0.374, 0.453] -> null
+cloud bc5e86f4-e575-499d-aff8-1a0023be277e color-temperature="6500K"
+  light.office_fan color_temp_kelvin: 3500 -> 6500
+  light.office_fan hs_color: [27.173, 44.774] -> [1.944, 49.231]
+  light.office_fan rgb_color: [141, 193, 255] -> [250, 254, 255]
+  light.office_fan xy_color: [0.374, 0.453] -> [0.326, 0.333]
+cloud bc5e86f4-e575-499d-aff8-1a0023be277e color-temperature="3000K"
+  light.office_fan color_temp_kelvin: 3500 -> 3000
+  light.office_fan hs_color: [27.173, 44.774] -> [27.825, 56.895]
+  light.office_fan rgb_color: [141, 193, 255] -> [110, 177, 255]
+  light.office_fan xy_color: [0.374, 0.453] -> [0.383, 0.496]
+cloud bc5e86f4-e575-499d-aff8-1a0023be277e color-temperature="2700K"
+  light.office_fan color_temp_kelvin: 3500 -> 2700
+  light.office_fan hs_color: [27.173, 44.774] -> [28.395, 65.723]
+  light.office_fan rgb_color: [141, 193, 255] -> [167, 255, 87]
+  light.office_fan xy_color: [0.374, 0.453] -> [0.388, 0.525]
+cloud bc5e86f4-e575-499d-aff8-1a0023be277e color-temperature="5000K"
+  light.office_fan color_temp_kelvin: 3500 -> 5000
+  light.office_fan hs_color: [27.173, 44.774] -> [19.243, 27.001]
+  light.office_fan rgb_color: [141, 193, 255] -> [206, 228, 255]
+  light.office_fan xy_color: [0.374, 0.453] -> [0.349, 0.371]
+cloud bc5e86f4-e575-499d-aff8-1a0023be277e color-temperature="4000K"
+  light.office_fan color_temp_kelvin: 3500 -> 4000
+  light.office_fan hs_color: [27.173, 44.774] -> [26.812, 34.87]
+  light.office_fan rgb_color: [141, 193, 255] -> [166, 206, 255]
+  light.office_fan xy_color: [0.374, 0.453] -> [0.365, 0.42]
+cloud bc5e86f4-e575-499d-aff8-1a0023be277e brightness=1
+  light.office_fan brightness: 204 -> 3
+cloud bc5e86f4-e575-499d-aff8-1a0023be277e brightness=100
+  light.office_fan brightness: 204 -> 255
+call fan.office_fan turn_on {}
+  sent put 965cf635-002b-4c94-900b-9933e063b578/state power|fan-power="on"
+  fan.office_fan state: "off" -> "on"
+call fan.office_fan turn_off {}
+  nothing
+call fan.office_fan set_percentage {"percentage": 0}
+  nothing
+call fan.office_fan set_percentage {"percentage": 34}
+  sent put 965cf635-002b-4c94-900b-9933e063b578/state power|fan-power="on"
+  sent put 965cf635-002b-4c94-900b-9933e063b578/state fan-speed|fan-speed="fan-speed-6-050"
+  fan.office_fan percentage: 66 -> 50
+  fan.office_fan state: "off" -> "on"
+call fan.office_fan set_percentage {"percentage": 100}
+  sent put 965cf635-002b-4c94-900b-9933e063b578/state power|fan-power="on"
+  sent put 965cf635-002b-4c94-900b-9933e063b578/state fan-speed|fan-speed="fan-speed-6-100"
+  fan.office_fan percentage: 66 -> 100
+  fan.office_fan state: "off" -> "on"
+call fan.office_fan turn_on {"percentage": 50}
+  sent put 965cf635-002b-4c94-900b-9933e063b578/state power|fan-power="on"
+  sent put 965cf635-002b-4c94-900b-9933e063b578/state fan-speed|fan-speed="fan-speed-6-050"
+  fan.office_fan percentage: 66 -> 50
+  fan.office_fan state: "off" -> "on"
+call fan.office_fan set_direction {"direction": "forward"}
+  sent put 965cf635-002b-4c94-900b-9933e063b578/state power|fan-power="on"
+  sent put 965cf635-002b-4c94-900b-9933e063b578/state fan-reverse|fan-reverse="forward"
+  fan.office_fan direction: "reverse" -> "forward"
+  fan.office_fan state: "off" -> "on"
+call fan.office_fan set_direction {"direction": "reverse"}
+  sent put 965cf635-002b-4c94-900b-9933e063b578/state power|fan-power="on"
+  fan.office_fan state: "off" -> "on"
+call fan.office_fan set_preset_mode {"preset_mode": "breeze"}
+  sent put 965cf635-002b-4c94-900b-9933e063b578/state power|fan-power="on"
+  sent put 965cf635-002b-4c94-900b-9933e063b578/state toggle|comfort-breeze="enabled"
+  fan.office_fan preset_mode: null -> "breeze"
+  fan.office_fan state: "off" -> "on"
+call light.driveway_left turn_on {}
+  nothing
+call light.driveway_left turn_off {}
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state power="off"
+  light.driveway_left brightness: 255 -> null
+  light.driveway_left color_mode: "color_temp" -> null
+  light.driveway_left color_temp_kelvin: 5000 -> null
+  light.driveway_left hs_color: [19.243, 27.001] -> null
+  light.driveway_left rgb_color: [206, 228, 255] -> null
+  light.driveway_left state: "on" -> "off"
+  light.driveway_left xy_color: [0.349, 0.371] -> null
+call light.driveway_left turn_on {"brightness": 100}
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state brightness=39
+  light.driveway_left brightness: 255 -> 99
+call light.driveway_left turn_on {"color_temp_kelvin": 2200}
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-temperature="2200"
+  light.driveway_left color_temp_kelvin: 5000 -> 2200
+  light.driveway_left hs_color: [19.243, 27.001] -> [29.797, 84.644]
+  light.driveway_left rgb_color: [206, 228, 255] -> [146, 255, 39]
+  light.driveway_left xy_color: [0.349, 0.371] -> [0.388, 0.579]
+call light.driveway_left turn_on {"color_temp_kelvin": 6500}
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-temperature="6500"
+  light.driveway_left color_temp_kelvin: 5000 -> 6500
+  light.driveway_left hs_color: [19.243, 27.001] -> [1.944, 49.231]
+  light.driveway_left rgb_color: [206, 228, 255] -> [250, 254, 255]
+  light.driveway_left xy_color: [0.349, 0.371] -> [0.326, 0.333]
+call light.driveway_left turn_on {"rgb_color": [10, 20, 30]}
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-mode="color"
+  light.driveway_left color_mode: "color_temp" -> "rgb"
+  light.driveway_left color_temp_kelvin: 5000 -> null
+  light.driveway_left hs_color: [19.243, 27.001] -> [210.0, 66.667]
+  light.driveway_left rgb_color: [206, 228, 255] -> [10, 20, 30]
+  light.driveway_left xy_color: [0.349, 0.371] -> [0.211, 0.25]
+call light.driveway_left turn_on {"rgb_color": [10, 20, 30], "brightness": 100}
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-mode="color"
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state brightness=39
+  light.driveway_left brightness: 255 -> 99
+  light.driveway_left color_mode: "color_temp" -> "rgb"
+  light.driveway_left color_temp_kelvin: 5000 -> null
+  light.driveway_left hs_color: [19.243, 27.001] -> [210.0, 66.667]
+  light.driveway_left rgb_color: [206, 228, 255] -> [10, 20, 30]
+  light.driveway_left xy_color: [0.349, 0.371] -> [0.211, 0.25]
+call light.driveway_left turn_on {"effect": "chill"}
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-mode="sequence"
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-sequence|preset="custom"
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-sequence|custom="chill"
+  light.driveway_left color_mode: "color_temp" -> "rgb"
+  light.driveway_left color_temp_kelvin: 5000 -> null
+  light.driveway_left effect: null -> "chill"
+  light.driveway_left hs_color: [19.243, 27.001] -> [277.143, 41.176]
+  light.driveway_left rgb_color: [206, 228, 255] -> [150, 215, 255]
+  light.driveway_left xy_color: [0.349, 0.371] -> [0.21, 0.313]
+call light.driveway_left turn_on {"effect": "christmas"}
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-mode="sequence"
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-sequence|preset="custom"
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-sequence|custom="christmas"
+  light.driveway_left color_mode: "color_temp" -> "rgb"
+  light.driveway_left color_temp_kelvin: 5000 -> null
+  light.driveway_left effect: null -> "christmas"
+  light.driveway_left hs_color: [19.243, 27.001] -> [277.143, 41.176]
+  light.driveway_left rgb_color: [206, 228, 255] -> [150, 215, 255]
+  light.driveway_left xy_color: [0.349, 0.371] -> [0.21, 0.313]
+call light.driveway_left turn_on {"effect": "clarity"}
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-mode="sequence"
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-sequence|preset="custom"
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-sequence|custom="clarity"
+  light.driveway_left color_mode: "color_temp" -> "rgb"
+  light.driveway_left color_temp_kelvin: 5000 -> null
+  light.driveway_left effect: null -> "clarity"
+  light.driveway_left hs_color: [19.243, 27.001] -> [277.143, 41.176]
+  light.driveway_left rgb_color: [206, 228, 255] -> [150, 215, 255]
+  light.driveway_left xy_color: [0.349, 0.371] -> [0.21, 0.313]
+call light.driveway_left turn_on {"effect": "dinner-party"}
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-mode="sequence"
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-sequence|preset="custom"
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-sequence|custom="dinner-party"
+  light.driveway_left color_mode: "color_temp" -> "rgb"
+  light.driveway_left color_temp_kelvin: 5000 -> null
+  light.driveway_left effect: null -> "dinner-party"
+  light.driveway_left hs_color: [19.243, 27.001] -> [277.143, 41.176]
+  light.driveway_left rgb_color: [206, 228, 255] -> [150, 215, 255]
+  light.driveway_left xy_color: [0.349, 0.371] -> [0.21, 0.313]
+call light.driveway_left turn_on {"effect": "fade-3"}
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-mode="sequence"
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-sequence|preset="fade-3"
+  light.driveway_left color_mode: "color_temp" -> "rgb"
+  light.driveway_left color_temp_kelvin: 5000 -> null
+  light.driveway_left effect: null -> "fade-3"
+  light.driveway_left hs_color: [19.243, 27.001] -> [277.143, 41.176]
+  light.driveway_left rgb_color: [206, 228, 255] -> [150, 215, 255]
+  light.driveway_left xy_color: [0.349, 0.371] -> [0.21, 0.313]
+call light.driveway_left turn_on {"effect": "fade-7"}
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-mode="sequence"
+  light.driveway_left color_mode: "color_temp" -> "rgb"
+  light.driveway_left color_temp_kelvin: 5000 -> null
+  light.driveway_left effect: null -> "fade-7"
+  light.driveway_left hs_color: [19.243, 27.001] -> [277.143, 41.176]
+  light.driveway_left rgb_color: [206, 228, 255] -> [150, 215, 255]
+  light.driveway_left xy_color: [0.349, 0.371] -> [0.21, 0.313]
+call light.driveway_left turn_on {"effect": "flash"}
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-mode="sequence"
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-sequence|preset="flash"
+  light.driveway_left color_mode: "color_temp" -> "rgb"
+  light.driveway_left color_temp_kelvin: 5000 -> null
+  light.driveway_left effect: null -> "flash"
+  light.driveway_left hs_color: [19.243, 27.001] -> [277.143, 41.176]
+  light.driveway_left rgb_color: [206, 228, 255] -> [150, 215, 255]
+  light.driveway_left xy_color: [0.349, 0.371] -> [0.21, 0.313]
+call light.driveway_left turn_on {"effect": "focus"}
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-mode="sequence"
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-sequence|preset="custom"
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state color-sequence|custom="focus"
+  light.driveway_left color_mode: "color_temp" -> "rgb"
+  light.driveway_left color_temp_kelvin: 5000 -> null
+  light.driveway_left effect: null -> "focus"
+  light.driveway_left hs_color: [19.243, 27.001] -> [277.143, 41.176]
+  light.driveway_left rgb_color: [206, 228, 255] -> [150, 215, 255]
+  light.driveway_left xy_color: [0.349, 0.371] -> [0.21, 0.313]
+call light.driveway_right turn_on {}
+  nothing
+call light.driveway_right turn_off {}
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state power="off"
+  light.driveway_right brightness: 255 -> null
+  light.driveway_right color_mode: "color_temp" -> null
+  light.driveway_right color_temp_kelvin: 5000 -> null
+  light.driveway_right hs_color: [19.243, 27.001] -> null
+  light.driveway_right rgb_color: [206, 228, 255] -> null
+  light.driveway_right state: "on" -> "off"
+  light.driveway_right xy_color: [0.349, 0.371] -> null
+call light.driveway_right turn_on {"brightness": 100}
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state brightness=39
+  light.driveway_right brightness: 255 -> 99
+call light.driveway_right turn_on {"color_temp_kelvin": 2200}
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-temperature="2200"
+  light.driveway_right color_temp_kelvin: 5000 -> 2200
+  light.driveway_right hs_color: [19.243, 27.001] -> [29.797, 84.644]
+  light.driveway_right rgb_color: [206, 228, 255] -> [146, 255, 39]
+  light.driveway_right xy_color: [0.349, 0.371] -> [0.388, 0.579]
+call light.driveway_right turn_on {"color_temp_kelvin": 6500}
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-temperature="6500"
+  light.driveway_right color_temp_kelvin: 5000 -> 6500
+  light.driveway_right hs_color: [19.243, 27.001] -> [1.944, 49.231]
+  light.driveway_right rgb_color: [206, 228, 255] -> [250, 254, 255]
+  light.driveway_right xy_color: [0.349, 0.371] -> [0.326, 0.333]
+call light.driveway_right turn_on {"rgb_color": [10, 20, 30]}
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-mode="color"
+  light.driveway_right color_mode: "color_temp" -> "rgb"
+  light.driveway_right color_temp_kelvin: 5000 -> null
+  light.driveway_right hs_color: [19.243, 27.001] -> [210.0, 66.667]
+  light.driveway_right rgb_color: [206, 228, 255] -> [10, 20, 30]
+  light.driveway_right xy_color: [0.349, 0.371] -> [0.211, 0.25]
+call light.driveway_right turn_on {"rgb_color": [10, 20, 30], "brightness": 100}
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-mode="color"
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state brightness=39
+  light.driveway_right brightness: 255 -> 99
+  light.driveway_right color_mode: "color_temp" -> "rgb"
+  light.driveway_right color_temp_kelvin: 5000 -> null
+  light.driveway_right hs_color: [19.243, 27.001] -> [210.0, 66.667]
+  light.driveway_right rgb_color: [206, 228, 255] -> [10, 20, 30]
+  light.driveway_right xy_color: [0.349, 0.371] -> [0.211, 0.25]
+call light.driveway_right turn_on {"effect": "chill"}
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-mode="sequence"
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-sequence|preset="custom"
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-sequence|custom="chill"
+  light.driveway_right color_mode: "color_temp" -> "rgb"
+  light.driveway_right color_temp_kelvin: 5000 -> null
+  light.driveway_right effect: null -> "chill"
+  light.driveway_right hs_color: [19.243, 27.001] -> [0.0, 100.0]
+  light.driveway_right rgb_color: [206, 228, 255] -> [0, 0, 255]
+  light.driveway_right xy_color: [0.349, 0.371] -> [0.299, 0.701]
+call light.driveway_right turn_on {"effect": "christmas"}
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-mode="sequence"
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-sequence|preset="custom"
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-sequence|custom="christmas"
+  light.driveway_right color_mode: "color_temp" -> "rgb"
+  light.driveway_right color_temp_kelvin: 5000 -> null
+  light.driveway_right effect: null -> "christmas"
+  light.driveway_right hs_color: [19.243, 27.001] -> [0.0, 100.0]
+  light.driveway_right rgb_color: [206, 228, 255] -> [0, 0, 255]
+  light.driveway_right xy_color: [0.349, 0.371] -> [0.299, 0.701]
+call light.driveway_right turn_on {"effect": "clarity"}
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-mode="sequence"
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-sequence|preset="custom"
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-sequence|custom="clarity"
+  light.driveway_right color_mode: "color_temp" -> "rgb"
+  light.driveway_right color_temp_kelvin: 5000 -> null
+  light.driveway_right effect: null -> "clarity"
+  light.driveway_right hs_color: [19.243, 27.001] -> [0.0, 100.0]
+  light.driveway_right rgb_color: [206, 228, 255] -> [0, 0, 255]
+  light.driveway_right xy_color: [0.349, 0.371] -> [0.299, 0.701]
+call light.driveway_right turn_on {"effect": "dinner-party"}
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-mode="sequence"
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-sequence|preset="custom"
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-sequence|custom="dinner-party"
+  light.driveway_right color_mode: "color_temp" -> "rgb"
+  light.driveway_right color_temp_kelvin: 5000 -> null
+  light.driveway_right effect: null -> "dinner-party"
+  light.driveway_right hs_color: [19.243, 27.001] -> [0.0, 100.0]
+  light.driveway_right rgb_color: [206, 228, 255] -> [0, 0, 255]
+  light.driveway_right xy_color: [0.349, 0.371] -> [0.299, 0.701]
+call light.driveway_right turn_on {"effect": "fade-3"}
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-mode="sequence"
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-sequence|preset="fade-3"
+  light.driveway_right color_mode: "color_temp" -> "rgb"
+  light.driveway_right color_temp_kelvin: 5000 -> null
+  light.driveway_right effect: null -> "fade-3"
+  light.driveway_right hs_color: [19.243, 27.001] -> [0.0, 100.0]
+  light.driveway_right rgb_color: [206, 228, 255] -> [0, 0, 255]
+  light.driveway_right xy_color: [0.349, 0.371] -> [0.299, 0.701]
+call light.driveway_right turn_on {"effect": "fade-7"}
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-mode="sequence"
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-sequence|preset="fade-7"
+  light.driveway_right color_mode: "color_temp" -> "rgb"
+  light.driveway_right color_temp_kelvin: 5000 -> null
+  light.driveway_right effect: null -> "fade-7"
+  light.driveway_right hs_color: [19.243, 27.001] -> [0.0, 100.0]
+  light.driveway_right rgb_color: [206, 228, 255] -> [0, 0, 255]
+  light.driveway_right xy_color: [0.349, 0.371] -> [0.299, 0.701]
+call light.driveway_right turn_on {"effect": "flash"}
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-mode="sequence"
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-sequence|preset="flash"
+  light.driveway_right color_mode: "color_temp" -> "rgb"
+  light.driveway_right color_temp_kelvin: 5000 -> null
+  light.driveway_right effect: null -> "flash"
+  light.driveway_right hs_color: [19.243, 27.001] -> [0.0, 100.0]
+  light.driveway_right rgb_color: [206, 228, 255] -> [0, 0, 255]
+  light.driveway_right xy_color: [0.349, 0.371] -> [0.299, 0.701]
+call light.driveway_right turn_on {"effect": "focus"}
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-mode="sequence"
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-sequence|preset="custom"
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state color-sequence|custom="focus"
+  light.driveway_right color_mode: "color_temp" -> "rgb"
+  light.driveway_right color_temp_kelvin: 5000 -> null
+  light.driveway_right effect: null -> "focus"
+  light.driveway_right hs_color: [19.243, 27.001] -> [0.0, 100.0]
+  light.driveway_right rgb_color: [206, 228, 255] -> [0, 0, 255]
+  light.driveway_right xy_color: [0.349, 0.371] -> [0.299, 0.701]
+call light.office_fan turn_on {}
+  nothing
+call light.office_fan turn_off {}
+  sent put bc5e86f4-e575-499d-aff8-1a0023be277e/state power|light-power="off"
+  light.office_fan brightness: 204 -> null
+  light.office_fan color_mode: "color_temp" -> null
+  light.office_fan color_temp_kelvin: 3500 -> null
+  light.office_fan hs_color: [27.173, 44.774] -> null
+  light.office_fan rgb_color: [141, 193, 255] -> null
+  light.office_fan state: "on" -> "off"
+  light.office_fan xy_color: [0.374, 0.453] -> null
+call light.office_fan turn_on {"brightness": 100}
+  sent put bc5e86f4-e575-499d-aff8-1a0023be277e/state brightness=39
+  light.office_fan brightness: 204 -> 99
+call light.office_fan turn_on {"color_temp_kelvin": 2700}
+  sent put bc5e86f4-e575-499d-aff8-1a0023be277e/state color-temperature="2700K"
+  light.office_fan color_temp_kelvin: 3500 -> 2700
+  light.office_fan hs_color: [27.173, 44.774] -> [28.395, 65.723]
+  light.office_fan rgb_color: [141, 193, 255] -> [167, 255, 87]
+  light.office_fan xy_color: [0.374, 0.453] -> [0.388, 0.525]
+call light.office_fan turn_on {"color_temp_kelvin": 6500}
+  sent put bc5e86f4-e575-499d-aff8-1a0023be277e/state color-temperature="6500K"
+  light.office_fan color_temp_kelvin: 3500 -> 6500
+  light.office_fan hs_color: [27.173, 44.774] -> [1.944, 49.231]
+  light.office_fan rgb_color: [141, 193, 255] -> [250, 254, 255]
+  light.office_fan xy_color: [0.374, 0.453] -> [0.326, 0.333]
+call switch.smart_stake_timer_switch turn_on {}
+  sent put aaea5524-0c90-434c-8da0-132cbcb3be74/state power="on"
+  switch.smart_stake_timer_switch state: "off" -> "on"
+call switch.smart_stake_timer_switch turn_off {}
+  nothing
