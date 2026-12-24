@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from typing import Any
+
 from aioafero.v1 import AferoController, AferoModelResource
 from aioafero.v1.controllers.event import EventType
 from homeassistant.core import callback
@@ -10,6 +12,19 @@ from homeassistant.helpers.entity import Entity
 
 from .bridge import HubspaceBridge
 from .const import DOMAIN
+
+
+def as_number(value: Any) -> float | None:
+    """Return a value as a number, or None if it is something else.
+
+    Home Assistant refuses an entity that should show a number but does not.
+    """
+    if isinstance(value, int | float):
+        return value
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        return None
 
 
 class HubspaceBaseEntity(Entity):  # pylint: disable=hass-enforce-class-module
@@ -52,7 +67,7 @@ class HubspaceBaseEntity(Entity):  # pylint: disable=hass-enforce-class-module
             self.controller.subscribe(
                 self.handle_event,
                 id_filter=self.resource.id,
-                event_filter=EventType.RESOURCE_UPDATED,
+                event_filter=(EventType.RESOURCE_ADDED, EventType.RESOURCE_UPDATED),
             )
         )
 
@@ -74,5 +89,7 @@ class HubspaceBaseEntity(Entity):  # pylint: disable=hass-enforce-class-module
     def handle_event(self, event_type: EventType, resource) -> None:
         """Handle status event for this resource (or it's parent)."""
         self.logger.debug("Received status update for %s", self.entity_id)
+        # A part of a device that was gone for a while returns as a new object
+        self.resource = resource
         self.on_update()
         self.async_write_ha_state()

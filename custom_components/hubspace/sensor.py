@@ -12,7 +12,7 @@ from homeassistant.helpers.entity_platform import AddEntitiesCallback
 
 from .bridge import HubspaceBridge
 from .const import DOMAIN, SENSORS_GENERAL
-from .entity import HubspaceBaseEntity
+from .entity import HubspaceBaseEntity, as_number
 
 LOGGER = logging.getLogger(__name__)
 
@@ -35,7 +35,10 @@ class AferoSensorEntity(HubspaceBaseEntity, SensorEntity):
     @property
     def native_value(self) -> Any:
         """Return the current value."""
-        return self.resource.sensors[self._attr_name].value
+        value = self.resource.sensors[self._attr_name].value
+        if self.native_unit_of_measurement and as_number(value) is None:
+            return None
+        return value
 
 
 def get_sensors(

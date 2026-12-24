@@ -78,6 +78,11 @@ refused actions, a restart, and a device that leaves and returns. To regenerate:
 UPDATE_ENTITIES=1 uv run tox -e <pyXXX-haYYYYMM> -- tests/test_entity_actions_e2e.py::test_actions
 ```
 
+`tests/test_odd_values_e2e.py` gives every state in the dumps values nobody expects
+(nothing, unknown text, a number as text) and checks that no error is logged and every
+entity is back after a normal poll. It takes about two minutes and needs no update for
+a new dump.
+
 ## Overview
 
 Tests use [tox](https://tox.wiki/) with one environment per supported **Home Assistant release month**. Each environment installs:

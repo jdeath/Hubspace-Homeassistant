@@ -4,6 +4,14 @@ All notable changes to the Hubspace Home Assistant integration are documented he
 Release notes on GitHub Releases are kept in sync for recent versions so HACS update
 notifications stay useful.
 
+## Unreleased
+
+- Fix a light zone, or a switch such as speaker power, that no longer followed the
+  device after the cloud left it out of one update. It stayed that way until a restart.
+- A sensor or temperature with a value that is not a number shows as unknown. It
+  raised an error, which also kept the other entities of that device from updating,
+  and the sensor was missing if it happened at startup.
+
 ## 8.5.0
 
 - Require aioafero 9.5.0.

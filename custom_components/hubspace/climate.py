@@ -30,7 +30,7 @@ from homeassistant.helpers.entity_platform import AddEntitiesCallback
 
 from .bridge import HubspaceBridge
 from .const import DOMAIN
-from .entity import HubspaceBaseEntity
+from .entity import HubspaceBaseEntity, as_number
 
 
 class HubspaceThermostat(HubspaceBaseEntity, ClimateEntity):
@@ -62,7 +62,7 @@ class HubspaceThermostat(HubspaceBaseEntity, ClimateEntity):
     @property
     def current_temperature(self) -> float | None:
         """Returns the current temperature."""
-        return self.resource.temperature
+        return as_number(self.resource.temperature)
 
     @property
     def fan_mode(self) -> str | None:
@@ -149,17 +149,17 @@ class HubspaceThermostat(HubspaceBaseEntity, ClimateEntity):
     @property
     def target_temperature(self) -> float | None:
         """Returns the temperature that we are trying to reach."""
-        return self.resource.target_temperature
+        return as_number(self.resource.target_temperature)
 
     @property
     def target_temperature_high(self) -> float | None:
         """Returns the upper bound (cool) temperature when set to auto."""
-        return self.resource.target_temperature_range[1]
+        return as_number(self.resource.target_temperature_range[1])
 
     @property
     def target_temperature_low(self) -> float | None:
         """Returns the lower bound (heat) temperature when set to auto."""
-        return self.resource.target_temperature_range[0]
+        return as_number(self.resource.target_temperature_range[0])
 
     @property
     def target_temperature_step(self) -> float | None:
