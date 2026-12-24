@@ -1,0 +1,32 @@
+{
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "sensor.friendly_device_0_wifi_rssi": {
+    "unique_id": "9316543a-e908-4fe3-aeab-c95bf159942f.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-59",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "friendly-device-0 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  }
+}

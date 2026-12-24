@@ -1,0 +1,116 @@
+cloud 6608cddb-eced-4927-93ea-aaa6497e04cd available=false
+  light.friendly_device_0 state: "on" -> "unavailable"
+cloud 6608cddb-eced-4927-93ea-aaa6497e04cd color-mode="night-light"
+  light.friendly_device_0 brightness: 255 -> null
+  light.friendly_device_0 color_mode: "rgb" -> "onoff"
+  light.friendly_device_0 effect: null -> "Night Light Mode"
+  light.friendly_device_0 hs_color: [0.0, 100.0] -> null
+  light.friendly_device_0 rgb_color: [0, 0, 255] -> null
+  light.friendly_device_0 xy_color: [0.299, 0.701] -> null
+cloud 6608cddb-eced-4927-93ea-aaa6497e04cd color-mode="sequence"
+  light.friendly_device_0 effect: null -> "rainbow"
+cloud 6608cddb-eced-4927-93ea-aaa6497e04cd color-mode="white"
+  light.friendly_device_0 color_mode: "rgb" -> "color_temp"
+  light.friendly_device_0 color_temp_kelvin: null -> 4000
+  light.friendly_device_0 hs_color: [0.0, 100.0] -> [26.812, 34.87]
+  light.friendly_device_0 rgb_color: [0, 0, 255] -> [166, 206, 255]
+  light.friendly_device_0 xy_color: [0.299, 0.701] -> [0.365, 0.42]
+cloud 6608cddb-eced-4927-93ea-aaa6497e04cd color-rgb={"color-rgb": {"r": 10, "g": 20, "b": 30}}
+  light.friendly_device_0 hs_color: [0.0, 100.0] -> [210.0, 66.667]
+  light.friendly_device_0 rgb_color: [0, 0, 255] -> [10, 20, 30]
+  light.friendly_device_0 xy_color: [0.299, 0.701] -> [0.211, 0.25]
+cloud 6608cddb-eced-4927-93ea-aaa6497e04cd brightness=1
+  light.friendly_device_0 brightness: 255 -> 3
+cloud 6608cddb-eced-4927-93ea-aaa6497e04cd power="off"
+  light.friendly_device_0 brightness: 255 -> null
+  light.friendly_device_0 color_mode: "rgb" -> null
+  light.friendly_device_0 hs_color: [0.0, 100.0] -> null
+  light.friendly_device_0 rgb_color: [0, 0, 255] -> null
+  light.friendly_device_0 state: "on" -> "off"
+  light.friendly_device_0 xy_color: [0.299, 0.701] -> null
+call light.friendly_device_0 turn_on {}
+  nothing
+call light.friendly_device_0 turn_on after turn_off
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state power="on"
+call light.friendly_device_0 turn_off {}
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state power="off"
+  light.friendly_device_0 brightness: 255 -> null
+  light.friendly_device_0 color_mode: "rgb" -> null
+  light.friendly_device_0 hs_color: [0.0, 100.0] -> null
+  light.friendly_device_0 rgb_color: [0, 0, 255] -> null
+  light.friendly_device_0 state: "on" -> "off"
+  light.friendly_device_0 xy_color: [0.299, 0.701] -> null
+call light.friendly_device_0 turn_on {"brightness": 100}
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state brightness=39
+  light.friendly_device_0 brightness: 255 -> 99
+call light.friendly_device_0 turn_on {"color_temp_kelvin": 2700}
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-mode="white"
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-temperature="2700"
+  light.friendly_device_0 color_mode: "rgb" -> "color_temp"
+  light.friendly_device_0 color_temp_kelvin: null -> 2700
+  light.friendly_device_0 hs_color: [0.0, 100.0] -> [28.395, 65.723]
+  light.friendly_device_0 rgb_color: [0, 0, 255] -> [167, 255, 87]
+  light.friendly_device_0 xy_color: [0.299, 0.701] -> [0.388, 0.525]
+call light.friendly_device_0 turn_on {"color_temp_kelvin": 6500}
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-mode="white"
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-temperature="6500"
+  light.friendly_device_0 color_mode: "rgb" -> "color_temp"
+  light.friendly_device_0 color_temp_kelvin: null -> 6500
+  light.friendly_device_0 hs_color: [0.0, 100.0] -> [1.944, 49.231]
+  light.friendly_device_0 rgb_color: [0, 0, 255] -> [250, 254, 255]
+  light.friendly_device_0 xy_color: [0.299, 0.701] -> [0.326, 0.333]
+call light.friendly_device_0 turn_on {"rgb_color": [10, 20, 30]}
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  light.friendly_device_0 hs_color: [0.0, 100.0] -> [210.0, 66.667]
+  light.friendly_device_0 rgb_color: [0, 0, 255] -> [10, 20, 30]
+  light.friendly_device_0 xy_color: [0.299, 0.701] -> [0.211, 0.25]
+call light.friendly_device_0 turn_on {"rgb_color": [10, 20, 30], "brightness": 100}
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state brightness=39
+  light.friendly_device_0 brightness: 255 -> 99
+  light.friendly_device_0 hs_color: [0.0, 100.0] -> [210.0, 66.667]
+  light.friendly_device_0 rgb_color: [0, 0, 255] -> [10, 20, 30]
+  light.friendly_device_0 xy_color: [0.299, 0.701] -> [0.211, 0.25]
+call light.friendly_device_0 turn_on {"effect": "Night Light Mode"}
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-mode="night-light"
+  light.friendly_device_0 brightness: 255 -> null
+  light.friendly_device_0 color_mode: "rgb" -> "onoff"
+  light.friendly_device_0 effect: null -> "Night Light Mode"
+  light.friendly_device_0 hs_color: [0.0, 100.0] -> null
+  light.friendly_device_0 rgb_color: [0, 0, 255] -> null
+  light.friendly_device_0 xy_color: [0.299, 0.701] -> null
+call light.friendly_device_0 turn_on {"effect": "chill"}
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-mode="sequence"
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-sequence|preset="custom"
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-sequence|custom="chill"
+  light.friendly_device_0 effect: null -> "chill"
+call light.friendly_device_0 turn_on {"effect": "christmas"}
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-mode="sequence"
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-sequence|preset="custom"
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-sequence|custom="christmas"
+  light.friendly_device_0 effect: null -> "christmas"
+call light.friendly_device_0 turn_on {"effect": "cinco-de-mayo-fade"}
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-mode="sequence"
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-sequence|preset="custom"
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-sequence|custom="cinco-de-mayo-fade"
+  light.friendly_device_0 effect: null -> "cinco-de-mayo-fade"
+call light.friendly_device_0 turn_on {"effect": "clarity"}
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-mode="sequence"
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-sequence|preset="custom"
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-sequence|custom="clarity"
+  light.friendly_device_0 effect: null -> "clarity"
+call light.friendly_device_0 turn_on {"effect": "dinner-party"}
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-mode="sequence"
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-sequence|preset="custom"
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-sequence|custom="dinner-party"
+  light.friendly_device_0 effect: null -> "dinner-party"
+call light.friendly_device_0 turn_on {"effect": "diwali-fade"}
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-mode="sequence"
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-sequence|preset="custom"
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-sequence|custom="diwali-fade"
+  light.friendly_device_0 effect: null -> "diwali-fade"
+call light.friendly_device_0 turn_on {"effect": "easter-fade"}
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-mode="sequence"
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-sequence|preset="custom"
+  sent put 6608cddb-eced-4927-93ea-aaa6497e04cd/state color-sequence|custom="easter-fade"
+  light.friendly_device_0 effect: null -> "easter-fade"

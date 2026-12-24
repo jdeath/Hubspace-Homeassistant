@@ -1,0 +1,93 @@
+{
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "light.friendly_device_0": {
+    "unique_id": "491f58d9-fbec-4dd9-bee7-c2fa58d017b4",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "brightness": 255,
+      "color_mode": "color_temp",
+      "color_temp_kelvin": 3000,
+      "effect": null,
+      "effect_list": [
+        "chill",
+        "christmas",
+        "cinco-de-mayo-fade",
+        "clarity",
+        "dinner-party",
+        "diwali-fade",
+        "easter-fade",
+        "fade-3",
+        "fade-7",
+        "flash",
+        "focus",
+        "getting-ready",
+        "halloween-fade",
+        "hanukkah-fade",
+        "july-4th",
+        "jump-3",
+        "jump-7",
+        "moonlight",
+        "nightlight",
+        "rainbow",
+        "sleep",
+        "sound-to-sleep",
+        "st-patricks-day-fade",
+        "valentines-day",
+        "wake-up"
+      ],
+      "friendly_name": "friendly-device-0",
+      "hs_color": [27.825, 56.895],
+      "max_color_temp_kelvin": 6500,
+      "min_color_temp_kelvin": 2200,
+      "rgb_color": [110, 177, 255],
+      "supported_color_modes": ["color_temp", "rgb"],
+      "supported_features": 4,
+      "xy_color": [0.383, 0.496]
+    }
+  },
+  "number.friendly_device_0_effect_speed": {
+    "unique_id": "491f58d9-fbec-4dd9-bee7-c2fa58d017b4.('speed', 'color-sequence')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "1",
+    "attributes": {
+      "friendly_name": "friendly-device-0 Effect Speed",
+      "max": 10,
+      "min": -10,
+      "mode": "auto",
+      "step": 1,
+      "unit_of_measurement": "speed"
+    }
+  },
+  "sensor.friendly_device_0_wifi_rssi": {
+    "unique_id": "491f58d9-fbec-4dd9-bee7-c2fa58d017b4.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-50",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "friendly-device-0 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  }
+}

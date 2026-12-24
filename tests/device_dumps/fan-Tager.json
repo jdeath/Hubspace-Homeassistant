@@ -1,0 +1,742 @@
+[
+  {
+    "id": "e6ddeb2f-f049-4c0d-82f1-8f2511319740",
+    "device_id": "d9323e1c-d964-45cd-9f5c-5ef7fe7b159a",
+    "model": "Tager",
+    "device_class": "fan",
+    "default_name": "Ceiling Fan",
+    "default_image": "ceiling-fan-slender-icon",
+    "friendly_name": "friendly-device-0",
+    "functions": [
+      {
+        "functionClass": "error-flag",
+        "functionInstance": "acz-error",
+        "type": "boolean",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "no-error",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "406"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "error-flag",
+        "functionInstance": "storage-error",
+        "type": "boolean",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "storage-error",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "405"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "timer",
+        "functionInstance": "fan-power",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "timer-1",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "50"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 1440,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "toggle",
+        "functionInstance": "comfort-breeze",
+        "type": "category",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "enabled",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "8",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "disabled",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "8",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "fan-reverse",
+        "functionInstance": "fan-reverse",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "in-progress",
+            "hints": ["voice-hidden"],
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "7",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "reverse",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "7",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "forward",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "7",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "fan-speed",
+        "functionInstance": "fan-speed",
+        "type": "category",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "fan-speed-9-100",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "6",
+                "value": "100"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "fan-speed-9-090",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "6",
+                "value": "90"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "fan-speed-9-080",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "6",
+                "value": "80"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "fan-speed-9-070",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "6",
+                "value": "70"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "fan-speed-9-060",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "6",
+                "value": "60"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "fan-speed-9-050",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "6",
+                "value": "50"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "fan-speed-9-040",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "6",
+                "value": "40"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "fan-speed-9-030",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "6",
+                "value": "30"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "fan-speed-9-020",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "6",
+                "value": "20"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "fan-speed-000",
+            "hints": ["hidden"],
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "6",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "power",
+        "functionInstance": "fan-power",
+        "type": "category",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "3",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "3",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "error-flag",
+        "value": false,
+        "lastUpdateTime": 0,
+        "functionInstance": "acz-error"
+      },
+      {
+        "functionClass": "error-flag",
+        "value": false,
+        "lastUpdateTime": 0,
+        "functionInstance": "storage-error"
+      },
+      {
+        "functionClass": "timer",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": "fan-power"
+      },
+      {
+        "functionClass": "toggle",
+        "value": "disabled",
+        "lastUpdateTime": 0,
+        "functionInstance": "comfort-breeze"
+      },
+      {
+        "functionClass": "fan-reverse",
+        "value": "forward",
+        "lastUpdateTime": 0,
+        "functionInstance": "fan-reverse"
+      },
+      {
+        "functionClass": "fan-speed",
+        "value": "fan-speed-9-100",
+        "lastUpdateTime": 0,
+        "functionInstance": "fan-speed"
+      },
+      {
+        "functionClass": "power",
+        "value": "off",
+        "lastUpdateTime": 0,
+        "functionInstance": "fan-power"
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "42f8cc9b-0317-4b6c-aec5-993296199a65",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -50,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "75253d2e-ecc6-4ea1-9ddd-3512fcce0542",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": false,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": false,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": false,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "c35c3601-a33f-4e5d-9891-0d5a0afb57d1",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [
+      {
+        "functionClass": "available",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "visible",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "direct",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "type": "object",
+        "schedulable": null,
+        "functionInstance": "system-device-location",
+        "_opts": {}
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "error-flag",
+        "type": "boolean",
+        "schedulable": false,
+        "functionInstance": "acz-error",
+        "_opts": {}
+      },
+      {
+        "functionClass": "error-flag",
+        "type": "boolean",
+        "schedulable": false,
+        "functionInstance": "storage-error",
+        "_opts": {}
+      },
+      {
+        "functionClass": "timer",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "fan-power",
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 1440,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "toggle",
+        "type": "category",
+        "schedulable": true,
+        "functionInstance": "comfort-breeze",
+        "_opts": {
+          "values": ["enabled", "disabled"],
+          "categoryValues": [
+            {
+              "name": "enabled",
+              "values": ["1"]
+            },
+            {
+              "name": "disabled",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "fan-reverse",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": "fan-reverse",
+        "_opts": {
+          "values": ["in-progress", "reverse", "forward"],
+          "categoryValues": [
+            {
+              "name": "in-progress",
+              "hints": ["voice-hidden"],
+              "values": ["2"]
+            },
+            {
+              "name": "reverse",
+              "values": ["1"]
+            },
+            {
+              "name": "forward",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "fan-speed",
+        "type": "category",
+        "schedulable": true,
+        "functionInstance": "fan-speed",
+        "_opts": {
+          "values": [
+            "fan-speed-9-100",
+            "fan-speed-9-090",
+            "fan-speed-9-080",
+            "fan-speed-9-070",
+            "fan-speed-9-060",
+            "fan-speed-9-050",
+            "fan-speed-9-040",
+            "fan-speed-9-030",
+            "fan-speed-9-020",
+            "fan-speed-000"
+          ],
+          "categoryValues": [
+            {
+              "name": "fan-speed-9-100",
+              "values": ["100"]
+            },
+            {
+              "name": "fan-speed-9-090",
+              "values": ["90"]
+            },
+            {
+              "name": "fan-speed-9-080",
+              "values": ["80"]
+            },
+            {
+              "name": "fan-speed-9-070",
+              "values": ["70"]
+            },
+            {
+              "name": "fan-speed-9-060",
+              "values": ["60"]
+            },
+            {
+              "name": "fan-speed-9-050",
+              "values": ["50"]
+            },
+            {
+              "name": "fan-speed-9-040",
+              "values": ["40"]
+            },
+            {
+              "name": "fan-speed-9-030",
+              "values": ["30"]
+            },
+            {
+              "name": "fan-speed-9-020",
+              "values": ["20"]
+            },
+            {
+              "name": "fan-speed-000",
+              "hints": ["hidden"],
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "power",
+        "type": "category",
+        "schedulable": true,
+        "functionInstance": "fan-power",
+        "_opts": {
+          "values": ["on", "off"],
+          "categoryValues": [
+            {
+              "name": "on",
+              "values": ["1"]
+            },
+            {
+              "name": "off",
+              "values": ["0"]
+            }
+          ]
+        }
+      }
+    ],
+    "children": [],
+    "manufacturerName": "Home Decorators Collection",
+    "split": null,
+    "version_data": null
+  }
+]

@@ -1,0 +1,1893 @@
+[
+  {
+    "id": "6f17133e-685a-4989-9b84-0168f2d159b1",
+    "device_id": "4fd50204-dd2f-4c73-96e6-c85e2f7923a4",
+    "model": "TBD",
+    "device_class": "light",
+    "default_name": "Stake Light",
+    "default_image": "litesun-stake-timer-light-icon",
+    "friendly_name": "friendly-device-0",
+    "functions": [
+      {
+        "functionClass": "timer",
+        "functionInstance": "light",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "timer-2",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "51"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 1440,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "power",
+        "functionInstance": "light",
+        "type": "category",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "3",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "3",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "timer",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": "light"
+      },
+      {
+        "functionClass": "power",
+        "value": "on",
+        "lastUpdateTime": 0,
+        "functionInstance": "light"
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "dd5f6fb3-2dc2-4635-ad46-e7b8dc1036bc",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -62,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "daa7f477-740b-4e61-86a8-d1d1d60d98d9",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "4e227221-890f-4e9b-a98e-2694ef69159d",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [],
+    "children": [],
+    "manufacturerName": "Defiant",
+    "split": null,
+    "version_data": null
+  },
+  {
+    "id": "6e8787d0-4142-4f96-800f-d2fa035fe611",
+    "device_id": "816791e1-89cb-4f9e-9259-ff9f8f2f0364",
+    "model": "TBD",
+    "device_class": "light",
+    "default_name": "Stake Light",
+    "default_image": "litesun-stake-timer-light-icon",
+    "friendly_name": "friendly-device-1",
+    "functions": [
+      {
+        "functionClass": "timer",
+        "functionInstance": "light",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "timer-2",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "51"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 1440,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "power",
+        "functionInstance": "light",
+        "type": "category",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "3",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "3",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "timer",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": "light"
+      },
+      {
+        "functionClass": "power",
+        "value": "on",
+        "lastUpdateTime": 0,
+        "functionInstance": "light"
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "a76787e4-0d08-4808-8372-c02cf89ebd8e",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -51,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "808cf40c-a530-4f6b-9a41-f3f2f187d3ef",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "c69397ae-78c6-4d7a-9583-d47381e2ef72",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [],
+    "children": [],
+    "manufacturerName": "Defiant",
+    "split": null,
+    "version_data": null
+  },
+  {
+    "id": "e920efcb-8f97-4405-8a01-f0c9e6e58c56",
+    "device_id": "4fd50204-dd2f-4c73-96e6-c85e2f7923a4",
+    "model": "TBD",
+    "device_class": "power-outlet",
+    "default_name": "Smart Stake Timer",
+    "default_image": "litesun-stake-timer-light-icon",
+    "friendly_name": "friendly-device-2",
+    "functions": [
+      {
+        "functionClass": "dark-mode",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "90",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "90",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "micro-hub-soul-mates",
+        "type": "string",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "soul-mate",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65073",
+                "format": "string"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "abc-state",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "transmitter-initialized",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "uninitialized",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "receiver-key-mismatch",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "receiver-initialized",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "power",
+        "functionInstance": "primary",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "1",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "1",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "abc-receiver-keys",
+        "type": "object",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "abc-receiver-keys",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65080",
+                "format": "abc-manager-key-array"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "dark-mode",
+        "value": "off",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "abc-state",
+        "value": "uninitialized",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "power",
+        "value": "on",
+        "lastUpdateTime": 0,
+        "functionInstance": "primary"
+      },
+      {
+        "functionClass": "abc-receiver-keys",
+        "value": null,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "80172029-8c3c-41f9-ac34-906a3b27cfff",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -62,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "cf2a18c2-5d64-4652-889a-78eb4f272c94",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "32b76dc9-0f10-43f2-84c7-454883e96ef9",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [],
+    "children": [
+      "1d3a96e8-a4c2-4bca-9695-5b9099bd53c5",
+      "6f17133e-685a-4989-9b84-0168f2d159b1"
+    ],
+    "manufacturerName": "Defiant",
+    "split": null,
+    "version_data": null
+  },
+  {
+    "id": "c3bacc93-07eb-442a-85c6-da47a077be0b",
+    "device_id": "b9c287b2-3dd2-4c58-a907-eefe0302462c",
+    "model": "",
+    "device_class": "power-outlet",
+    "default_name": "Smart Stake Timer",
+    "default_image": "smart-stake-timer-icon",
+    "friendly_name": "friendly-device-3",
+    "functions": [
+      {
+        "functionClass": "power",
+        "type": "category",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "timer",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "timer",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "50"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 1440,
+              "step": 1
+            }
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "power",
+        "value": "on",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "timer",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "ffd9647f-2789-4bf6-affd-aad5ced67f89",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -79,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "5347538b-6585-44cf-bca0-66e202db53ae",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": false,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": false,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": false,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "0da8eb16-ca4f-4126-90de-e181582c2dc9",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [],
+    "children": [],
+    "manufacturerName": "Defiant",
+    "split": null,
+    "version_data": null
+  },
+  {
+    "id": "e9952806-7a01-4123-acd6-3b9bab319302",
+    "device_id": "73a0776c-aecc-4582-b30b-d2053b132766",
+    "model": "",
+    "device_class": "power-outlet",
+    "default_name": "Smart Stake Timer",
+    "default_image": "smart-stake-timer-icon",
+    "friendly_name": "friendly-device-4",
+    "functions": [
+      {
+        "functionClass": "power",
+        "type": "category",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "timer",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "timer",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "50"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 1440,
+              "step": 1
+            }
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "power",
+        "value": "on",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "timer",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "fe0ddccf-ef0c-4986-97cf-cbdd491aa10e",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -55,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "97ba9b33-2b26-4aa0-95ea-700354f49340",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": false,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": false,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": false,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "7e626b4e-ce83-4642-8eb7-8d15fe7c8bf3",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [],
+    "children": [],
+    "manufacturerName": "Defiant",
+    "split": null,
+    "version_data": null
+  },
+  {
+    "id": "ce481496-605c-4310-ba47-fcea2f57b27d",
+    "device_id": "4d928eec-8308-47be-983d-0793ed4eb358",
+    "model": "",
+    "device_class": "power-outlet",
+    "default_name": "Smart Stake Timer",
+    "default_image": "smart-stake-timer-icon",
+    "friendly_name": "friendly-device-5",
+    "functions": [
+      {
+        "functionClass": "power",
+        "type": "category",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "timer",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "timer",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "50"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 1440,
+              "step": 1
+            }
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "power",
+        "value": "on",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "timer",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "81a4ec64-abc4-49b6-a9be-2a5870dffb5b",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -46,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "298ce270-99c3-44a5-99a0-b9558a759040",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "f6b10f0d-5574-4388-99dd-6c6c9d7a5c00",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [],
+    "children": [],
+    "manufacturerName": "Defiant",
+    "split": null,
+    "version_data": null
+  },
+  {
+    "id": "9848002c-2f9d-47f9-850e-4e66644b8c83",
+    "device_id": "f45aa514-4e59-488b-ba92-5237aceb13b8",
+    "model": "",
+    "device_class": "power-outlet",
+    "default_name": "Smart Stake Timer",
+    "default_image": "smart-stake-timer-icon",
+    "friendly_name": "friendly-device-6",
+    "functions": [
+      {
+        "functionClass": "power",
+        "type": "category",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "timer",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "timer",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "50"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 1440,
+              "step": 1
+            }
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "power",
+        "value": "on",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "timer",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "3970f761-0ec2-4f4a-83fc-fa470e1a5ba7",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -57,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "fd0d3fe1-68ef-4c7b-b2d1-64560cd08f6e",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "2f41d95f-0820-4d96-9987-2b4f58e316cc",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [],
+    "children": [],
+    "manufacturerName": "Defiant",
+    "split": null,
+    "version_data": null
+  },
+  {
+    "id": "a666a14c-e10c-47d8-b328-f28b7da7e11c",
+    "device_id": "85cca743-acd2-4a1d-ade4-5cd8106aae5e",
+    "model": "",
+    "device_class": "power-outlet",
+    "default_name": "Smart Stake Timer",
+    "default_image": "smart-stake-timer-icon",
+    "friendly_name": "friendly-device-7",
+    "functions": [
+      {
+        "functionClass": "power",
+        "type": "category",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "timer",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "timer",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "50"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 1440,
+              "step": 1
+            }
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "power",
+        "value": "on",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "timer",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "a64c6da0-2e6d-4729-b3e7-d066cc345c71",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -23,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "ecbe7035-e8a5-40db-b822-29bdd2ec1dfa",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "b8a294b3-dddb-4ce2-903d-8fe62c1da557",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [],
+    "children": [],
+    "manufacturerName": "Defiant",
+    "split": null,
+    "version_data": null
+  },
+  {
+    "id": "6f6330a3-5d7f-42f3-b7af-f9567e12c11b",
+    "device_id": "816791e1-89cb-4f9e-9259-ff9f8f2f0364",
+    "model": "TBD",
+    "device_class": "power-outlet",
+    "default_name": "Smart Stake Timer",
+    "default_image": "litesun-stake-timer-light-icon",
+    "friendly_name": "friendly-device-8",
+    "functions": [
+      {
+        "functionClass": "dark-mode",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "90",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "90",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "micro-hub-soul-mates",
+        "type": "string",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "soul-mate",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65073",
+                "format": "string"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "abc-state",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "transmitter-initialized",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "uninitialized",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "receiver-key-mismatch",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "receiver-initialized",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "power",
+        "functionInstance": "primary",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "1",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "1",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "abc-receiver-keys",
+        "type": "object",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "abc-receiver-keys",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65080",
+                "format": "abc-manager-key-array"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "dark-mode",
+        "value": "off",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "abc-state",
+        "value": "uninitialized",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "power",
+        "value": "on",
+        "lastUpdateTime": 0,
+        "functionInstance": "primary"
+      },
+      {
+        "functionClass": "abc-receiver-keys",
+        "value": null,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "41fcb391-beb6-4b3f-8437-e5ccc173fc3a",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -51,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "37dec756-947f-4422-a711-9776f80d2559",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "1f08a1d4-5eb7-4476-bc5d-da6618ede12e",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [],
+    "children": [
+      "0367c92c-7864-405a-a7f9-5422f56717d6",
+      "6e8787d0-4142-4f96-800f-d2fa035fe611"
+    ],
+    "manufacturerName": "Defiant",
+    "split": null,
+    "version_data": null
+  },
+  {
+    "id": "0367c92c-7864-405a-a7f9-5422f56717d6",
+    "device_id": "816791e1-89cb-4f9e-9259-ff9f8f2f0364",
+    "model": "TBD",
+    "device_class": "power-outlet",
+    "default_name": "Stake Outlets",
+    "default_image": "litesun-stake-timer-light-icon",
+    "friendly_name": "friendly-device-9",
+    "functions": [
+      {
+        "functionClass": "timer",
+        "functionInstance": "outlets",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "timer-1",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "50"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 1440,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "power",
+        "functionInstance": "outlets",
+        "type": "category",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "timer",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": "outlets"
+      },
+      {
+        "functionClass": "power",
+        "value": "on",
+        "lastUpdateTime": 0,
+        "functionInstance": "outlets"
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "3cf1afd8-5b96-4b56-a6f6-55d6fd7a6543",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -51,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "dc1bce14-1180-4bbd-9e4d-ca58f0dec330",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "c5323869-fe3c-4bd4-82b6-9778fd08f547",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [],
+    "children": [],
+    "manufacturerName": "Defiant",
+    "split": null,
+    "version_data": null
+  },
+  {
+    "id": "1d3a96e8-a4c2-4bca-9695-5b9099bd53c5",
+    "device_id": "4fd50204-dd2f-4c73-96e6-c85e2f7923a4",
+    "model": "TBD",
+    "device_class": "power-outlet",
+    "default_name": "Stake Outlets",
+    "default_image": "litesun-stake-timer-light-icon",
+    "friendly_name": "friendly-device-10",
+    "functions": [
+      {
+        "functionClass": "timer",
+        "functionInstance": "outlets",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "timer-1",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "50"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 1440,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "power",
+        "functionInstance": "outlets",
+        "type": "category",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "timer",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": "outlets"
+      },
+      {
+        "functionClass": "power",
+        "value": "off",
+        "lastUpdateTime": 0,
+        "functionInstance": "outlets"
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "4f6a4777-6429-432d-8878-26930d8b8171",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -62,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "356e6eb2-fad0-4ab1-aa6a-7289bc150454",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "ab24329e-cce0-4a08-b7a1-ac3e9a723a75",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [],
+    "children": [],
+    "manufacturerName": "Defiant",
+    "split": null,
+    "version_data": null
+  }
+]

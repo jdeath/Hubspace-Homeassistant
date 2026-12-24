@@ -1,0 +1,128 @@
+{
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "cover.friendly_device_0_friendly_device_1": {
+    "unique_id": "893cd2f5-a618-4855-bcff-388ad78f8556",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "open",
+    "attributes": {
+      "current_position": 100,
+      "device_class": "blind",
+      "friendly_name": "friendly-device-0 friendly-device-1",
+      "is_closed": false,
+      "supported_features": 15
+    }
+  },
+  "cover.friendly_device_0_friendly_device_2": {
+    "unique_id": "d3c1b4c7-c396-4ffd-8377-a7589da55636",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "open",
+    "attributes": {
+      "current_position": 100,
+      "device_class": "blind",
+      "friendly_name": "friendly-device-0 friendly-device-2",
+      "is_closed": false,
+      "supported_features": 15
+    }
+  },
+  "cover.friendly_device_0_friendly_device_3": {
+    "unique_id": "c0c4fbd8-aa2d-4cb4-ba67-39e4048bd877",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "open",
+    "attributes": {
+      "current_position": 100,
+      "device_class": "blind",
+      "friendly_name": "friendly-device-0 friendly-device-3",
+      "is_closed": false,
+      "supported_features": 15
+    }
+  },
+  "cover.friendly_device_0_friendly_device_4": {
+    "unique_id": "fc46db0d-4172-4dcf-9ce6-c3ba1b3a2f72",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "open",
+    "attributes": {
+      "current_position": 100,
+      "device_class": "blind",
+      "friendly_name": "friendly-device-0 friendly-device-4",
+      "is_closed": false,
+      "supported_features": 15
+    }
+  },
+  "cover.friendly_device_0_friendly_device_5": {
+    "unique_id": "8d5f10f0-93fa-48a4-a684-37b1806b8712",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "open",
+    "attributes": {
+      "current_position": 100,
+      "device_class": "blind",
+      "friendly_name": "friendly-device-0 friendly-device-5",
+      "is_closed": false,
+      "supported_features": 15
+    }
+  },
+  "cover.friendly_device_0_friendly_device_6": {
+    "unique_id": "33ef549d-dd42-413a-b58d-54584fbb175d",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "open",
+    "attributes": {
+      "current_position": 100,
+      "device_class": "blind",
+      "friendly_name": "friendly-device-0 friendly-device-6",
+      "is_closed": false,
+      "supported_features": 15
+    }
+  },
+  "sensor.friendly_device_0_wifi_rssi": {
+    "unique_id": "3e26b24d-bb1b-41b8-a14f-6d79860fb477.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-39",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "friendly-device-0 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  },
+  "sensor.friendly_device_0_wifi_setup_state": {
+    "unique_id": "3e26b24d-bb1b-41b8-a14f-6d79860fb477.wifi-setup-state",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "connected",
+    "attributes": {
+      "friendly_name": "friendly-device-0 wifi-setup-state"
+    }
+  },
+  "sensor.friendly_device_0_wifi_steady_state": {
+    "unique_id": "3e26b24d-bb1b-41b8-a14f-6d79860fb477.wifi-steady-state",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "connected",
+    "attributes": {
+      "friendly_name": "friendly-device-0 wifi-steady-state"
+    }
+  }
+}

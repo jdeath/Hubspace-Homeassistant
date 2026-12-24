@@ -27,6 +27,8 @@ cloud 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5 power="off"
   light.christmas_tree state: "on" -> "off"
 call light.christmas_tree turn_on {}
   nothing
+call light.christmas_tree turn_on after turn_off
+  sent put 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5/state power="on"
 call light.christmas_tree turn_off {}
   sent put 67ec43ea-1d78-4fb9-ae8b-52b58f8214f5/state power="off"
   light.christmas_tree brightness: 84 -> null

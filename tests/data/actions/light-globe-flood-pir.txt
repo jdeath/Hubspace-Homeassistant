@@ -18,6 +18,8 @@ call light.motion_light turn_on {}
   light.motion_light state: "off" -> "on"
 call light.motion_light turn_off {}
   nothing
+call light.motion_light turn_off after turn_on
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state power="off"
 call light.motion_light turn_on {"brightness": 100}
   sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state power="on"
   sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state color-mode="white"
@@ -145,11 +147,15 @@ call light.motion_light turn_on {"effect": "rainbow"}
   light.motion_light xy_color: null -> [0.456, 0.5]
 call switch.motion_light_light_sensor_enabled turn_on {}
   nothing
+call switch.motion_light_light_sensor_enabled turn_on after turn_off
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state toggle|light-sensor-enabled="on"
 call switch.motion_light_light_sensor_enabled turn_off {}
   sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state toggle|light-sensor-enabled="off"
   switch.motion_light_light_sensor_enabled state: "on" -> "off"
 call switch.motion_light_motion_detection_enabled turn_on {}
   nothing
+call switch.motion_light_motion_detection_enabled turn_on after turn_off
+  sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state toggle|motion-detection-enabled="on"
 call switch.motion_light_motion_detection_enabled turn_off {}
   sent put c12e2c2c-c009-41bb-963f-d4f3a77d6928/state toggle|motion-detection-enabled="off"
   switch.motion_light_motion_detection_enabled state: "on" -> "off"

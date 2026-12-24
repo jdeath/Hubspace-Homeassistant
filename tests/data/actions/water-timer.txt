@@ -27,6 +27,8 @@ call valve.friendly_device_0_spigot_1 open_valve {}
   valve.friendly_device_0_spigot_1 state: "closed" -> "open"
 call valve.friendly_device_0_spigot_1 close_valve {}
   nothing
+call valve.friendly_device_0_spigot_1 close_valve after open_valve
+  sent put 60eb18c9-8510-4bcd-be3f-493dfb351268/state toggle|spigot-1="off"
 call valve.friendly_device_0_spigot_1_2 open_valve {}
   sent put c2943f90-d2e6-48c7-a636-a86bd317ec36/state toggle|spigot-1="on"
   valve.friendly_device_0_spigot_1_2 current_position: 0 -> 100
@@ -34,8 +36,12 @@ call valve.friendly_device_0_spigot_1_2 open_valve {}
   valve.friendly_device_0_spigot_1_2 state: "closed" -> "open"
 call valve.friendly_device_0_spigot_1_2 close_valve {}
   nothing
+call valve.friendly_device_0_spigot_1_2 close_valve after open_valve
+  sent put c2943f90-d2e6-48c7-a636-a86bd317ec36/state toggle|spigot-1="off"
 call valve.friendly_device_0_spigot_2 open_valve {}
   nothing
+call valve.friendly_device_0_spigot_2 open_valve after close_valve
+  sent put 60eb18c9-8510-4bcd-be3f-493dfb351268/state toggle|spigot-2="on"
 call valve.friendly_device_0_spigot_2 close_valve {}
   sent put 60eb18c9-8510-4bcd-be3f-493dfb351268/state toggle|spigot-2="off"
   valve.friendly_device_0_spigot_2 current_position: 100 -> 0
@@ -48,3 +54,5 @@ call valve.friendly_device_0_spigot_2_2 open_valve {}
   valve.friendly_device_0_spigot_2_2 state: "closed" -> "open"
 call valve.friendly_device_0_spigot_2_2 close_valve {}
   nothing
+call valve.friendly_device_0_spigot_2_2 close_valve after open_valve
+  sent put c2943f90-d2e6-48c7-a636-a86bd317ec36/state toggle|spigot-2="off"

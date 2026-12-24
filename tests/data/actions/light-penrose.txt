@@ -35,6 +35,8 @@ cloud 8cf78a6c-98cd-4226-b5ff-47f3caf951d9 power="off"
   light.vanity_bar_light state: "on" -> "off"
 call light.vanity_bar_light turn_on {}
   nothing
+call light.vanity_bar_light turn_on after turn_off
+  sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state power="on"
 call light.vanity_bar_light turn_off {}
   sent put 8cf78a6c-98cd-4226-b5ff-47f3caf951d9/state power="off"
   light.vanity_bar_light color_mode: "onoff" -> null

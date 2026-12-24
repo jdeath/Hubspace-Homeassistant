@@ -45,6 +45,8 @@ cloud d3e61c24-eca8-4f29-86b2-a8eec1d97fed power|main="off"
   light.dining_room_light_1_main xy_color: [0.383, 0.496] -> null
 call light.dining_room_light_1_main turn_on {}
   nothing
+call light.dining_room_light_1_main turn_on after turn_off
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state power|main="on"
 call light.dining_room_light_1_main turn_off {}
   sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state power|main="off"
   light.dining_room_light_1_main brightness: 255 -> null
@@ -95,6 +97,8 @@ call light.dining_room_light_1_trim turn_on {}
   light.dining_room_light_1_trim state: "off" -> "on"
 call light.dining_room_light_1_trim turn_off {}
   nothing
+call light.dining_room_light_1_trim turn_off after turn_on
+  sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state power|trim="off"
 call light.dining_room_light_1_trim turn_on {"brightness": 100}
   sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state power|trim="on"
   sent put d3e61c24-eca8-4f29-86b2-a8eec1d97fed/state color-mode|trim="white"

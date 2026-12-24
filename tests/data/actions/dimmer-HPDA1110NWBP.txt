@@ -11,6 +11,8 @@ call light.laundry_room turn_on {}
   light.laundry_room state: "off" -> "on"
 call light.laundry_room turn_off {}
   nothing
+call light.laundry_room turn_off after turn_on
+  sent put ebda9f3b-05bc-4764-a9f7-e2d52f707130/state power|gang-1="off"
 call light.laundry_room turn_on {"brightness": 100}
   sent put ebda9f3b-05bc-4764-a9f7-e2d52f707130/state power|gang-1="on"
   sent put ebda9f3b-05bc-4764-a9f7-e2d52f707130/state brightness|gang-1=39

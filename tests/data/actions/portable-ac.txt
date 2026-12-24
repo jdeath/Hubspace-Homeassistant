@@ -46,3 +46,5 @@ call switch.garage_ac_switch turn_on {}
   switch.garage_ac_switch state: "off" -> "on"
 call switch.garage_ac_switch turn_off {}
   nothing
+call switch.garage_ac_switch turn_off after turn_on
+  sent put 8d0414d6-a7f7-4bdb-99d5-d866318ff559/state power="off"

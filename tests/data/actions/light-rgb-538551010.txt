@@ -1,0 +1,166 @@
+cloud cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64 available=false
+  light.friendly_device_0 state: "on" -> "unavailable"
+cloud cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64 color-mode="circadian-rhythm"
+  light.friendly_device_0 color_mode: "color_temp" -> "rgb"
+  light.friendly_device_0 color_temp_kelvin: 5000 -> null
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [21.964, 44.622]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [139, 180, 251]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.362, 0.462]
+cloud cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64 color-mode="sequence"
+  light.friendly_device_0 color_mode: "color_temp" -> "rgb"
+  light.friendly_device_0 color_temp_kelvin: 5000 -> null
+  light.friendly_device_0 effect: null -> "rainbow"
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [21.964, 44.622]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [139, 180, 251]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.362, 0.462]
+cloud cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64 color-mode="color"
+  light.friendly_device_0 color_mode: "color_temp" -> "rgb"
+  light.friendly_device_0 color_temp_kelvin: 5000 -> null
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [21.964, 44.622]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [139, 180, 251]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.362, 0.462]
+cloud cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64 color-temperature=2200
+  light.friendly_device_0 color_temp_kelvin: 5000 -> 2200
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [29.797, 84.644]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [146, 255, 39]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.388, 0.579]
+cloud cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64 color-temperature=6500
+  light.friendly_device_0 color_temp_kelvin: 5000 -> 6500
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [1.944, 49.231]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [250, 254, 255]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.326, 0.333]
+cloud cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64 brightness=1
+  light.friendly_device_0 brightness: 255 -> 3
+cloud cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64 power="off"
+  light.friendly_device_0 brightness: 255 -> null
+  light.friendly_device_0 color_mode: "color_temp" -> null
+  light.friendly_device_0 color_temp_kelvin: 5000 -> null
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> null
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> null
+  light.friendly_device_0 state: "on" -> "off"
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> null
+call light.friendly_device_0 turn_on {}
+  nothing
+call light.friendly_device_0 turn_on after turn_off
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state power="on"
+call light.friendly_device_0 turn_off {}
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state power="off"
+  light.friendly_device_0 brightness: 255 -> null
+  light.friendly_device_0 color_mode: "color_temp" -> null
+  light.friendly_device_0 color_temp_kelvin: 5000 -> null
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> null
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> null
+  light.friendly_device_0 state: "on" -> "off"
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> null
+call light.friendly_device_0 turn_on {"brightness": 100}
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state brightness=39
+  light.friendly_device_0 brightness: 255 -> 99
+call light.friendly_device_0 turn_on {"color_temp_kelvin": 2200}
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-temperature="2200"
+  light.friendly_device_0 color_temp_kelvin: 5000 -> 2200
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [29.797, 84.644]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [146, 255, 39]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.388, 0.579]
+call light.friendly_device_0 turn_on {"color_temp_kelvin": 6500}
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-temperature="6500"
+  light.friendly_device_0 color_temp_kelvin: 5000 -> 6500
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [1.944, 49.231]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [250, 254, 255]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.326, 0.333]
+call light.friendly_device_0 turn_on {"rgb_color": [10, 20, 30]}
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-mode="color"
+  light.friendly_device_0 color_mode: "color_temp" -> "rgb"
+  light.friendly_device_0 color_temp_kelvin: 5000 -> null
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [210.0, 66.667]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [10, 20, 30]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.211, 0.25]
+call light.friendly_device_0 turn_on {"rgb_color": [10, 20, 30], "brightness": 100}
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-rgb={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-mode="color"
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state brightness=39
+  light.friendly_device_0 brightness: 255 -> 99
+  light.friendly_device_0 color_mode: "color_temp" -> "rgb"
+  light.friendly_device_0 color_temp_kelvin: 5000 -> null
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [210.0, 66.667]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [10, 20, 30]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.211, 0.25]
+call light.friendly_device_0 turn_on {"effect": "chill"}
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-mode="sequence"
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-sequence|preset="custom"
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-sequence|custom="chill"
+  light.friendly_device_0 color_mode: "color_temp" -> "rgb"
+  light.friendly_device_0 color_temp_kelvin: 5000 -> null
+  light.friendly_device_0 effect: null -> "chill"
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [21.964, 44.622]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [139, 180, 251]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.362, 0.462]
+call light.friendly_device_0 turn_on {"effect": "christmas"}
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-mode="sequence"
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-sequence|preset="custom"
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-sequence|custom="christmas"
+  light.friendly_device_0 color_mode: "color_temp" -> "rgb"
+  light.friendly_device_0 color_temp_kelvin: 5000 -> null
+  light.friendly_device_0 effect: null -> "christmas"
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [21.964, 44.622]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [139, 180, 251]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.362, 0.462]
+call light.friendly_device_0 turn_on {"effect": "cinco-de-mayo-fade"}
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-mode="sequence"
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-sequence|preset="custom"
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-sequence|custom="cinco-de-mayo-fade"
+  light.friendly_device_0 color_mode: "color_temp" -> "rgb"
+  light.friendly_device_0 color_temp_kelvin: 5000 -> null
+  light.friendly_device_0 effect: null -> "cinco-de-mayo-fade"
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [21.964, 44.622]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [139, 180, 251]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.362, 0.462]
+call light.friendly_device_0 turn_on {"effect": "clarity"}
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-mode="sequence"
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-sequence|preset="custom"
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-sequence|custom="clarity"
+  light.friendly_device_0 color_mode: "color_temp" -> "rgb"
+  light.friendly_device_0 color_temp_kelvin: 5000 -> null
+  light.friendly_device_0 effect: null -> "clarity"
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [21.964, 44.622]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [139, 180, 251]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.362, 0.462]
+call light.friendly_device_0 turn_on {"effect": "dinner-party"}
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-mode="sequence"
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-sequence|preset="custom"
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-sequence|custom="dinner-party"
+  light.friendly_device_0 color_mode: "color_temp" -> "rgb"
+  light.friendly_device_0 color_temp_kelvin: 5000 -> null
+  light.friendly_device_0 effect: null -> "dinner-party"
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [21.964, 44.622]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [139, 180, 251]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.362, 0.462]
+call light.friendly_device_0 turn_on {"effect": "diwali-fade"}
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-mode="sequence"
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-sequence|preset="custom"
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-sequence|custom="diwali-fade"
+  light.friendly_device_0 color_mode: "color_temp" -> "rgb"
+  light.friendly_device_0 color_temp_kelvin: 5000 -> null
+  light.friendly_device_0 effect: null -> "diwali-fade"
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [21.964, 44.622]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [139, 180, 251]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.362, 0.462]
+call light.friendly_device_0 turn_on {"effect": "easter-fade"}
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-mode="sequence"
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-sequence|preset="custom"
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-sequence|custom="easter-fade"
+  light.friendly_device_0 color_mode: "color_temp" -> "rgb"
+  light.friendly_device_0 color_temp_kelvin: 5000 -> null
+  light.friendly_device_0 effect: null -> "easter-fade"
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [21.964, 44.622]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [139, 180, 251]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.362, 0.462]
+call light.friendly_device_0 turn_on {"effect": "fade-3"}
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-mode="sequence"
+  sent put cdfc8a6c-7d5d-44c5-86e8-3f17c6c38c64/state color-sequence|preset="fade-3"
+  light.friendly_device_0 color_mode: "color_temp" -> "rgb"
+  light.friendly_device_0 color_temp_kelvin: 5000 -> null
+  light.friendly_device_0 effect: null -> "fade-3"
+  light.friendly_device_0 hs_color: [19.243, 27.001] -> [21.964, 44.622]
+  light.friendly_device_0 rgb_color: [206, 228, 255] -> [139, 180, 251]
+  light.friendly_device_0 xy_color: [0.349, 0.371] -> [0.362, 0.462]

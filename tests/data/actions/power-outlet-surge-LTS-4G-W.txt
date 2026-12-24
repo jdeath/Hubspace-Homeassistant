@@ -1,0 +1,41 @@
+cloud ba5e2b77-da7b-44d8-a1e0-e7fc5a5403f2 available=false
+  switch.friendly_device_0_outlet_1 state: "on" -> "unavailable"
+  switch.friendly_device_0_outlet_2 state: "on" -> "unavailable"
+  switch.friendly_device_0_outlet_3 state: "on" -> "unavailable"
+  switch.friendly_device_0_outlet_4 state: "on" -> "unavailable"
+cloud ba5e2b77-da7b-44d8-a1e0-e7fc5a5403f2 toggle|outlet-4="off"
+  switch.friendly_device_0_outlet_4 state: "on" -> "off"
+cloud ba5e2b77-da7b-44d8-a1e0-e7fc5a5403f2 toggle|outlet-3="off"
+  switch.friendly_device_0_outlet_3 state: "on" -> "off"
+cloud ba5e2b77-da7b-44d8-a1e0-e7fc5a5403f2 toggle|outlet-1="off"
+  switch.friendly_device_0_outlet_1 state: "on" -> "off"
+cloud ba5e2b77-da7b-44d8-a1e0-e7fc5a5403f2 toggle|outlet-2="off"
+  switch.friendly_device_0_outlet_2 state: "on" -> "off"
+call switch.friendly_device_0_outlet_1 turn_on {}
+  nothing
+call switch.friendly_device_0_outlet_1 turn_on after turn_off
+  sent put ba5e2b77-da7b-44d8-a1e0-e7fc5a5403f2/state toggle|outlet-1="on"
+call switch.friendly_device_0_outlet_1 turn_off {}
+  sent put ba5e2b77-da7b-44d8-a1e0-e7fc5a5403f2/state toggle|outlet-1="off"
+  switch.friendly_device_0_outlet_1 state: "on" -> "off"
+call switch.friendly_device_0_outlet_2 turn_on {}
+  nothing
+call switch.friendly_device_0_outlet_2 turn_on after turn_off
+  sent put ba5e2b77-da7b-44d8-a1e0-e7fc5a5403f2/state toggle|outlet-2="on"
+call switch.friendly_device_0_outlet_2 turn_off {}
+  sent put ba5e2b77-da7b-44d8-a1e0-e7fc5a5403f2/state toggle|outlet-2="off"
+  switch.friendly_device_0_outlet_2 state: "on" -> "off"
+call switch.friendly_device_0_outlet_3 turn_on {}
+  nothing
+call switch.friendly_device_0_outlet_3 turn_on after turn_off
+  sent put ba5e2b77-da7b-44d8-a1e0-e7fc5a5403f2/state toggle|outlet-3="on"
+call switch.friendly_device_0_outlet_3 turn_off {}
+  sent put ba5e2b77-da7b-44d8-a1e0-e7fc5a5403f2/state toggle|outlet-3="off"
+  switch.friendly_device_0_outlet_3 state: "on" -> "off"
+call switch.friendly_device_0_outlet_4 turn_on {}
+  nothing
+call switch.friendly_device_0_outlet_4 turn_on after turn_off
+  sent put ba5e2b77-da7b-44d8-a1e0-e7fc5a5403f2/state toggle|outlet-4="on"
+call switch.friendly_device_0_outlet_4 turn_off {}
+  sent put ba5e2b77-da7b-44d8-a1e0-e7fc5a5403f2/state toggle|outlet-4="off"
+  switch.friendly_device_0_outlet_4 state: "on" -> "off"

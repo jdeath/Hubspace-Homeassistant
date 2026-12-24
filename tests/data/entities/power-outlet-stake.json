@@ -1,0 +1,209 @@
+{
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "light.friendly_device_2": {
+    "unique_id": "6f17133e-685a-4989-9b84-0168f2d159b1",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "color_mode": "onoff",
+      "friendly_name": "friendly-device-2",
+      "supported_color_modes": ["onoff"],
+      "supported_features": 0
+    }
+  },
+  "light.friendly_device_8": {
+    "unique_id": "6e8787d0-4142-4f96-800f-d2fa035fe611",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "color_mode": "onoff",
+      "friendly_name": "friendly-device-8",
+      "supported_color_modes": ["onoff"],
+      "supported_features": 0
+    }
+  },
+  "sensor.friendly_device_2_wifi_rssi": {
+    "unique_id": "e920efcb-8f97-4405-8a01-f0c9e6e58c56.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-62",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "friendly-device-2 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  },
+  "sensor.friendly_device_3_wifi_rssi": {
+    "unique_id": "c3bacc93-07eb-442a-85c6-da47a077be0b.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-79",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "friendly-device-3 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  },
+  "sensor.friendly_device_4_wifi_rssi": {
+    "unique_id": "e9952806-7a01-4123-acd6-3b9bab319302.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-55",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "friendly-device-4 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  },
+  "sensor.friendly_device_5_wifi_rssi": {
+    "unique_id": "ce481496-605c-4310-ba47-fcea2f57b27d.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-46",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "friendly-device-5 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  },
+  "sensor.friendly_device_6_wifi_rssi": {
+    "unique_id": "9848002c-2f9d-47f9-850e-4e66644b8c83.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-57",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "friendly-device-6 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  },
+  "sensor.friendly_device_7_wifi_rssi": {
+    "unique_id": "a666a14c-e10c-47d8-b328-f28b7da7e11c.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-23",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "friendly-device-7 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  },
+  "sensor.friendly_device_8_wifi_rssi": {
+    "unique_id": "6f6330a3-5d7f-42f3-b7af-f9567e12c11b.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-51",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "friendly-device-8 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  },
+  "switch.friendly_device_2_outlets": {
+    "unique_id": "1d3a96e8-a4c2-4bca-9695-5b9099bd53c5.outlets",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "friendly-device-2 outlets"
+    }
+  },
+  "switch.friendly_device_2_primary": {
+    "unique_id": "e920efcb-8f97-4405-8a01-f0c9e6e58c56.primary",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "friendly_name": "friendly-device-2 primary"
+    }
+  },
+  "switch.friendly_device_3_switch": {
+    "unique_id": "c3bacc93-07eb-442a-85c6-da47a077be0b",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "friendly_name": "friendly-device-3 Switch"
+    }
+  },
+  "switch.friendly_device_4_switch": {
+    "unique_id": "e9952806-7a01-4123-acd6-3b9bab319302",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "friendly_name": "friendly-device-4 Switch"
+    }
+  },
+  "switch.friendly_device_5_switch": {
+    "unique_id": "ce481496-605c-4310-ba47-fcea2f57b27d",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "friendly_name": "friendly-device-5 Switch"
+    }
+  },
+  "switch.friendly_device_6_switch": {
+    "unique_id": "9848002c-2f9d-47f9-850e-4e66644b8c83",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "friendly_name": "friendly-device-6 Switch"
+    }
+  },
+  "switch.friendly_device_7_switch": {
+    "unique_id": "a666a14c-e10c-47d8-b328-f28b7da7e11c",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "friendly_name": "friendly-device-7 Switch"
+    }
+  },
+  "switch.friendly_device_8_outlets": {
+    "unique_id": "0367c92c-7864-405a-a7f9-5422f56717d6.outlets",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "friendly_name": "friendly-device-8 outlets"
+    }
+  },
+  "switch.friendly_device_8_primary": {
+    "unique_id": "6f6330a3-5d7f-42f3-b7af-f9567e12c11b.primary",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "friendly_name": "friendly-device-8 primary"
+    }
+  }
+}

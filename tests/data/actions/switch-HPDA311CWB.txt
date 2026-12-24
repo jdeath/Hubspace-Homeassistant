@@ -17,6 +17,8 @@ call light.friendly_device_0 turn_on {}
   light.friendly_device_0 state: "off" -> "on"
 call light.friendly_device_0 turn_off {}
   nothing
+call light.friendly_device_0 turn_off after turn_on
+  sent put feb5d9db-0562-478b-aaa0-00c889f0a758/state power="off"
 call light.friendly_device_0 turn_on {"brightness": 100}
   sent put feb5d9db-0562-478b-aaa0-00c889f0a758/state power="on"
   sent put feb5d9db-0562-478b-aaa0-00c889f0a758/state brightness=39
@@ -30,6 +32,8 @@ call light.friendly_device_0_2 turn_on {}
   light.friendly_device_0_2 state: "off" -> "on"
 call light.friendly_device_0_2 turn_off {}
   nothing
+call light.friendly_device_0_2 turn_off after turn_on
+  sent put e2739f39-8698-4eb2-9bc9-049030df3d08/state power="off"
 call light.friendly_device_0_2 turn_on {"brightness": 100}
   sent put e2739f39-8698-4eb2-9bc9-049030df3d08/state power="on"
   sent put e2739f39-8698-4eb2-9bc9-049030df3d08/state brightness=39

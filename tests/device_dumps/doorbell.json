@@ -1,0 +1,4077 @@
+[
+  {
+    "id": "9316543a-e908-4fe3-aeab-c95bf159942f",
+    "device_id": "798d4b26-b955-4f90-89a0-e682015222e5",
+    "model": "HB-3015-00",
+    "device_class": "doorbell",
+    "default_name": "Doorbell",
+    "default_image": "doorbell-icon",
+    "friendly_name": "friendly-device-0",
+    "functions": [
+      {
+        "functionClass": "button",
+        "functionInstance": "button-8",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-setup",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "108",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button",
+        "functionInstance": "button-12",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-setup",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "112",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button",
+        "functionInstance": "button-10",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-setup",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "110",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button",
+        "functionInstance": "button-14",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-setup",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "114",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "volume",
+        "functionInstance": "volume",
+        "schedulable": false,
+        "type": "numeric",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "2",
+                "type": "attribute"
+              }
+            ],
+            "name": "volume",
+            "range": {
+              "max": 100,
+              "min": 25,
+              "step": 25
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "mute",
+        "functionInstance": "mute",
+        "schedulable": true,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "50",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "muted",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "50",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-muted",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button",
+        "functionInstance": "button-5",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-setup",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "105",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "learn",
+        "functionInstance": "learn",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "52",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "success",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "52",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "failure",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "52",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "learning",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button",
+        "functionInstance": "button-3",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-setup",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "103",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button",
+        "functionInstance": "button-13",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-setup",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "113",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "doorbell",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "button-10",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "button-8",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "button-5",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "button-6",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "button-3",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-ringing",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "button-16",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "button-2",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "button-4",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "button-1",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "button-13",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "button-15",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "button-12",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "button-9",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "botton-7",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "button-14",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "button-11",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button",
+        "functionInstance": "button-4",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-setup",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "104",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button",
+        "functionInstance": "button-2",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-setup",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "102",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button",
+        "functionInstance": "button-1",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-setup",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "101",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "timer",
+        "functionInstance": "mute",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "51",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "until-sunrise",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "51",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "2-hours",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "51",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "no-timer",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "tune-preview",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button",
+        "functionInstance": "button-16",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-setup",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "116",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button",
+        "functionInstance": "button-11",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-setup",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "111",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button",
+        "functionInstance": "button-7",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-setup",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "107",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "led",
+        "functionInstance": "led",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "200",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "on",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "200",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "off",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button",
+        "functionInstance": "button-6",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-setup",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "106",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button",
+        "functionInstance": "button-9",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-setup",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "109",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button",
+        "functionInstance": "button-15",
+        "schedulable": false,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "3"
+              }
+            ],
+            "name": "whittington",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "not-setup",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "9"
+              }
+            ],
+            "name": "beethovens-fifth",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "16"
+              }
+            ],
+            "name": "star",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "13"
+              }
+            ],
+            "name": "lincolns-park",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "7"
+              }
+            ],
+            "name": "we-wish-you-a-merry-christmas",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "10"
+              }
+            ],
+            "name": "ding-dong",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "17"
+              }
+            ],
+            "name": "sundance",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "15"
+              }
+            ],
+            "name": "rockin-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "2"
+              }
+            ],
+            "name": "short-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "5"
+              }
+            ],
+            "name": "shorty",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "4"
+              }
+            ],
+            "name": "relax-triplet",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "14"
+              }
+            ],
+            "name": "piano-westminster",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "8"
+              }
+            ],
+            "name": "auld-lang-syne",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "11"
+              }
+            ],
+            "name": "ding",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "6"
+              }
+            ],
+            "name": "birthday-celebration",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "115",
+                "type": "attribute",
+                "value": "12"
+              }
+            ],
+            "name": "jazzy-sax",
+            "range": {}
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "button",
+        "value": "not-setup",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-8"
+      },
+      {
+        "functionClass": "button",
+        "value": "not-setup",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-12"
+      },
+      {
+        "functionClass": "button",
+        "value": "not-setup",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-10"
+      },
+      {
+        "functionClass": "button",
+        "value": "not-setup",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-14"
+      },
+      {
+        "functionClass": "volume",
+        "value": 25,
+        "lastUpdateTime": 0,
+        "functionInstance": "volume"
+      },
+      {
+        "functionClass": "mute",
+        "value": "not-muted",
+        "lastUpdateTime": 0,
+        "functionInstance": "mute"
+      },
+      {
+        "functionClass": "button",
+        "value": "not-setup",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-5"
+      },
+      {
+        "functionClass": "learn",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": "learn"
+      },
+      {
+        "functionClass": "button",
+        "value": "not-setup",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-3"
+      },
+      {
+        "functionClass": "button",
+        "value": "not-setup",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-13"
+      },
+      {
+        "functionClass": "doorbell",
+        "value": "not-ringing",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "button",
+        "value": "not-setup",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-4"
+      },
+      {
+        "functionClass": "button",
+        "value": "not-setup",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-2"
+      },
+      {
+        "functionClass": "button",
+        "value": "westminster",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-1"
+      },
+      {
+        "functionClass": "timer",
+        "value": "no-timer",
+        "lastUpdateTime": 0,
+        "functionInstance": "mute"
+      },
+      {
+        "functionClass": "tune-preview",
+        "value": "westminster",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "button",
+        "value": "not-setup",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-16"
+      },
+      {
+        "functionClass": "button",
+        "value": "not-setup",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-11"
+      },
+      {
+        "functionClass": "button",
+        "value": "not-setup",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-7"
+      },
+      {
+        "functionClass": "led",
+        "value": "on",
+        "lastUpdateTime": 0,
+        "functionInstance": "led"
+      },
+      {
+        "functionClass": "button",
+        "value": "not-setup",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-6"
+      },
+      {
+        "functionClass": "button",
+        "value": "not-setup",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-9"
+      },
+      {
+        "functionClass": "button",
+        "value": "not-setup",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-15"
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "0835a6e1-8fd0-43b5-a1a8-2a66c4718b31",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -59,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "fb9e773d-7e28-4396-831e-41caefe7fe9f",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "6375c98f-2d57-48c4-a2ee-dcaa6b3d8297",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [],
+    "children": [],
+    "manufacturerName": "Hampton Bay",
+    "split": null,
+    "version_data": null
+  }
+]

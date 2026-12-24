@@ -47,3 +47,5 @@ call switch.aircon_switch turn_on {}
   switch.aircon_switch state: "off" -> "on"
 call switch.aircon_switch turn_off {}
   nothing
+call switch.aircon_switch turn_off after turn_on
+  sent put c31e1854-87de-47a7-ac62-f1cefe3ecba4/state power="off"

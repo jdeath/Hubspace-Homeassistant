@@ -20,6 +20,8 @@ cloud b8e4fe3c-1342-4476-af6b-91d897ff94af mode|humidifier-mode="plant-care"
   humidifier.humid mode: "manual" -> "plant-care"
 call humidifier.humid turn_on {}
   nothing
+call humidifier.humid turn_on after turn_off
+  sent put b8e4fe3c-1342-4476-af6b-91d897ff94af/state power="on"
 call humidifier.humid turn_off {}
   sent put b8e4fe3c-1342-4476-af6b-91d897ff94af/state power="off"
   humidifier.humid state: "on" -> "off"

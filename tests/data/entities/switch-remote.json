@@ -1,0 +1,32 @@
+{
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "sensor.friendly_device_0_battery_level": {
+    "unique_id": "b5542297-5bd8-430e-af1e-f0a61044eb6b.battery-level",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "100",
+    "attributes": {
+      "device_class": "battery",
+      "friendly_name": "friendly-device-0 battery-level",
+      "state_class": "measurement",
+      "unit_of_measurement": "%"
+    }
+  }
+}

@@ -63,6 +63,8 @@ call fan.r3_closet turn_on {}
   fan.r3_closet state: "off" -> "on"
 call fan.r3_closet turn_off {}
   nothing
+call fan.r3_closet turn_off after turn_on
+  sent put 239cad23-b667-49a3-b11a-a077beb50e80/state power|fan-power="off"
 call fan.r3_closet set_percentage {"percentage": 0}
   nothing
 call fan.r3_closet set_percentage {"percentage": 34}
@@ -80,6 +82,8 @@ call fan.r3_closet turn_on {"percentage": 50}
   fan.r3_closet state: "off" -> "on"
 call light.r3_closet turn_on {}
   nothing
+call light.r3_closet turn_on after turn_off
+  sent put c6627fad-38a3-4643-928c-bb03c801f717/state power|light-power="on"
 call light.r3_closet turn_off {}
   sent put c6627fad-38a3-4643-928c-bb03c801f717/state power|light-power="off"
   light.r3_closet brightness: 128 -> null
@@ -136,23 +140,33 @@ call switch.r3_closet_humidity_detection_enabled turn_on {}
   switch.r3_closet_humidity_detection_enabled state: "off" -> "on"
 call switch.r3_closet_humidity_detection_enabled turn_off {}
   nothing
+call switch.r3_closet_humidity_detection_enabled turn_off after turn_on
+  sent put 44620d02-8b62-49ce-afe8-1ea8f15e0ec5/state toggle|humidity-detection-enabled="off"
 call switch.r3_closet_humidity_sensor_led turn_on {}
   sent put 44620d02-8b62-49ce-afe8-1ea8f15e0ec5/state toggle|humidity-sensor-led="on"
   switch.r3_closet_humidity_sensor_led state: "off" -> "on"
 call switch.r3_closet_humidity_sensor_led turn_off {}
   nothing
+call switch.r3_closet_humidity_sensor_led turn_off after turn_on
+  sent put 44620d02-8b62-49ce-afe8-1ea8f15e0ec5/state toggle|humidity-sensor-led="off"
 call switch.r3_closet_motion_detection_enabled_exhaust_fan turn_on {}
   nothing
+call switch.r3_closet_motion_detection_enabled_exhaust_fan turn_on after turn_off
+  sent put 44620d02-8b62-49ce-afe8-1ea8f15e0ec5/state toggle|motion-detection-enabled-exhaust-fan="on"
 call switch.r3_closet_motion_detection_enabled_exhaust_fan turn_off {}
   sent put 44620d02-8b62-49ce-afe8-1ea8f15e0ec5/state toggle|motion-detection-enabled-exhaust-fan="off"
   switch.r3_closet_motion_detection_enabled_exhaust_fan state: "on" -> "off"
 call switch.r3_closet_motion_sensor_led turn_on {}
   nothing
+call switch.r3_closet_motion_sensor_led turn_on after turn_off
+  sent put 44620d02-8b62-49ce-afe8-1ea8f15e0ec5/state toggle|motion-sensor-led="on"
 call switch.r3_closet_motion_sensor_led turn_off {}
   sent put 44620d02-8b62-49ce-afe8-1ea8f15e0ec5/state toggle|motion-sensor-led="off"
   switch.r3_closet_motion_sensor_led state: "on" -> "off"
 call switch.r3_closet_speaker_power turn_on {}
   nothing
+call switch.r3_closet_speaker_power turn_on after turn_off
+  sent put 44620d02-8b62-49ce-afe8-1ea8f15e0ec5/state toggle|speaker-power="on"
 call switch.r3_closet_speaker_power turn_off {}
   sent put 44620d02-8b62-49ce-afe8-1ea8f15e0ec5/state toggle|speaker-power="off"
   switch.r3_closet_speaker_power state: "on" -> "off"

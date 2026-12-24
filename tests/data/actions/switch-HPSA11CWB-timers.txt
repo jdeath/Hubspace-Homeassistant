@@ -1,0 +1,11 @@
+cloud 36fe82ac-8033-4e56-a16b-5c90a5a4d9c3 available=false
+  switch.friendly_device_0_switch state: "off" -> "unavailable"
+cloud 36fe82ac-8033-4e56-a16b-5c90a5a4d9c3 power="on"
+  switch.friendly_device_0_switch state: "off" -> "on"
+call switch.friendly_device_0_switch turn_on {}
+  sent put 36fe82ac-8033-4e56-a16b-5c90a5a4d9c3/state power="on"
+  switch.friendly_device_0_switch state: "off" -> "on"
+call switch.friendly_device_0_switch turn_off {}
+  nothing
+call switch.friendly_device_0_switch turn_off after turn_on
+  sent put 36fe82ac-8033-4e56-a16b-5c90a5a4d9c3/state power="off"

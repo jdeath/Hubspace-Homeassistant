@@ -1,0 +1,61 @@
+{
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "fan.friendly_device_0": {
+    "unique_id": "e6ddeb2f-f049-4c0d-82f1-8f2511319740",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "direction": "forward",
+      "friendly_name": "friendly-device-0",
+      "percentage": 100,
+      "percentage_step": 11.11111111111111,
+      "preset_mode": null,
+      "preset_modes": ["breeze"],
+      "supported_features": 61
+    }
+  },
+  "number.friendly_device_0_timer": {
+    "unique_id": "e6ddeb2f-f049-4c0d-82f1-8f2511319740.('timer', 'fan-power')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "0",
+    "attributes": {
+      "friendly_name": "friendly-device-0 Timer",
+      "max": 1440,
+      "min": 0,
+      "mode": "auto",
+      "step": 1,
+      "unit_of_measurement": "minutes"
+    }
+  },
+  "sensor.friendly_device_0_wifi_rssi": {
+    "unique_id": "e6ddeb2f-f049-4c0d-82f1-8f2511319740.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-50",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "friendly-device-0 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  }
+}

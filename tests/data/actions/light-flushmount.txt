@@ -26,6 +26,8 @@ cloud 9b91d984-6212-4cb2-aa20-bef41a26b5af color-rgb={"color-rgb": {"r": 10, "g"
   light.ceiling_light_color xy_color: [0.365, 0.368] -> [0.211, 0.25]
 call light.ceiling_light_color turn_on {}
   nothing
+call light.ceiling_light_color turn_on after turn_off
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state toggle|color="on"
 call light.ceiling_light_color turn_off {}
   sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state toggle|color="off"
   light.ceiling_light_color brightness: 3 -> null
@@ -98,6 +100,9 @@ call light.ceiling_light_white turn_on {}
   light.ceiling_light_white xy_color: null -> [0.383, 0.496]
 call light.ceiling_light_white turn_off {}
   nothing
+call light.ceiling_light_white turn_off after turn_on
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state toggle|white="off"
+  sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-mode="color"
 call light.ceiling_light_white turn_on {"brightness": 100}
   sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state toggle|white="on"
   sent put 9b91d984-6212-4cb2-aa20-bef41a26b5af/state color-mode="mixed"

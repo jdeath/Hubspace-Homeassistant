@@ -19,6 +19,7 @@ import os
 from pathlib import Path
 from typing import Any, NamedTuple
 
+from aioafero.v1.controllers import security_system
 from homeassistant.const import ATTR_ENTITY_ID
 from homeassistant.helpers import entity_registry as er
 import pytest
@@ -176,8 +177,21 @@ def set_available(raw: list[dict], *, available: bool) -> None:
         )
 
 
+def has_unknown_bypass(raw: list[dict]) -> bool:
+    """Tell if a sensor has a bypass type that aioafero 9.5.0 does not know."""
+    return any(
+        state["functionClass"] == "sensor-config"
+        and state["value"]
+        and state["value"]["security-sensor-config-v2"]["bypassType"] == 3
+        for device in raw
+        for state in device["state"]["values"]
+    )
+
+
 async def poll(hass, bridge, raw: list[dict]) -> None:
     """Process one REST poll and let Home Assistant settle."""
+    if not hasattr(security_system, "mode_name") and has_unknown_bypass(raw):
+        pytest.xfail("aioafero 9.5.0 drops every device of the account")
     await bridge.events.generate_events_from_data(copy.deepcopy(raw))
     await bridge.async_block_until_done()
     await hass.async_block_till_done()

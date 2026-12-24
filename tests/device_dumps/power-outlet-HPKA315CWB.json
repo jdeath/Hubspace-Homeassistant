@@ -1,0 +1,254 @@
+[
+  {
+    "id": "c921cca6-05b4-408d-a0b7-e2ec18ecb1f0",
+    "device_id": "51323ac3-e4e3-4969-98be-d7f01d7b6dd3",
+    "model": "HPKA315CWB",
+    "device_class": "power-outlet",
+    "default_name": "Outlet",
+    "default_image": "smart-outlet",
+    "friendly_name": "friendly-device-0",
+    "functions": [
+      {
+        "functionClass": "toggle",
+        "functionInstance": "outlet-2",
+        "schedulable": true,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "on",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "3",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "off",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "power",
+        "schedulable": true,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "on",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "1",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "off",
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "timer",
+        "functionInstance": "outlet-2",
+        "schedulable": false,
+        "type": "numeric",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "51",
+                "type": "attribute"
+              }
+            ],
+            "name": "timer-2",
+            "range": {
+              "max": 1440,
+              "min": 0,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "timer",
+        "functionInstance": "outlet-1",
+        "schedulable": false,
+        "type": "numeric",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "50",
+                "type": "attribute"
+              }
+            ],
+            "name": "timer-1",
+            "range": {
+              "max": 1440,
+              "min": 0,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "toggle",
+        "functionInstance": "outlet-1",
+        "schedulable": true,
+        "type": "category",
+        "values": [
+          {
+            "deviceValues": [
+              {
+                "key": "2",
+                "type": "attribute",
+                "value": "0"
+              }
+            ],
+            "name": "off",
+            "range": {}
+          },
+          {
+            "deviceValues": [
+              {
+                "key": "2",
+                "type": "attribute",
+                "value": "1"
+              }
+            ],
+            "name": "on",
+            "range": {}
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "toggle",
+        "value": "off",
+        "lastUpdateTime": 0,
+        "functionInstance": "outlet-2"
+      },
+      {
+        "functionClass": "power",
+        "value": "off",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "timer",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": "outlet-2"
+      },
+      {
+        "functionClass": "timer",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": "outlet-1"
+      },
+      {
+        "functionClass": "toggle",
+        "value": "off",
+        "lastUpdateTime": 0,
+        "functionInstance": "outlet-1"
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "5f6a128f-57d8-47ce-88c2-f689fce59eed",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -48,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "f4d5fe06-ebad-4cf3-bab7-014f7e47dca9",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "401522e9-e5e8-4cdf-adb3-6c1edde68475",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [],
+    "children": [],
+    "manufacturerName": "Commercial Electric",
+    "split": null,
+    "version_data": null
+  }
+]

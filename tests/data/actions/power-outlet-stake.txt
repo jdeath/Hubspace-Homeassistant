@@ -1,0 +1,125 @@
+cloud 6f17133e-685a-4989-9b84-0168f2d159b1 available=false
+  light.friendly_device_2 state: "on" -> "unavailable"
+cloud 6f17133e-685a-4989-9b84-0168f2d159b1 power|light="off"
+  light.friendly_device_2 color_mode: "onoff" -> null
+  light.friendly_device_2 state: "on" -> "off"
+cloud 6e8787d0-4142-4f96-800f-d2fa035fe611 available=false
+  light.friendly_device_8 state: "on" -> "unavailable"
+cloud 6e8787d0-4142-4f96-800f-d2fa035fe611 power|light="off"
+  light.friendly_device_8 color_mode: "onoff" -> null
+  light.friendly_device_8 state: "on" -> "off"
+cloud e920efcb-8f97-4405-8a01-f0c9e6e58c56 available=false
+  switch.friendly_device_2_primary state: "on" -> "unavailable"
+cloud e920efcb-8f97-4405-8a01-f0c9e6e58c56 power|primary="off"
+  switch.friendly_device_2_primary state: "on" -> "off"
+cloud c3bacc93-07eb-442a-85c6-da47a077be0b available=false
+  switch.friendly_device_3_switch state: "on" -> "unavailable"
+cloud c3bacc93-07eb-442a-85c6-da47a077be0b power="off"
+  switch.friendly_device_3_switch state: "on" -> "off"
+cloud e9952806-7a01-4123-acd6-3b9bab319302 available=false
+  switch.friendly_device_4_switch state: "on" -> "unavailable"
+cloud e9952806-7a01-4123-acd6-3b9bab319302 power="off"
+  switch.friendly_device_4_switch state: "on" -> "off"
+cloud ce481496-605c-4310-ba47-fcea2f57b27d available=false
+  switch.friendly_device_5_switch state: "on" -> "unavailable"
+cloud ce481496-605c-4310-ba47-fcea2f57b27d power="off"
+  switch.friendly_device_5_switch state: "on" -> "off"
+cloud 9848002c-2f9d-47f9-850e-4e66644b8c83 available=false
+  switch.friendly_device_6_switch state: "on" -> "unavailable"
+cloud 9848002c-2f9d-47f9-850e-4e66644b8c83 power="off"
+  switch.friendly_device_6_switch state: "on" -> "off"
+cloud a666a14c-e10c-47d8-b328-f28b7da7e11c available=false
+  switch.friendly_device_7_switch state: "on" -> "unavailable"
+cloud a666a14c-e10c-47d8-b328-f28b7da7e11c power="off"
+  switch.friendly_device_7_switch state: "on" -> "off"
+cloud 6f6330a3-5d7f-42f3-b7af-f9567e12c11b available=false
+  switch.friendly_device_8_primary state: "on" -> "unavailable"
+cloud 6f6330a3-5d7f-42f3-b7af-f9567e12c11b power|primary="off"
+  switch.friendly_device_8_primary state: "on" -> "off"
+cloud 0367c92c-7864-405a-a7f9-5422f56717d6 available=false
+  switch.friendly_device_8_outlets state: "on" -> "unavailable"
+cloud 0367c92c-7864-405a-a7f9-5422f56717d6 power|outlets="off"
+  switch.friendly_device_8_outlets state: "on" -> "off"
+cloud 1d3a96e8-a4c2-4bca-9695-5b9099bd53c5 available=false
+  switch.friendly_device_2_outlets state: "off" -> "unavailable"
+cloud 1d3a96e8-a4c2-4bca-9695-5b9099bd53c5 power|outlets="on"
+  switch.friendly_device_2_outlets state: "off" -> "on"
+call light.friendly_device_2 turn_on {}
+  nothing
+call light.friendly_device_2 turn_on after turn_off
+  sent put 6f17133e-685a-4989-9b84-0168f2d159b1/state power|light="on"
+call light.friendly_device_2 turn_off {}
+  sent put 6f17133e-685a-4989-9b84-0168f2d159b1/state power|light="off"
+  light.friendly_device_2 color_mode: "onoff" -> null
+  light.friendly_device_2 state: "on" -> "off"
+call light.friendly_device_8 turn_on {}
+  nothing
+call light.friendly_device_8 turn_on after turn_off
+  sent put 6e8787d0-4142-4f96-800f-d2fa035fe611/state power|light="on"
+call light.friendly_device_8 turn_off {}
+  sent put 6e8787d0-4142-4f96-800f-d2fa035fe611/state power|light="off"
+  light.friendly_device_8 color_mode: "onoff" -> null
+  light.friendly_device_8 state: "on" -> "off"
+call switch.friendly_device_2_outlets turn_on {}
+  sent put 1d3a96e8-a4c2-4bca-9695-5b9099bd53c5/state power|outlets="on"
+  switch.friendly_device_2_outlets state: "off" -> "on"
+call switch.friendly_device_2_outlets turn_off {}
+  nothing
+call switch.friendly_device_2_outlets turn_off after turn_on
+  sent put 1d3a96e8-a4c2-4bca-9695-5b9099bd53c5/state power|outlets="off"
+call switch.friendly_device_2_primary turn_on {}
+  nothing
+call switch.friendly_device_2_primary turn_on after turn_off
+  sent put e920efcb-8f97-4405-8a01-f0c9e6e58c56/state power|primary="on"
+call switch.friendly_device_2_primary turn_off {}
+  sent put e920efcb-8f97-4405-8a01-f0c9e6e58c56/state power|primary="off"
+  switch.friendly_device_2_primary state: "on" -> "off"
+call switch.friendly_device_3_switch turn_on {}
+  nothing
+call switch.friendly_device_3_switch turn_on after turn_off
+  sent put c3bacc93-07eb-442a-85c6-da47a077be0b/state power="on"
+call switch.friendly_device_3_switch turn_off {}
+  sent put c3bacc93-07eb-442a-85c6-da47a077be0b/state power="off"
+  switch.friendly_device_3_switch state: "on" -> "off"
+call switch.friendly_device_4_switch turn_on {}
+  nothing
+call switch.friendly_device_4_switch turn_on after turn_off
+  sent put e9952806-7a01-4123-acd6-3b9bab319302/state power="on"
+call switch.friendly_device_4_switch turn_off {}
+  sent put e9952806-7a01-4123-acd6-3b9bab319302/state power="off"
+  switch.friendly_device_4_switch state: "on" -> "off"
+call switch.friendly_device_5_switch turn_on {}
+  nothing
+call switch.friendly_device_5_switch turn_on after turn_off
+  sent put ce481496-605c-4310-ba47-fcea2f57b27d/state power="on"
+call switch.friendly_device_5_switch turn_off {}
+  sent put ce481496-605c-4310-ba47-fcea2f57b27d/state power="off"
+  switch.friendly_device_5_switch state: "on" -> "off"
+call switch.friendly_device_6_switch turn_on {}
+  nothing
+call switch.friendly_device_6_switch turn_on after turn_off
+  sent put 9848002c-2f9d-47f9-850e-4e66644b8c83/state power="on"
+call switch.friendly_device_6_switch turn_off {}
+  sent put 9848002c-2f9d-47f9-850e-4e66644b8c83/state power="off"
+  switch.friendly_device_6_switch state: "on" -> "off"
+call switch.friendly_device_7_switch turn_on {}
+  nothing
+call switch.friendly_device_7_switch turn_on after turn_off
+  sent put a666a14c-e10c-47d8-b328-f28b7da7e11c/state power="on"
+call switch.friendly_device_7_switch turn_off {}
+  sent put a666a14c-e10c-47d8-b328-f28b7da7e11c/state power="off"
+  switch.friendly_device_7_switch state: "on" -> "off"
+call switch.friendly_device_8_outlets turn_on {}
+  nothing
+call switch.friendly_device_8_outlets turn_on after turn_off
+  sent put 0367c92c-7864-405a-a7f9-5422f56717d6/state power|outlets="on"
+call switch.friendly_device_8_outlets turn_off {}
+  sent put 0367c92c-7864-405a-a7f9-5422f56717d6/state power|outlets="off"
+  switch.friendly_device_8_outlets state: "on" -> "off"
+call switch.friendly_device_8_primary turn_on {}
+  nothing
+call switch.friendly_device_8_primary turn_on after turn_off
+  sent put 6f6330a3-5d7f-42f3-b7af-f9567e12c11b/state power|primary="on"
+call switch.friendly_device_8_primary turn_off {}
+  sent put 6f6330a3-5d7f-42f3-b7af-f9567e12c11b/state power|primary="off"
+  switch.friendly_device_8_primary state: "on" -> "off"

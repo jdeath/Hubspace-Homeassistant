@@ -46,6 +46,8 @@ cloud a2d36de5-8b91-411a-907a-ecb665422d00 color-mode="color"
   light.landscaping_tree_lights effect: "halloween" -> null
 call light.landscaping_tree_lights turn_on {}
   nothing
+call light.landscaping_tree_lights turn_on after turn_off
+  sent put a2d36de5-8b91-411a-907a-ecb665422d00/state power="on"
 call light.landscaping_tree_lights turn_off {}
   sent put a2d36de5-8b91-411a-907a-ecb665422d00/state power="off"
   light.landscaping_tree_lights brightness: 255 -> null
@@ -124,3 +126,5 @@ call switch.landscaping_tree_lights_party_mode turn_on {}
   switch.landscaping_tree_lights_party_mode state: "off" -> "on"
 call switch.landscaping_tree_lights_party_mode turn_off {}
   nothing
+call switch.landscaping_tree_lights_party_mode turn_off after turn_on
+  sent put a2d36de5-8b91-411a-907a-ecb665422d00/state toggle|party-mode="off"

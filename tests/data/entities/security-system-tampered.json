@@ -1,0 +1,569 @@
+{
+  "alarm_control_panel.friendly_device_0": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "disarmed",
+    "attributes": {
+      "changed_by": null,
+      "code_arm_required": false,
+      "code_format": "number",
+      "friendly_name": "friendly-device-0",
+      "supported_features": 11
+    }
+  },
+  "binary_sensor.friendly_device_0_running_on_battery": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.battery-powered|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "friendly-device-0 Running on battery"
+    }
+  },
+  "binary_sensor.friendly_device_0_sensor_1_cover_open": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-1.tampered|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 1 Cover Open"
+    }
+  },
+  "binary_sensor.friendly_device_0_sensor_1_triggered": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-1.triggered|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 1 Triggered"
+    }
+  },
+  "binary_sensor.friendly_device_0_sensor_2_cover_open": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-2.tampered|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 2 Cover Open"
+    }
+  },
+  "binary_sensor.friendly_device_0_sensor_2_triggered": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-2.triggered|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "on",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 2 Triggered"
+    }
+  },
+  "binary_sensor.friendly_device_0_sensor_3_cover_open": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-3.tampered|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 3 Cover Open"
+    }
+  },
+  "binary_sensor.friendly_device_0_sensor_3_triggered": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-3.triggered|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 3 Triggered"
+    }
+  },
+  "binary_sensor.friendly_device_0_sensor_4_cover_open": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-4.tampered|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 4 Cover Open"
+    }
+  },
+  "binary_sensor.friendly_device_0_sensor_4_triggered": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-4.triggered|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 4 Triggered"
+    }
+  },
+  "binary_sensor.friendly_device_1_cover_open": {
+    "unique_id": "aafe2f4a-09ca-4eb1-8b61-68847f910724.tamper-detection|None",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "friendly_name": "friendly-device-1 Cover Open"
+    }
+  },
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "number.friendly_device_0_arm_exit_delay_away": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.('arm-exit-delay', 'away')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "30",
+    "attributes": {
+      "friendly_name": "friendly-device-0 Arm Exit Delay Away",
+      "max": 300,
+      "min": 0,
+      "mode": "auto",
+      "step": 1,
+      "unit_of_measurement": "seconds"
+    }
+  },
+  "number.friendly_device_0_arm_exit_delay_home": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.('arm-exit-delay', 'stay')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "0",
+    "attributes": {
+      "friendly_name": "friendly-device-0 Arm Exit Delay Home",
+      "max": 300,
+      "min": 0,
+      "mode": "auto",
+      "step": 1,
+      "unit_of_measurement": "seconds"
+    }
+  },
+  "number.friendly_device_0_bypass_time": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.('temporary-bypass-time', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "300",
+    "attributes": {
+      "friendly_name": "friendly-device-0 Bypass Time",
+      "max": 300,
+      "min": 10,
+      "mode": "auto",
+      "step": 1,
+      "unit_of_measurement": "seconds"
+    }
+  },
+  "number.friendly_device_0_disarm_entry_delay": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.('disarm-entry-delay', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "60",
+    "attributes": {
+      "friendly_name": "friendly-device-0 Disarm Entry Delay",
+      "max": 300,
+      "min": 1,
+      "mode": "auto",
+      "step": 1,
+      "unit_of_measurement": "seconds"
+    }
+  },
+  "number.friendly_device_0_siren_timeout": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.('siren-alarm-timeout', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "180",
+    "attributes": {
+      "friendly_name": "friendly-device-0 Siren Timeout",
+      "max": 600,
+      "min": 0,
+      "mode": "auto",
+      "step": 30,
+      "unit_of_measurement": "seconds"
+    }
+  },
+  "select.friendly_device_0_alarm_noise": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.('song-id', 'alarm')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "preset-01",
+    "attributes": {
+      "friendly_name": "friendly-device-0 Alarm Noise",
+      "options": [
+        "preset-01",
+        "preset-02",
+        "preset-03",
+        "preset-04",
+        "preset-05",
+        "preset-06",
+        "preset-07",
+        "preset-08",
+        "preset-09",
+        "preset-10",
+        "preset-11",
+        "preset-12",
+        "preset-13"
+      ]
+    }
+  },
+  "select.friendly_device_0_alarm_volume": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.('volume', 'siren')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "volume-04",
+    "attributes": {
+      "friendly_name": "friendly-device-0 Alarm Volume",
+      "options": [
+        "volume-00",
+        "volume-01",
+        "volume-02",
+        "volume-03",
+        "volume-04"
+      ]
+    }
+  },
+  "select.friendly_device_0_chime_noise": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.('song-id', 'chime')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "preset-02",
+    "attributes": {
+      "friendly_name": "friendly-device-0 Chime Noise",
+      "options": [
+        "preset-01",
+        "preset-02",
+        "preset-03",
+        "preset-04",
+        "preset-05",
+        "preset-06",
+        "preset-07",
+        "preset-08",
+        "preset-09",
+        "preset-10",
+        "preset-11",
+        "preset-12",
+        "preset-13"
+      ]
+    }
+  },
+  "select.friendly_device_0_chime_volume": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.('volume', 'chime')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "volume-01",
+    "attributes": {
+      "friendly_name": "friendly-device-0 Chime Volume",
+      "options": [
+        "volume-00",
+        "volume-01",
+        "volume-02",
+        "volume-03",
+        "volume-04"
+      ]
+    }
+  },
+  "select.friendly_device_0_enable_temporary_bypass": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.('bypass-allowed', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "allowed",
+    "attributes": {
+      "friendly_name": "friendly-device-0 Enable Temporary Bypass",
+      "options": ["allowed", "now-allowed"]
+    }
+  },
+  "select.friendly_device_0_entry_delay_volume": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.('volume', 'entry-delay')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "volume-01",
+    "attributes": {
+      "friendly_name": "friendly-device-0 Entry Delay Volume",
+      "options": [
+        "volume-00",
+        "volume-01",
+        "volume-02",
+        "volume-03",
+        "volume-04"
+      ]
+    }
+  },
+  "select.friendly_device_0_exit_delay_volume_away": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.('volume', 'exit-delay-away')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "volume-01",
+    "attributes": {
+      "friendly_name": "friendly-device-0 Exit Delay Volume Away",
+      "options": [
+        "volume-00",
+        "volume-01",
+        "volume-02",
+        "volume-03",
+        "volume-04"
+      ]
+    }
+  },
+  "select.friendly_device_0_exit_delay_volume_home": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.('volume', 'exit-delay-stay')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "volume-01",
+    "attributes": {
+      "friendly_name": "friendly-device-0 Exit Delay Volume Home",
+      "options": [
+        "volume-00",
+        "volume-01",
+        "volume-02",
+        "volume-03",
+        "volume-04"
+      ]
+    }
+  },
+  "select.friendly_device_0_sensor_1_alarming_state": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-1.('triggerType', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Home/Away",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 1 Alarming State",
+      "options": ["Away", "Home", "Home/Away", "Off"]
+    }
+  },
+  "select.friendly_device_0_sensor_1_bypass": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-1.('bypassType', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Off",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 1 Bypass",
+      "options": ["Manual", "Off", "On"]
+    }
+  },
+  "select.friendly_device_0_sensor_1_chime": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-1.('chirpMode', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "On",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 1 Chime",
+      "options": ["Off", "On"]
+    }
+  },
+  "select.friendly_device_0_sensor_2_alarming_state": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-2.('triggerType', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Home",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 2 Alarming State",
+      "options": ["Away", "Home", "Home/Away", "Off"]
+    }
+  },
+  "select.friendly_device_0_sensor_2_bypass": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-2.('bypassType', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Manual",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 2 Bypass",
+      "options": ["Manual", "Off", "On"]
+    }
+  },
+  "select.friendly_device_0_sensor_2_chime": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-2.('chirpMode', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Off",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 2 Chime",
+      "options": ["Off", "On"]
+    }
+  },
+  "select.friendly_device_0_sensor_3_alarming_state": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-3.('triggerType', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Home/Away",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 3 Alarming State",
+      "options": ["Away", "Home", "Home/Away", "Off"]
+    }
+  },
+  "select.friendly_device_0_sensor_3_bypass": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-3.('bypassType', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Off",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 3 Bypass",
+      "options": ["Manual", "Off", "On"]
+    }
+  },
+  "select.friendly_device_0_sensor_3_chime": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-3.('chirpMode', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "On",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 3 Chime",
+      "options": ["Off", "On"]
+    }
+  },
+  "select.friendly_device_0_sensor_4_alarming_state": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-4.('triggerType', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Away",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 4 Alarming State",
+      "options": ["Away", "Home", "Home/Away", "Off"]
+    }
+  },
+  "select.friendly_device_0_sensor_4_bypass": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-4.('bypassType', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "Off",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 4 Bypass",
+      "options": ["Manual", "Off", "On"]
+    }
+  },
+  "select.friendly_device_0_sensor_4_chime": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-4.('chirpMode', None)",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "On",
+    "attributes": {
+      "friendly_name": "friendly-device-0 - Sensor 4 Chime",
+      "options": ["Off", "On"]
+    }
+  },
+  "select.friendly_device_1_buzzer_volume": {
+    "unique_id": "aafe2f4a-09ca-4eb1-8b61-68847f910724.('volume', 'buzzer-volume')",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "volume-02",
+    "attributes": {
+      "friendly_name": "friendly-device-1 Buzzer Volume",
+      "options": [
+        "volume-00",
+        "volume-01",
+        "volume-02",
+        "volume-03",
+        "volume-04"
+      ]
+    }
+  },
+  "sensor.friendly_device_0_battery_level": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.battery-level",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "100",
+    "attributes": {
+      "device_class": "battery",
+      "friendly_name": "friendly-device-0 battery-level",
+      "state_class": "measurement",
+      "unit_of_measurement": "%"
+    }
+  },
+  "sensor.friendly_device_0_disarmed_by": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.disarmed-by",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "pin-1",
+    "attributes": {
+      "friendly_name": "friendly-device-0 disarmed-by"
+    }
+  },
+  "sensor.friendly_device_0_history_event": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.history-event",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "sensor-triggered",
+    "attributes": {
+      "friendly_name": "friendly-device-0 history-event"
+    }
+  },
+  "sensor.friendly_device_0_sensor_1_battery_level": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-1.battery-level",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "100",
+    "attributes": {
+      "device_class": "battery",
+      "friendly_name": "friendly-device-0 - Sensor 1 battery-level",
+      "state_class": "measurement",
+      "unit_of_measurement": "%"
+    }
+  },
+  "sensor.friendly_device_0_sensor_2_battery_level": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-2.battery-level",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "100",
+    "attributes": {
+      "device_class": "battery",
+      "friendly_name": "friendly-device-0 - Sensor 2 battery-level",
+      "state_class": "measurement",
+      "unit_of_measurement": "%"
+    }
+  },
+  "sensor.friendly_device_0_sensor_3_battery_level": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-3.battery-level",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "100",
+    "attributes": {
+      "device_class": "battery",
+      "friendly_name": "friendly-device-0 - Sensor 3 battery-level",
+      "state_class": "measurement",
+      "unit_of_measurement": "%"
+    }
+  },
+  "sensor.friendly_device_0_sensor_4_battery_level": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1-sensor-4.battery-level",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "100",
+    "attributes": {
+      "device_class": "battery",
+      "friendly_name": "friendly-device-0 - Sensor 4 battery-level",
+      "state_class": "measurement",
+      "unit_of_measurement": "%"
+    }
+  },
+  "sensor.friendly_device_0_wifi_rssi": {
+    "unique_id": "a092283b-e52a-4e28-9cc6-56f70a58fff1.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-42",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "friendly-device-0 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  },
+  "sensor.friendly_device_1_battery_level": {
+    "unique_id": "aafe2f4a-09ca-4eb1-8b61-68847f910724.battery-level",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "90",
+    "attributes": {
+      "device_class": "battery",
+      "friendly_name": "friendly-device-1 battery-level",
+      "state_class": "measurement",
+      "unit_of_measurement": "%"
+    }
+  }
+}

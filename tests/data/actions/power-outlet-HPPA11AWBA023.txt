@@ -1,0 +1,11 @@
+cloud 3fdbce74-d8c8-463e-aa29-81963777e416 available=false
+  switch.friendly_device_0_switch state: "off" -> "unavailable"
+cloud 3fdbce74-d8c8-463e-aa29-81963777e416 power="on"
+  switch.friendly_device_0_switch state: "off" -> "on"
+call switch.friendly_device_0_switch turn_on {}
+  sent put 3fdbce74-d8c8-463e-aa29-81963777e416/state power="on"
+  switch.friendly_device_0_switch state: "off" -> "on"
+call switch.friendly_device_0_switch turn_off {}
+  nothing
+call switch.friendly_device_0_switch turn_off after turn_on
+  sent put 3fdbce74-d8c8-463e-aa29-81963777e416/state power="off"

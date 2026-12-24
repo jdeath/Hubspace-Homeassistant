@@ -33,6 +33,9 @@ cloud 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6 color-temperature=6500
   light.kitchen_counter_light_2_white xy_color: [0.388, 0.579] -> [0.326, 0.333]
 call light.kitchen_counter_light_2_color turn_on {}
   nothing
+call light.kitchen_counter_light_2_color turn_on after turn_off
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state toggle|color="on"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-mode="mixed"
 call light.kitchen_counter_light_2_color turn_off {}
   sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state toggle|color="off"
   sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-mode="white"
@@ -96,6 +99,9 @@ call light.kitchen_counter_light_2_color turn_on {"effect": "fade-3"}
   light.kitchen_counter_light_2_color effect: null -> "fade-3"
 call light.kitchen_counter_light_2_white turn_on {}
   nothing
+call light.kitchen_counter_light_2_white turn_on after turn_off
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state toggle|white="on"
+  sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-mode="mixed"
 call light.kitchen_counter_light_2_white turn_off {}
   sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state toggle|white="off"
   sent put 6eb29bd7-85d1-409c-b3fa-d8aaf0e348d6/state color-mode="color"

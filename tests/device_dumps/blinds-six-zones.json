@@ -1,0 +1,7146 @@
+[
+  {
+    "id": "3e26b24d-bb1b-41b8-a14f-6d79860fb477",
+    "device_id": "7bb52e65-3624-4ae5-bd6e-889d541b8b0a",
+    "model": "UMR3472RNLLF",
+    "device_class": "blinds-gateway",
+    "default_name": "Smart Blinds Gateway",
+    "default_image": "blinds-gateway-icon",
+    "friendly_name": "friendly-device-0",
+    "functions": [
+      {
+        "functionClass": "stop-moving",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-6",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "6"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-5",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-4",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-3",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-2",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-1",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "move-fine",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-6-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0601"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-6-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0600"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-5-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0501"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-5-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0500"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-4-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0401"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-4-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0400"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-3-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0301"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-3-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0300"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-2-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0201"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-2-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0200"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-1-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0101"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-1-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0100"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "move-coarse",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-6-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0601"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-6-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0600"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-5-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0501"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-5-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0500"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-4-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0401"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-4-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0400"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-3-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0301"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-3-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0300"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-2-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0201"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-2-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0200"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-1-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0101"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-1-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0100"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-6",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "6"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-5",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-4",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-3",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-2",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-1",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "confirm-limit",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-6",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "6"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-5",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-4",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-3",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-2",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-1",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "start-limit-mode",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-6-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0601"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-6-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0600"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-5-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0501"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-5-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0500"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-4-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0401"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-4-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0400"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-3-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0301"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-3-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0300"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-2-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0201"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-2-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0200"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-1-open",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0101"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-1-close",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0100"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-6",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "6"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-5",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-4",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-3",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-2",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-1",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "pair-zone",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-6",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "6"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-5",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-4",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-3",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-2",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "zone-1",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "status-leds",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "50",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "50",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "stop-moving",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "confirm-limit",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "pair-zone",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "status-leds",
+        "value": "on",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "ccf89df7-3094-49d6-954c-1131b8636978",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -39,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "25e3390c-3469-4460-a685-f40a0dad9020",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "7c611456-afb1-4db6-ae5e-d7c8085ec4a3",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [
+      {
+        "functionClass": "available",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "visible",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "direct",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "type": "object",
+        "schedulable": null,
+        "functionInstance": "system-device-location",
+        "_opts": {}
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "stop-moving",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "failure",
+            "zone-6",
+            "zone-5",
+            "zone-4",
+            "zone-3",
+            "zone-2",
+            "zone-1",
+            "success"
+          ],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "zone-6",
+              "values": ["6"]
+            },
+            {
+              "name": "zone-5",
+              "values": ["5"]
+            },
+            {
+              "name": "zone-4",
+              "values": ["4"]
+            },
+            {
+              "name": "zone-3",
+              "values": ["3"]
+            },
+            {
+              "name": "zone-2",
+              "values": ["2"]
+            },
+            {
+              "name": "zone-1",
+              "values": ["1"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "move-fine",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "failure",
+            "zone-6-open",
+            "zone-6-close",
+            "zone-5-open",
+            "zone-5-close",
+            "zone-4-open",
+            "zone-4-close",
+            "zone-3-open",
+            "zone-3-close",
+            "zone-2-open",
+            "zone-2-close",
+            "zone-1-open",
+            "zone-1-close",
+            "success"
+          ],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "zone-6-open",
+              "values": ["0601"]
+            },
+            {
+              "name": "zone-6-close",
+              "values": ["0600"]
+            },
+            {
+              "name": "zone-5-open",
+              "values": ["0501"]
+            },
+            {
+              "name": "zone-5-close",
+              "values": ["0500"]
+            },
+            {
+              "name": "zone-4-open",
+              "values": ["0401"]
+            },
+            {
+              "name": "zone-4-close",
+              "values": ["0400"]
+            },
+            {
+              "name": "zone-3-open",
+              "values": ["0301"]
+            },
+            {
+              "name": "zone-3-close",
+              "values": ["0300"]
+            },
+            {
+              "name": "zone-2-open",
+              "values": ["0201"]
+            },
+            {
+              "name": "zone-2-close",
+              "values": ["0200"]
+            },
+            {
+              "name": "zone-1-open",
+              "values": ["0101"]
+            },
+            {
+              "name": "zone-1-close",
+              "values": ["0100"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "move-coarse",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "failure",
+            "zone-6-open",
+            "zone-6-close",
+            "zone-5-open",
+            "zone-5-close",
+            "zone-4-open",
+            "zone-4-close",
+            "zone-3-open",
+            "zone-3-close",
+            "zone-2-open",
+            "zone-2-close",
+            "zone-1-open",
+            "zone-1-close",
+            "success"
+          ],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "zone-6-open",
+              "values": ["0601"]
+            },
+            {
+              "name": "zone-6-close",
+              "values": ["0600"]
+            },
+            {
+              "name": "zone-5-open",
+              "values": ["0501"]
+            },
+            {
+              "name": "zone-5-close",
+              "values": ["0500"]
+            },
+            {
+              "name": "zone-4-open",
+              "values": ["0401"]
+            },
+            {
+              "name": "zone-4-close",
+              "values": ["0400"]
+            },
+            {
+              "name": "zone-3-open",
+              "values": ["0301"]
+            },
+            {
+              "name": "zone-3-close",
+              "values": ["0300"]
+            },
+            {
+              "name": "zone-2-open",
+              "values": ["0201"]
+            },
+            {
+              "name": "zone-2-close",
+              "values": ["0200"]
+            },
+            {
+              "name": "zone-1-open",
+              "values": ["0101"]
+            },
+            {
+              "name": "zone-1-close",
+              "values": ["0100"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "failure",
+            "zone-6",
+            "zone-5",
+            "zone-4",
+            "zone-3",
+            "zone-2",
+            "zone-1",
+            "success"
+          ],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "zone-6",
+              "values": ["6"]
+            },
+            {
+              "name": "zone-5",
+              "values": ["5"]
+            },
+            {
+              "name": "zone-4",
+              "values": ["4"]
+            },
+            {
+              "name": "zone-3",
+              "values": ["3"]
+            },
+            {
+              "name": "zone-2",
+              "values": ["2"]
+            },
+            {
+              "name": "zone-1",
+              "values": ["1"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "confirm-limit",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "failure",
+            "zone-6",
+            "zone-5",
+            "zone-4",
+            "zone-3",
+            "zone-2",
+            "zone-1",
+            "success"
+          ],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "zone-6",
+              "values": ["6"]
+            },
+            {
+              "name": "zone-5",
+              "values": ["5"]
+            },
+            {
+              "name": "zone-4",
+              "values": ["4"]
+            },
+            {
+              "name": "zone-3",
+              "values": ["3"]
+            },
+            {
+              "name": "zone-2",
+              "values": ["2"]
+            },
+            {
+              "name": "zone-1",
+              "values": ["1"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "start-limit-mode",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "failure",
+            "zone-6-open",
+            "zone-6-close",
+            "zone-5-open",
+            "zone-5-close",
+            "zone-4-open",
+            "zone-4-close",
+            "zone-3-open",
+            "zone-3-close",
+            "zone-2-open",
+            "zone-2-close",
+            "zone-1-open",
+            "zone-1-close",
+            "success"
+          ],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "zone-6-open",
+              "values": ["0601"]
+            },
+            {
+              "name": "zone-6-close",
+              "values": ["0600"]
+            },
+            {
+              "name": "zone-5-open",
+              "values": ["0501"]
+            },
+            {
+              "name": "zone-5-close",
+              "values": ["0500"]
+            },
+            {
+              "name": "zone-4-open",
+              "values": ["0401"]
+            },
+            {
+              "name": "zone-4-close",
+              "values": ["0400"]
+            },
+            {
+              "name": "zone-3-open",
+              "values": ["0301"]
+            },
+            {
+              "name": "zone-3-close",
+              "values": ["0300"]
+            },
+            {
+              "name": "zone-2-open",
+              "values": ["0201"]
+            },
+            {
+              "name": "zone-2-close",
+              "values": ["0200"]
+            },
+            {
+              "name": "zone-1-open",
+              "values": ["0101"]
+            },
+            {
+              "name": "zone-1-close",
+              "values": ["0100"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "failure",
+            "zone-6",
+            "zone-5",
+            "zone-4",
+            "zone-3",
+            "zone-2",
+            "zone-1",
+            "success"
+          ],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "zone-6",
+              "values": ["6"]
+            },
+            {
+              "name": "zone-5",
+              "values": ["5"]
+            },
+            {
+              "name": "zone-4",
+              "values": ["4"]
+            },
+            {
+              "name": "zone-3",
+              "values": ["3"]
+            },
+            {
+              "name": "zone-2",
+              "values": ["2"]
+            },
+            {
+              "name": "zone-1",
+              "values": ["1"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "pair-zone",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "failure",
+            "zone-6",
+            "zone-5",
+            "zone-4",
+            "zone-3",
+            "zone-2",
+            "zone-1",
+            "success"
+          ],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "zone-6",
+              "values": ["6"]
+            },
+            {
+              "name": "zone-5",
+              "values": ["5"]
+            },
+            {
+              "name": "zone-4",
+              "values": ["4"]
+            },
+            {
+              "name": "zone-3",
+              "values": ["3"]
+            },
+            {
+              "name": "zone-2",
+              "values": ["2"]
+            },
+            {
+              "name": "zone-1",
+              "values": ["1"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "status-leds",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["on", "off"],
+          "categoryValues": [
+            {
+              "name": "on",
+              "values": ["1"]
+            },
+            {
+              "name": "off",
+              "values": ["0"]
+            }
+          ]
+        }
+      }
+    ],
+    "children": [
+      "d3c1b4c7-c396-4ffd-8377-a7589da55636",
+      "8d5f10f0-93fa-48a4-a684-37b1806b8712",
+      "fc46db0d-4172-4dcf-9ce6-c3ba1b3a2f72",
+      "893cd2f5-a618-4855-bcff-388ad78f8556",
+      "33ef549d-dd42-413a-b58d-54584fbb175d",
+      "c0c4fbd8-aa2d-4cb4-ba67-39e4048bd877"
+    ],
+    "manufacturerName": "Home Decorators Collection",
+    "split": null,
+    "version_data": null
+  },
+  {
+    "id": "893cd2f5-a618-4855-bcff-388ad78f8556",
+    "device_id": "7bb52e65-3624-4ae5-bd6e-889d541b8b0a",
+    "model": "UMR3472RNLLF",
+    "device_class": "blinds-zone",
+    "default_name": "Zone 1",
+    "default_image": "blinds-zone-icon",
+    "friendly_name": "friendly-device-1",
+    "functions": [
+      {
+        "functionClass": "stop-moving",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "stop",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "move-fine",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "up",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0101"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "down",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0100"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "move-coarse",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "up",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0101"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "down",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0100"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "clear",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "confirm-limit",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "confirm",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "start-limit-mode",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "top",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0101"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "bottom",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0100"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "toggle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "pair-zone",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "pair",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "blinds-open",
+        "functionInstance": "blinds-open-1",
+        "type": "numeric",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "open-zone-1",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "1"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 100,
+              "step": 25
+            }
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "stop-moving",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "confirm-limit",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "pair-zone",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "blinds-open",
+        "value": 100,
+        "lastUpdateTime": 0,
+        "functionInstance": "blinds-open-1"
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "4de99b89-8994-4e5f-9938-6ae9e3a7e7b0",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -39,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "a6b743bf-09f4-4e77-842e-8ba66fa92445",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "6c0d63bc-5add-48dd-937a-0fb57222abee",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [
+      {
+        "functionClass": "available",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "visible",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "direct",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "type": "object",
+        "schedulable": null,
+        "functionInstance": "system-device-location",
+        "_opts": {}
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "stop-moving",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "stop", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "stop",
+              "values": ["1"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "move-fine",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "up", "down", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "up",
+              "values": ["0101"]
+            },
+            {
+              "name": "down",
+              "values": ["0100"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "move-coarse",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "up", "down", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "up",
+              "values": ["0101"]
+            },
+            {
+              "name": "down",
+              "values": ["0100"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "clear", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "clear",
+              "values": ["1"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "confirm-limit",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "confirm", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "confirm",
+              "values": ["1"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "start-limit-mode",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "top", "bottom", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "top",
+              "values": ["0101"]
+            },
+            {
+              "name": "bottom",
+              "values": ["0100"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "toggle", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "toggle",
+              "values": ["1"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "pair-zone",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "pair", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "pair",
+              "values": ["1"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "blinds-open",
+        "type": "numeric",
+        "schedulable": true,
+        "functionInstance": "blinds-open-1",
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 100,
+            "step": 25
+          }
+        }
+      }
+    ],
+    "children": [],
+    "manufacturerName": "Home Decorators Collection",
+    "split": null,
+    "version_data": null
+  },
+  {
+    "id": "d3c1b4c7-c396-4ffd-8377-a7589da55636",
+    "device_id": "7bb52e65-3624-4ae5-bd6e-889d541b8b0a",
+    "model": "UMR3472RNLLF",
+    "device_class": "blinds-zone",
+    "default_name": "Zone 2",
+    "default_image": "blinds-zone-icon",
+    "friendly_name": "friendly-device-2",
+    "functions": [
+      {
+        "functionClass": "stop-moving",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "stop",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "move-fine",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "up",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0201"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "down",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0200"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "move-coarse",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "up",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0201"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "down",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0200"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "clear",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "confirm-limit",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "confirm",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "start-limit-mode",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "top",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0201"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "bottom",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0200"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "toggle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "pair-zone",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "pair",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "blinds-open",
+        "functionInstance": "blinds-open-2",
+        "type": "numeric",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "open-zone-2",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 100,
+              "step": 25
+            }
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "stop-moving",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "confirm-limit",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "pair-zone",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "blinds-open",
+        "value": 100,
+        "lastUpdateTime": 0,
+        "functionInstance": "blinds-open-2"
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "efc95330-bba8-464c-a2fb-700867cc1b97",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -39,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "26f43291-c9c6-470f-9994-56db786b562c",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "946d369b-22b6-4208-bc97-cf737957ae73",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [
+      {
+        "functionClass": "available",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "visible",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "direct",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "type": "object",
+        "schedulable": null,
+        "functionInstance": "system-device-location",
+        "_opts": {}
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "stop-moving",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "stop", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "stop",
+              "values": ["2"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "move-fine",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "up", "down", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "up",
+              "values": ["0201"]
+            },
+            {
+              "name": "down",
+              "values": ["0200"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "move-coarse",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "up", "down", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "up",
+              "values": ["0201"]
+            },
+            {
+              "name": "down",
+              "values": ["0200"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "clear", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "clear",
+              "values": ["2"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "confirm-limit",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "confirm", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "confirm",
+              "values": ["2"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "start-limit-mode",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "top", "bottom", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "top",
+              "values": ["0201"]
+            },
+            {
+              "name": "bottom",
+              "values": ["0200"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "toggle", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "toggle",
+              "values": ["2"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "pair-zone",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "pair", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "pair",
+              "values": ["2"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "blinds-open",
+        "type": "numeric",
+        "schedulable": true,
+        "functionInstance": "blinds-open-2",
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 100,
+            "step": 25
+          }
+        }
+      }
+    ],
+    "children": [],
+    "manufacturerName": "Home Decorators Collection",
+    "split": null,
+    "version_data": null
+  },
+  {
+    "id": "c0c4fbd8-aa2d-4cb4-ba67-39e4048bd877",
+    "device_id": "7bb52e65-3624-4ae5-bd6e-889d541b8b0a",
+    "model": "UMR3472RNLLF",
+    "device_class": "blinds-zone",
+    "default_name": "Zone 3",
+    "default_image": "blinds-zone-icon",
+    "friendly_name": "friendly-device-3",
+    "functions": [
+      {
+        "functionClass": "stop-moving",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "stop",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "move-fine",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "up",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0301"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "down",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0300"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "move-coarse",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "up",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0301"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "down",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0300"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "clear",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "confirm-limit",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "confirm",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "start-limit-mode",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "top",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0301"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "bottom",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0300"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "toggle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "pair-zone",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "pair",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "blinds-open",
+        "functionInstance": "blinds-open-3",
+        "type": "numeric",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "open-zone-3",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "3"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 100,
+              "step": 25
+            }
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "stop-moving",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "confirm-limit",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "pair-zone",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "blinds-open",
+        "value": 100,
+        "lastUpdateTime": 0,
+        "functionInstance": "blinds-open-3"
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "2c71e50c-673e-4e93-92ef-634f1c7eeb9a",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -39,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "52f36c49-f53b-439d-b964-f695cc712978",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "35d49304-80e1-4845-b819-bd10e6b2a124",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [
+      {
+        "functionClass": "available",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "visible",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "direct",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "type": "object",
+        "schedulable": null,
+        "functionInstance": "system-device-location",
+        "_opts": {}
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "stop-moving",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "stop", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "stop",
+              "values": ["3"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "move-fine",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "up", "down", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "up",
+              "values": ["0301"]
+            },
+            {
+              "name": "down",
+              "values": ["0300"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "move-coarse",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "up", "down", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "up",
+              "values": ["0301"]
+            },
+            {
+              "name": "down",
+              "values": ["0300"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "clear", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "clear",
+              "values": ["3"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "confirm-limit",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "confirm", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "confirm",
+              "values": ["3"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "start-limit-mode",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "top", "bottom", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "top",
+              "values": ["0301"]
+            },
+            {
+              "name": "bottom",
+              "values": ["0300"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "toggle", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "toggle",
+              "values": ["3"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "pair-zone",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "pair", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "pair",
+              "values": ["3"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "blinds-open",
+        "type": "numeric",
+        "schedulable": true,
+        "functionInstance": "blinds-open-3",
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 100,
+            "step": 25
+          }
+        }
+      }
+    ],
+    "children": [],
+    "manufacturerName": "Home Decorators Collection",
+    "split": null,
+    "version_data": null
+  },
+  {
+    "id": "fc46db0d-4172-4dcf-9ce6-c3ba1b3a2f72",
+    "device_id": "7bb52e65-3624-4ae5-bd6e-889d541b8b0a",
+    "model": "UMR3472RNLLF",
+    "device_class": "blinds-zone",
+    "default_name": "Zone 4",
+    "default_image": "blinds-zone-icon",
+    "friendly_name": "friendly-device-4",
+    "functions": [
+      {
+        "functionClass": "stop-moving",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "stop",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "move-fine",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "up",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0401"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "down",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0400"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "move-coarse",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "up",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0401"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "down",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0400"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "clear",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "confirm-limit",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "confirm",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "start-limit-mode",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "top",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0401"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "bottom",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0400"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "toggle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "pair-zone",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "pair",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "blinds-open",
+        "functionInstance": "blinds-open-4",
+        "type": "numeric",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "open-zone-4",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "4"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 100,
+              "step": 25
+            }
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "stop-moving",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "confirm-limit",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "pair-zone",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "blinds-open",
+        "value": 100,
+        "lastUpdateTime": 0,
+        "functionInstance": "blinds-open-4"
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "76fb3a68-70af-4d3f-8f0b-f28a38a477b9",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -39,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "63800393-7640-4b69-b118-78307effaff3",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "33b91ea0-3fc6-4fe7-990e-4ff92a4f7b50",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [
+      {
+        "functionClass": "available",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "visible",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "direct",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "type": "object",
+        "schedulable": null,
+        "functionInstance": "system-device-location",
+        "_opts": {}
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "stop-moving",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "stop", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "stop",
+              "values": ["4"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "move-fine",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "up", "down", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "up",
+              "values": ["0401"]
+            },
+            {
+              "name": "down",
+              "values": ["0400"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "move-coarse",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "up", "down", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "up",
+              "values": ["0401"]
+            },
+            {
+              "name": "down",
+              "values": ["0400"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "clear", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "clear",
+              "values": ["4"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "confirm-limit",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "confirm", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "confirm",
+              "values": ["4"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "start-limit-mode",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "top", "bottom", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "top",
+              "values": ["0401"]
+            },
+            {
+              "name": "bottom",
+              "values": ["0400"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "toggle", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "toggle",
+              "values": ["4"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "pair-zone",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "pair", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "pair",
+              "values": ["4"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "blinds-open",
+        "type": "numeric",
+        "schedulable": true,
+        "functionInstance": "blinds-open-4",
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 100,
+            "step": 25
+          }
+        }
+      }
+    ],
+    "children": [],
+    "manufacturerName": "Home Decorators Collection",
+    "split": null,
+    "version_data": null
+  },
+  {
+    "id": "8d5f10f0-93fa-48a4-a684-37b1806b8712",
+    "device_id": "7bb52e65-3624-4ae5-bd6e-889d541b8b0a",
+    "model": "UMR3472RNLLF",
+    "device_class": "blinds-zone",
+    "default_name": "Zone 5",
+    "default_image": "blinds-zone-icon",
+    "friendly_name": "friendly-device-5",
+    "functions": [
+      {
+        "functionClass": "stop-moving",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "stop",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "move-fine",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "up",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0501"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "down",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0500"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "move-coarse",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "up",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0501"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "down",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0500"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "clear",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "confirm-limit",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "confirm",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "start-limit-mode",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "top",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0501"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "bottom",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0500"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "toggle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "pair-zone",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "pair",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "blinds-open",
+        "functionInstance": "blinds-open-5",
+        "type": "numeric",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "open-zone-5",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "5"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 100,
+              "step": 25
+            }
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "stop-moving",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "confirm-limit",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "pair-zone",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "blinds-open",
+        "value": 100,
+        "lastUpdateTime": 0,
+        "functionInstance": "blinds-open-5"
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "eeddb70e-5cc9-4b34-9d66-8af502a07752",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -39,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "0f1dddf7-4025-4ac1-b383-984218b59b24",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "d95ffc66-f4a6-4173-93d6-a991c77c6c81",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [
+      {
+        "functionClass": "available",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "visible",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "direct",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "type": "object",
+        "schedulable": null,
+        "functionInstance": "system-device-location",
+        "_opts": {}
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "stop-moving",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "stop", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "stop",
+              "values": ["5"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "move-fine",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "up", "down", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "up",
+              "values": ["0501"]
+            },
+            {
+              "name": "down",
+              "values": ["0500"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "move-coarse",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "up", "down", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "up",
+              "values": ["0501"]
+            },
+            {
+              "name": "down",
+              "values": ["0500"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "clear", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "clear",
+              "values": ["5"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "confirm-limit",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "confirm", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "confirm",
+              "values": ["5"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "start-limit-mode",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "top", "bottom", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "top",
+              "values": ["0501"]
+            },
+            {
+              "name": "bottom",
+              "values": ["0500"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "toggle", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "toggle",
+              "values": ["5"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "pair-zone",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "pair", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "pair",
+              "values": ["5"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "blinds-open",
+        "type": "numeric",
+        "schedulable": true,
+        "functionInstance": "blinds-open-5",
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 100,
+            "step": 25
+          }
+        }
+      }
+    ],
+    "children": [],
+    "manufacturerName": "Home Decorators Collection",
+    "split": null,
+    "version_data": null
+  },
+  {
+    "id": "33ef549d-dd42-413a-b58d-54584fbb175d",
+    "device_id": "7bb52e65-3624-4ae5-bd6e-889d541b8b0a",
+    "model": "UMR3472RNLLF",
+    "device_class": "blinds-zone",
+    "default_name": "Zone 6",
+    "default_image": "blinds-zone-icon",
+    "friendly_name": "friendly-device-6",
+    "functions": [
+      {
+        "functionClass": "stop-moving",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "stop",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "6"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "107",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "move-fine",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "up",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0601"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "down",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "0600"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "106",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "move-coarse",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "up",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0601"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "down",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "0600"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "105",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "clear",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "6"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "104",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "confirm-limit",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "confirm",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "6"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "103",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "start-limit-mode",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "FF"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "top",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0601"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "bottom",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "0600"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "00"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "toggle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "6"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "pair-zone",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "failure",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "255"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "pair",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "6"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "success",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "100",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "blinds-open",
+        "functionInstance": "blinds-open-6",
+        "type": "numeric",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "open-zone-6",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "6"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 100,
+              "step": 25
+            }
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "stop-moving",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "confirm-limit",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "pair-zone",
+        "value": "success",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "blinds-open",
+        "value": 100,
+        "lastUpdateTime": 0,
+        "functionInstance": "blinds-open-6"
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "0e946892-62aa-4925-a88d-2090a9b0bcce",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -39,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "faa69fe9-cdd4-4233-afff-39eff0c44989",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "465f020f-93de-4b23-8b39-f9fc80a46c84",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [
+      {
+        "functionClass": "available",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "visible",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "direct",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "type": "object",
+        "schedulable": null,
+        "functionInstance": "system-device-location",
+        "_opts": {}
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "stop-moving",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "stop", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "stop",
+              "values": ["6"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "move-fine",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "up", "down", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "up",
+              "values": ["0601"]
+            },
+            {
+              "name": "down",
+              "values": ["0600"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "move-coarse",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "up", "down", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "up",
+              "values": ["0601"]
+            },
+            {
+              "name": "down",
+              "values": ["0600"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "clear-all-limits",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "clear", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "clear",
+              "values": ["6"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "confirm-limit",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "confirm", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "confirm",
+              "values": ["6"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "start-limit-mode",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "top", "bottom", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["FF"]
+            },
+            {
+              "name": "top",
+              "values": ["0601"]
+            },
+            {
+              "name": "bottom",
+              "values": ["0600"]
+            },
+            {
+              "name": "success",
+              "values": ["00"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "toggle-motor-reverse",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "toggle", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "toggle",
+              "values": ["6"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "pair-zone",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["failure", "pair", "success"],
+          "categoryValues": [
+            {
+              "name": "failure",
+              "values": ["255"]
+            },
+            {
+              "name": "pair",
+              "values": ["6"]
+            },
+            {
+              "name": "success",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "blinds-open",
+        "type": "numeric",
+        "schedulable": true,
+        "functionInstance": "blinds-open-6",
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 100,
+            "step": 25
+          }
+        }
+      }
+    ],
+    "children": [],
+    "manufacturerName": "Home Decorators Collection",
+    "split": null,
+    "version_data": null
+  }
+]

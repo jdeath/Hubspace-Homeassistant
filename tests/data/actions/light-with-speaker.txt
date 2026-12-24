@@ -49,6 +49,8 @@ cloud 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f brightness=100
   light.office_bathroom_light brightness: 76 -> 255
 call light.office_bathroom_light turn_on {}
   nothing
+call light.office_bathroom_light turn_on after turn_off
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state power="on"
 call light.office_bathroom_light turn_off {}
   sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state power="off"
   light.office_bathroom_light brightness: 76 -> null
@@ -166,3 +168,5 @@ call switch.office_bathroom_light_speaker_power turn_on {}
   switch.office_bathroom_light_speaker_power state: "off" -> "on"
 call switch.office_bathroom_light_speaker_power turn_off {}
   nothing
+call switch.office_bathroom_light_speaker_power turn_off after turn_on
+  sent put 3bec6eaa-3d87-4f3c-a065-a2b32f87c39f/state toggle|speaker-power="off"

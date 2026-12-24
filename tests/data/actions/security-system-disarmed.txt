@@ -1,0 +1,26 @@
+cloud 77b22bfc-2cd0-4d96-898e-98ae4f16ac30 available=false
+  alarm_control_panel.friendly_device_0 state: "disarmed" -> "unavailable"
+cloud 77b22bfc-2cd0-4d96-898e-98ae4f16ac30 alarm-state="arm-away"
+  alarm_control_panel.friendly_device_0 state: "disarmed" -> "armed_away"
+cloud 77b22bfc-2cd0-4d96-898e-98ae4f16ac30 alarm-state="learning"
+  alarm_control_panel.friendly_device_0 state: "disarmed" -> "unknown"
+cloud 77b22bfc-2cd0-4d96-898e-98ae4f16ac30 alarm-state="alarming"
+  alarm_control_panel.friendly_device_0 state: "disarmed" -> "triggered"
+cloud 77b22bfc-2cd0-4d96-898e-98ae4f16ac30 alarm-state="alarming-sos"
+  alarm_control_panel.friendly_device_0 state: "disarmed" -> "triggered"
+cloud 77b22bfc-2cd0-4d96-898e-98ae4f16ac30 alarm-state="arm-stay"
+  alarm_control_panel.friendly_device_0 state: "disarmed" -> "armed_home"
+cloud 77b22bfc-2cd0-4d96-898e-98ae4f16ac30 alarm-state="arm-started-stay"
+  alarm_control_panel.friendly_device_0 state: "disarmed" -> "arming"
+cloud 77b22bfc-2cd0-4d96-898e-98ae4f16ac30 alarm-state="triggered"
+  alarm_control_panel.friendly_device_0 state: "disarmed" -> "pending"
+cloud 77b22bfc-2cd0-4d96-898e-98ae4f16ac30 alarm-state="arm-started-away"
+  alarm_control_panel.friendly_device_0 state: "disarmed" -> "arming"
+call alarm_control_panel.friendly_device_0 alarm_arm_home {}
+  sent put 77b22bfc-2cd0-4d96-898e-98ae4f16ac30/state siren-action={"security-siren-action": {"command": 4, "resultCode": 0}}
+call alarm_control_panel.friendly_device_0 alarm_arm_away {}
+  sent put 77b22bfc-2cd0-4d96-898e-98ae4f16ac30/state siren-action={"security-siren-action": {"command": 2, "resultCode": 0}}
+call alarm_control_panel.friendly_device_0 alarm_trigger {}
+  sent put 77b22bfc-2cd0-4d96-898e-98ae4f16ac30/state siren-action={"security-siren-action": {"command": 5, "resultCode": 0}}
+call alarm_control_panel.friendly_device_0 alarm_disarm {"code": "1234"}
+  sent put 77b22bfc-2cd0-4d96-898e-98ae4f16ac30/state disarm="1234"

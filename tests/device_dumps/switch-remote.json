@@ -1,0 +1,3067 @@
+[
+  {
+    "id": "b5542297-5bd8-430e-af1e-f0a61044eb6b",
+    "device_id": "41519fa0-3b59-40a6-b8ed-8164cc04310f",
+    "model": "Switch Remote",
+    "device_class": "remote",
+    "default_name": "Switch Remote",
+    "default_image": "leedarson-remote-switch-icon",
+    "friendly_name": "friendly-device-0",
+    "functions": [
+      {
+        "functionClass": "position-absolute-value",
+        "functionInstance": "high",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "position-high-absolute-value",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "32"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "position-step",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "position-step",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "31"
+              }
+            ],
+            "range": {
+              "min": 1,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "color-rgb",
+        "type": "object",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "color-rgb",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "20",
+                "format": "color-rgb"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "color-temperature-absolute-value",
+        "functionInstance": "low",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "color-temperature-low-absolute-value",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "14"
+              }
+            ],
+            "range": {
+              "min": 2200,
+              "max": 6500,
+              "step": 100
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "color-temperature-absolute-value",
+        "functionInstance": "high",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "color-temperature-high-absolute-value",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "13"
+              }
+            ],
+            "range": {
+              "min": 2200,
+              "max": 6500,
+              "step": 100
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "color-temperature-step",
+        "functionInstance": "percent",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "color-temperature-step-percent",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "12"
+              }
+            ],
+            "range": {
+              "min": 1,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "color-temperature-step",
+        "functionInstance": "kelvin",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "color-temperature-step-kelvin",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "11"
+              }
+            ],
+            "range": {
+              "min": 100,
+              "max": 1000,
+              "step": 100
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "battery-level",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "battery-level",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65079"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "abc-transmitter-key",
+        "type": "object",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "abc-transmitter-key",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65077",
+                "format": "abc-manager-key-info"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "abc-state",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "receiver-key-mismatch",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "receiver-initialized",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "transmitter-initialized",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "uninitialized",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button-function-type",
+        "functionInstance": "continuous-press-button-2",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "position-low-absolute-stoppable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "23"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-high-absolute-stoppable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "22"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-stop",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "21"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "20"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "19"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "18"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "17"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "rgb-cycle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "16"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "rgb-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "15"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-minus-percent",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "14"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-plus-percent",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "13"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "12"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "11"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "10"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "9"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "8"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "7"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "6"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "power-on-off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "power-toggle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "302",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button-function-type",
+        "functionInstance": "continuous-press-button-1",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "position-low-absolute-stoppable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "23"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-high-absolute-stoppable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "22"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-stop",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "21"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "20"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "19"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "18"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "17"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "rgb-cycle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "16"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "rgb-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "15"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-minus-percent",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "14"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-plus-percent",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "13"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "12"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "11"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "10"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "9"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "8"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "7"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "6"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "power-on-off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "power-toggle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "301",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button-function-type",
+        "functionInstance": "double-press-button-2",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "position-low-absolute-stoppable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "23"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-high-absolute-stoppable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "22"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-stop",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "21"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "20"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "19"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "18"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "17"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "rgb-cycle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "16"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "rgb-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "15"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-minus-percent",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "14"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-plus-percent",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "13"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "12"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "11"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "10"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "9"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "8"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "7"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "6"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "power-on-off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "power-toggle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button-function-type",
+        "functionInstance": "double-press-button-1",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "position-low-absolute-stoppable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "23"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-high-absolute-stoppable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "22"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-stop",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "21"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "20"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "19"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "18"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "17"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "rgb-cycle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "16"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "rgb-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "15"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-minus-percent",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "14"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-plus-percent",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "13"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "12"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "11"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "10"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "9"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "8"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "7"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "6"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "power-on-off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "power-toggle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button-function-type",
+        "functionInstance": "button-2",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "position-low-absolute-stoppable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "23"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-high-absolute-stoppable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "22"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-stop",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "21"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "20"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "19"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "18"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "17"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "rgb-cycle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "16"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "rgb-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "15"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-minus-percent",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "14"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-plus-percent",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "13"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "12"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "11"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "10"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "9"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "8"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "7"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "6"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "power-on-off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "power-toggle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "102",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "button-function-type",
+        "functionInstance": "button-1",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "position-low-absolute-stoppable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "23"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-high-absolute-stoppable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "22"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-stop",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "21"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "20"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "19"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "18"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "position-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "17"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "rgb-cycle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "16"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "rgb-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "15"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-minus-percent",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "14"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-plus-percent",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "13"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "12"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "11"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "10"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "cct-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "9"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-low-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "8"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-high-absolute",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "7"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-minus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "6"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "brightness-plus",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "power-on-off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "power-toggle",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "position-absolute-value",
+        "functionInstance": "low",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "position-low-absolute-value",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "33"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "brightness-absolute-value",
+        "functionInstance": "high",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "brightness-high-absolute-value",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2"
+              }
+            ],
+            "range": {
+              "min": 1,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "brightness-absolute-value",
+        "functionInstance": "low",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "brightness-low-absolute-value",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "3"
+              }
+            ],
+            "range": {
+              "min": 1,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "brightness-step",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "brightness-step",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "1"
+              }
+            ],
+            "range": {
+              "min": 1,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "position-absolute-value",
+        "value": 100,
+        "lastUpdateTime": 0,
+        "functionInstance": "high"
+      },
+      {
+        "functionClass": "position-step",
+        "value": 20,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "color-rgb",
+        "value": {
+          "color-rgb": {
+            "r": 79,
+            "b": 255,
+            "g": 0
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "color-temperature-absolute-value",
+        "value": 3000,
+        "lastUpdateTime": 0,
+        "functionInstance": "low"
+      },
+      {
+        "functionClass": "color-temperature-absolute-value",
+        "value": 5000,
+        "lastUpdateTime": 0,
+        "functionInstance": "high"
+      },
+      {
+        "functionClass": "color-temperature-step",
+        "value": 15,
+        "lastUpdateTime": 0,
+        "functionInstance": "percent"
+      },
+      {
+        "functionClass": "color-temperature-step",
+        "value": 500,
+        "lastUpdateTime": 0,
+        "functionInstance": "kelvin"
+      },
+      {
+        "functionClass": "battery-level",
+        "value": 100,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "abc-transmitter-key",
+        "value": null,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "abc-state",
+        "value": "transmitter-initialized",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "button-function-type",
+        "value": "brightness-low-absolute",
+        "lastUpdateTime": 0,
+        "functionInstance": "double-press-button-2"
+      },
+      {
+        "functionClass": "button-function-type",
+        "value": "brightness-high-absolute",
+        "lastUpdateTime": 0,
+        "functionInstance": "double-press-button-1"
+      },
+      {
+        "functionClass": "button-function-type",
+        "value": "off",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-2"
+      },
+      {
+        "functionClass": "button-function-type",
+        "value": "on",
+        "lastUpdateTime": 0,
+        "functionInstance": "button-1"
+      },
+      {
+        "functionClass": "position-absolute-value",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": "low"
+      },
+      {
+        "functionClass": "brightness-absolute-value",
+        "value": 100,
+        "lastUpdateTime": 0,
+        "functionInstance": "high"
+      },
+      {
+        "functionClass": "brightness-absolute-value",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": "low"
+      },
+      {
+        "functionClass": "brightness-step",
+        "value": 20,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "8211053c-54f8-429b-aeca-60099131e160",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": false,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "96b8c8c8-de84-4f70-902f-b22cf17b3976",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [
+      {
+        "functionClass": "available",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "visible",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "direct",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "type": "object",
+        "schedulable": null,
+        "functionInstance": "system-device-location",
+        "_opts": {}
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "position-absolute-value",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "high",
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 100,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "position-step",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "range": {
+            "min": 1,
+            "max": 100,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "color-rgb",
+        "type": "object",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "color-temperature-absolute-value",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "low",
+        "_opts": {
+          "range": {
+            "min": 2200,
+            "max": 6500,
+            "step": 100
+          }
+        }
+      },
+      {
+        "functionClass": "color-temperature-absolute-value",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "high",
+        "_opts": {
+          "range": {
+            "min": 2200,
+            "max": 6500,
+            "step": 100
+          }
+        }
+      },
+      {
+        "functionClass": "color-temperature-step",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "percent",
+        "_opts": {
+          "range": {
+            "min": 1,
+            "max": 100,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "color-temperature-step",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "kelvin",
+        "_opts": {
+          "range": {
+            "min": 100,
+            "max": 1000,
+            "step": 100
+          }
+        }
+      },
+      {
+        "functionClass": "battery-level",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 100,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "abc-transmitter-key",
+        "type": "object",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "abc-state",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "receiver-key-mismatch",
+            "receiver-initialized",
+            "transmitter-initialized",
+            "uninitialized"
+          ],
+          "categoryValues": [
+            {
+              "name": "receiver-key-mismatch",
+              "values": ["3"]
+            },
+            {
+              "name": "receiver-initialized",
+              "values": ["2"]
+            },
+            {
+              "name": "transmitter-initialized",
+              "values": ["1"]
+            },
+            {
+              "name": "uninitialized",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "button-function-type",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": "continuous-press-button-2",
+        "_opts": {
+          "values": [
+            "position-low-absolute-stoppable",
+            "position-high-absolute-stoppable",
+            "position-stop",
+            "position-low-absolute",
+            "position-high-absolute",
+            "position-minus",
+            "position-plus",
+            "rgb-cycle",
+            "rgb-absolute",
+            "cct-minus-percent",
+            "cct-plus-percent",
+            "cct-low-absolute",
+            "cct-high-absolute",
+            "cct-minus",
+            "cct-plus",
+            "brightness-low-absolute",
+            "brightness-high-absolute",
+            "brightness-minus",
+            "brightness-plus",
+            "power-on-off",
+            "power-toggle",
+            "off",
+            "on"
+          ],
+          "categoryValues": [
+            {
+              "name": "position-low-absolute-stoppable",
+              "values": ["23"]
+            },
+            {
+              "name": "position-high-absolute-stoppable",
+              "values": ["22"]
+            },
+            {
+              "name": "position-stop",
+              "values": ["21"]
+            },
+            {
+              "name": "position-low-absolute",
+              "values": ["20"]
+            },
+            {
+              "name": "position-high-absolute",
+              "values": ["19"]
+            },
+            {
+              "name": "position-minus",
+              "values": ["18"]
+            },
+            {
+              "name": "position-plus",
+              "values": ["17"]
+            },
+            {
+              "name": "rgb-cycle",
+              "values": ["16"]
+            },
+            {
+              "name": "rgb-absolute",
+              "values": ["15"]
+            },
+            {
+              "name": "cct-minus-percent",
+              "values": ["14"]
+            },
+            {
+              "name": "cct-plus-percent",
+              "values": ["13"]
+            },
+            {
+              "name": "cct-low-absolute",
+              "values": ["12"]
+            },
+            {
+              "name": "cct-high-absolute",
+              "values": ["11"]
+            },
+            {
+              "name": "cct-minus",
+              "values": ["10"]
+            },
+            {
+              "name": "cct-plus",
+              "values": ["9"]
+            },
+            {
+              "name": "brightness-low-absolute",
+              "values": ["8"]
+            },
+            {
+              "name": "brightness-high-absolute",
+              "values": ["7"]
+            },
+            {
+              "name": "brightness-minus",
+              "values": ["6"]
+            },
+            {
+              "name": "brightness-plus",
+              "values": ["5"]
+            },
+            {
+              "name": "power-on-off",
+              "values": ["4"]
+            },
+            {
+              "name": "power-toggle",
+              "values": ["3"]
+            },
+            {
+              "name": "off",
+              "values": ["2"]
+            },
+            {
+              "name": "on",
+              "values": ["1"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "button-function-type",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": "continuous-press-button-1",
+        "_opts": {
+          "values": [
+            "position-low-absolute-stoppable",
+            "position-high-absolute-stoppable",
+            "position-stop",
+            "position-low-absolute",
+            "position-high-absolute",
+            "position-minus",
+            "position-plus",
+            "rgb-cycle",
+            "rgb-absolute",
+            "cct-minus-percent",
+            "cct-plus-percent",
+            "cct-low-absolute",
+            "cct-high-absolute",
+            "cct-minus",
+            "cct-plus",
+            "brightness-low-absolute",
+            "brightness-high-absolute",
+            "brightness-minus",
+            "brightness-plus",
+            "power-on-off",
+            "power-toggle",
+            "off",
+            "on"
+          ],
+          "categoryValues": [
+            {
+              "name": "position-low-absolute-stoppable",
+              "values": ["23"]
+            },
+            {
+              "name": "position-high-absolute-stoppable",
+              "values": ["22"]
+            },
+            {
+              "name": "position-stop",
+              "values": ["21"]
+            },
+            {
+              "name": "position-low-absolute",
+              "values": ["20"]
+            },
+            {
+              "name": "position-high-absolute",
+              "values": ["19"]
+            },
+            {
+              "name": "position-minus",
+              "values": ["18"]
+            },
+            {
+              "name": "position-plus",
+              "values": ["17"]
+            },
+            {
+              "name": "rgb-cycle",
+              "values": ["16"]
+            },
+            {
+              "name": "rgb-absolute",
+              "values": ["15"]
+            },
+            {
+              "name": "cct-minus-percent",
+              "values": ["14"]
+            },
+            {
+              "name": "cct-plus-percent",
+              "values": ["13"]
+            },
+            {
+              "name": "cct-low-absolute",
+              "values": ["12"]
+            },
+            {
+              "name": "cct-high-absolute",
+              "values": ["11"]
+            },
+            {
+              "name": "cct-minus",
+              "values": ["10"]
+            },
+            {
+              "name": "cct-plus",
+              "values": ["9"]
+            },
+            {
+              "name": "brightness-low-absolute",
+              "values": ["8"]
+            },
+            {
+              "name": "brightness-high-absolute",
+              "values": ["7"]
+            },
+            {
+              "name": "brightness-minus",
+              "values": ["6"]
+            },
+            {
+              "name": "brightness-plus",
+              "values": ["5"]
+            },
+            {
+              "name": "power-on-off",
+              "values": ["4"]
+            },
+            {
+              "name": "power-toggle",
+              "values": ["3"]
+            },
+            {
+              "name": "off",
+              "values": ["2"]
+            },
+            {
+              "name": "on",
+              "values": ["1"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "button-function-type",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": "double-press-button-2",
+        "_opts": {
+          "values": [
+            "position-low-absolute-stoppable",
+            "position-high-absolute-stoppable",
+            "position-stop",
+            "position-low-absolute",
+            "position-high-absolute",
+            "position-minus",
+            "position-plus",
+            "rgb-cycle",
+            "rgb-absolute",
+            "cct-minus-percent",
+            "cct-plus-percent",
+            "cct-low-absolute",
+            "cct-high-absolute",
+            "cct-minus",
+            "cct-plus",
+            "brightness-low-absolute",
+            "brightness-high-absolute",
+            "brightness-minus",
+            "brightness-plus",
+            "power-on-off",
+            "power-toggle",
+            "off",
+            "on"
+          ],
+          "categoryValues": [
+            {
+              "name": "position-low-absolute-stoppable",
+              "values": ["23"]
+            },
+            {
+              "name": "position-high-absolute-stoppable",
+              "values": ["22"]
+            },
+            {
+              "name": "position-stop",
+              "values": ["21"]
+            },
+            {
+              "name": "position-low-absolute",
+              "values": ["20"]
+            },
+            {
+              "name": "position-high-absolute",
+              "values": ["19"]
+            },
+            {
+              "name": "position-minus",
+              "values": ["18"]
+            },
+            {
+              "name": "position-plus",
+              "values": ["17"]
+            },
+            {
+              "name": "rgb-cycle",
+              "values": ["16"]
+            },
+            {
+              "name": "rgb-absolute",
+              "values": ["15"]
+            },
+            {
+              "name": "cct-minus-percent",
+              "values": ["14"]
+            },
+            {
+              "name": "cct-plus-percent",
+              "values": ["13"]
+            },
+            {
+              "name": "cct-low-absolute",
+              "values": ["12"]
+            },
+            {
+              "name": "cct-high-absolute",
+              "values": ["11"]
+            },
+            {
+              "name": "cct-minus",
+              "values": ["10"]
+            },
+            {
+              "name": "cct-plus",
+              "values": ["9"]
+            },
+            {
+              "name": "brightness-low-absolute",
+              "values": ["8"]
+            },
+            {
+              "name": "brightness-high-absolute",
+              "values": ["7"]
+            },
+            {
+              "name": "brightness-minus",
+              "values": ["6"]
+            },
+            {
+              "name": "brightness-plus",
+              "values": ["5"]
+            },
+            {
+              "name": "power-on-off",
+              "values": ["4"]
+            },
+            {
+              "name": "power-toggle",
+              "values": ["3"]
+            },
+            {
+              "name": "off",
+              "values": ["2"]
+            },
+            {
+              "name": "on",
+              "values": ["1"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "button-function-type",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": "double-press-button-1",
+        "_opts": {
+          "values": [
+            "position-low-absolute-stoppable",
+            "position-high-absolute-stoppable",
+            "position-stop",
+            "position-low-absolute",
+            "position-high-absolute",
+            "position-minus",
+            "position-plus",
+            "rgb-cycle",
+            "rgb-absolute",
+            "cct-minus-percent",
+            "cct-plus-percent",
+            "cct-low-absolute",
+            "cct-high-absolute",
+            "cct-minus",
+            "cct-plus",
+            "brightness-low-absolute",
+            "brightness-high-absolute",
+            "brightness-minus",
+            "brightness-plus",
+            "power-on-off",
+            "power-toggle",
+            "off",
+            "on"
+          ],
+          "categoryValues": [
+            {
+              "name": "position-low-absolute-stoppable",
+              "values": ["23"]
+            },
+            {
+              "name": "position-high-absolute-stoppable",
+              "values": ["22"]
+            },
+            {
+              "name": "position-stop",
+              "values": ["21"]
+            },
+            {
+              "name": "position-low-absolute",
+              "values": ["20"]
+            },
+            {
+              "name": "position-high-absolute",
+              "values": ["19"]
+            },
+            {
+              "name": "position-minus",
+              "values": ["18"]
+            },
+            {
+              "name": "position-plus",
+              "values": ["17"]
+            },
+            {
+              "name": "rgb-cycle",
+              "values": ["16"]
+            },
+            {
+              "name": "rgb-absolute",
+              "values": ["15"]
+            },
+            {
+              "name": "cct-minus-percent",
+              "values": ["14"]
+            },
+            {
+              "name": "cct-plus-percent",
+              "values": ["13"]
+            },
+            {
+              "name": "cct-low-absolute",
+              "values": ["12"]
+            },
+            {
+              "name": "cct-high-absolute",
+              "values": ["11"]
+            },
+            {
+              "name": "cct-minus",
+              "values": ["10"]
+            },
+            {
+              "name": "cct-plus",
+              "values": ["9"]
+            },
+            {
+              "name": "brightness-low-absolute",
+              "values": ["8"]
+            },
+            {
+              "name": "brightness-high-absolute",
+              "values": ["7"]
+            },
+            {
+              "name": "brightness-minus",
+              "values": ["6"]
+            },
+            {
+              "name": "brightness-plus",
+              "values": ["5"]
+            },
+            {
+              "name": "power-on-off",
+              "values": ["4"]
+            },
+            {
+              "name": "power-toggle",
+              "values": ["3"]
+            },
+            {
+              "name": "off",
+              "values": ["2"]
+            },
+            {
+              "name": "on",
+              "values": ["1"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "button-function-type",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": "button-2",
+        "_opts": {
+          "values": [
+            "position-low-absolute-stoppable",
+            "position-high-absolute-stoppable",
+            "position-stop",
+            "position-low-absolute",
+            "position-high-absolute",
+            "position-minus",
+            "position-plus",
+            "rgb-cycle",
+            "rgb-absolute",
+            "cct-minus-percent",
+            "cct-plus-percent",
+            "cct-low-absolute",
+            "cct-high-absolute",
+            "cct-minus",
+            "cct-plus",
+            "brightness-low-absolute",
+            "brightness-high-absolute",
+            "brightness-minus",
+            "brightness-plus",
+            "power-on-off",
+            "power-toggle",
+            "off",
+            "on"
+          ],
+          "categoryValues": [
+            {
+              "name": "position-low-absolute-stoppable",
+              "values": ["23"]
+            },
+            {
+              "name": "position-high-absolute-stoppable",
+              "values": ["22"]
+            },
+            {
+              "name": "position-stop",
+              "values": ["21"]
+            },
+            {
+              "name": "position-low-absolute",
+              "values": ["20"]
+            },
+            {
+              "name": "position-high-absolute",
+              "values": ["19"]
+            },
+            {
+              "name": "position-minus",
+              "values": ["18"]
+            },
+            {
+              "name": "position-plus",
+              "values": ["17"]
+            },
+            {
+              "name": "rgb-cycle",
+              "values": ["16"]
+            },
+            {
+              "name": "rgb-absolute",
+              "values": ["15"]
+            },
+            {
+              "name": "cct-minus-percent",
+              "values": ["14"]
+            },
+            {
+              "name": "cct-plus-percent",
+              "values": ["13"]
+            },
+            {
+              "name": "cct-low-absolute",
+              "values": ["12"]
+            },
+            {
+              "name": "cct-high-absolute",
+              "values": ["11"]
+            },
+            {
+              "name": "cct-minus",
+              "values": ["10"]
+            },
+            {
+              "name": "cct-plus",
+              "values": ["9"]
+            },
+            {
+              "name": "brightness-low-absolute",
+              "values": ["8"]
+            },
+            {
+              "name": "brightness-high-absolute",
+              "values": ["7"]
+            },
+            {
+              "name": "brightness-minus",
+              "values": ["6"]
+            },
+            {
+              "name": "brightness-plus",
+              "values": ["5"]
+            },
+            {
+              "name": "power-on-off",
+              "values": ["4"]
+            },
+            {
+              "name": "power-toggle",
+              "values": ["3"]
+            },
+            {
+              "name": "off",
+              "values": ["2"]
+            },
+            {
+              "name": "on",
+              "values": ["1"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "button-function-type",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": "button-1",
+        "_opts": {
+          "values": [
+            "position-low-absolute-stoppable",
+            "position-high-absolute-stoppable",
+            "position-stop",
+            "position-low-absolute",
+            "position-high-absolute",
+            "position-minus",
+            "position-plus",
+            "rgb-cycle",
+            "rgb-absolute",
+            "cct-minus-percent",
+            "cct-plus-percent",
+            "cct-low-absolute",
+            "cct-high-absolute",
+            "cct-minus",
+            "cct-plus",
+            "brightness-low-absolute",
+            "brightness-high-absolute",
+            "brightness-minus",
+            "brightness-plus",
+            "power-on-off",
+            "power-toggle",
+            "off",
+            "on"
+          ],
+          "categoryValues": [
+            {
+              "name": "position-low-absolute-stoppable",
+              "values": ["23"]
+            },
+            {
+              "name": "position-high-absolute-stoppable",
+              "values": ["22"]
+            },
+            {
+              "name": "position-stop",
+              "values": ["21"]
+            },
+            {
+              "name": "position-low-absolute",
+              "values": ["20"]
+            },
+            {
+              "name": "position-high-absolute",
+              "values": ["19"]
+            },
+            {
+              "name": "position-minus",
+              "values": ["18"]
+            },
+            {
+              "name": "position-plus",
+              "values": ["17"]
+            },
+            {
+              "name": "rgb-cycle",
+              "values": ["16"]
+            },
+            {
+              "name": "rgb-absolute",
+              "values": ["15"]
+            },
+            {
+              "name": "cct-minus-percent",
+              "values": ["14"]
+            },
+            {
+              "name": "cct-plus-percent",
+              "values": ["13"]
+            },
+            {
+              "name": "cct-low-absolute",
+              "values": ["12"]
+            },
+            {
+              "name": "cct-high-absolute",
+              "values": ["11"]
+            },
+            {
+              "name": "cct-minus",
+              "values": ["10"]
+            },
+            {
+              "name": "cct-plus",
+              "values": ["9"]
+            },
+            {
+              "name": "brightness-low-absolute",
+              "values": ["8"]
+            },
+            {
+              "name": "brightness-high-absolute",
+              "values": ["7"]
+            },
+            {
+              "name": "brightness-minus",
+              "values": ["6"]
+            },
+            {
+              "name": "brightness-plus",
+              "values": ["5"]
+            },
+            {
+              "name": "power-on-off",
+              "values": ["4"]
+            },
+            {
+              "name": "power-toggle",
+              "values": ["3"]
+            },
+            {
+              "name": "off",
+              "values": ["2"]
+            },
+            {
+              "name": "on",
+              "values": ["1"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "position-absolute-value",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "low",
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 100,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "brightness-absolute-value",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "high",
+        "_opts": {
+          "range": {
+            "min": 1,
+            "max": 100,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "brightness-absolute-value",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "low",
+        "_opts": {
+          "range": {
+            "min": 1,
+            "max": 100,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "brightness-step",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "range": {
+            "min": 1,
+            "max": 100,
+            "step": 1
+          }
+        }
+      }
+    ],
+    "children": [],
+    "manufacturerName": "Commercial Electric",
+    "split": null,
+    "version_data": null
+  }
+]

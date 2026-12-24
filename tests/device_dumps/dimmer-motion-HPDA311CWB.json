@@ -1,0 +1,1956 @@
+[
+  {
+    "id": "9910e259-2cf7-4dc3-88b3-6ef8437e54b0",
+    "device_id": "43fd3df0-9275-463b-aefc-ab183537a357",
+    "model": "HPDA311CWB",
+    "device_class": "light",
+    "default_name": "Dimmer",
+    "default_image": "smart-dimmer-icon",
+    "friendly_name": "friendly-device-0",
+    "functions": [
+      {
+        "functionClass": "schedule-pause",
+        "functionInstance": "active",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "49998",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "49998",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "brightness-algorithm",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "logarithmic",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "222",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "linear",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "222",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "abc-receiver-keys",
+        "type": "object",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "abc-receiver-keys",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65080",
+                "format": "abc-manager-key-array"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "abc-state",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "transmitter-and-receiver-initialized",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "4"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "transmitter-initialized",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "uninitialized",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "receiver-initialized",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "receiver-key-mismatch",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "3"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "transmitter-initialized-receiver-key-mismatch",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65076",
+                "value": "5"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "vacation-mode-group",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "group-e",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "49102",
+                "value": "0100EEEEEEEE020BFFFE000BFF010013FFFF0003FF1700053C0201000102006401010000"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "group-b",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "49102",
+                "value": "0100BBBBBBBB020BFFFE000BFF010013FFFF0003FF1700053C0201000102006401010000"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "group-d",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "49102",
+                "value": "0100DDDDDDDD020BFFFE000BFF010013FFFF0003FF1700053C0201000102006401010000"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "no-group",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "49102",
+                "value": "010000000000020BFFFE000BFF010013FFFF0003FF1700053C0201000102006401010000"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "group-c",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "49102",
+                "value": "0100CCCCCCCC020BFFFE000BFF010013FFFF0003FF1700053C0201000102006401010000"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "opt-out",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "49102",
+                "value": ""
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "group-a",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "49102",
+                "value": "0100AAAAAAAA020BFFFE000BFF010013FFFF0003FF1700053C0201000102006401010000"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "dark-threshold",
+        "functionInstance": "dark-threshold",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "dark-threshold",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "207"
+              }
+            ],
+            "range": {
+              "min": 5,
+              "max": 30,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "trim",
+        "functionInstance": "low-trim",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "low-trim",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 50,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "fade-duration",
+        "functionInstance": "fade-on",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "fade-on-duration",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "203"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 60,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "brightness",
+        "type": "numeric",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "brightness",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "2"
+              }
+            ],
+            "range": {
+              "min": 1,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "micro-hub-soul-mates",
+        "type": "string",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "soul-mate",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65073",
+                "format": "string"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "power-off-timer",
+        "type": "numeric",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "timer",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "52"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 1440,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "power",
+        "type": "category",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "1",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "1",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "auto-off-timer",
+        "functionInstance": "auto-off",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "Auto Off Timer",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "50"
+              }
+            ],
+            "range": {
+              "min": 5,
+              "max": 3600,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "grace-period",
+        "functionInstance": "grace-period",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "grace-period",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "51"
+              }
+            ],
+            "range": {
+              "min": 15,
+              "max": 30,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "abc-transmitter-key",
+        "type": "object",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "abc-transmitter-key",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65077",
+                "format": "abc-manager-key-info"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "pir-sensitivity",
+        "functionInstance": "pir",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "pir-sensitivity",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "208"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "double-press-behavior",
+        "functionInstance": "gang-1-on-brightness",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "gang-1-double-press-on-brightness",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "215"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "dark-determination",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "light-sensor",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "200",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "sunrise-sunset",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "200",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "200",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "circuit-mode",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "afero-same-other",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "220",
+                "value": "104"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "afero-other-standard-nondimmable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "220",
+                "value": "205"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "standard-nondimmable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "220",
+                "value": "201"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "afero-unknown",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "220",
+                "value": "101"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "afero-same",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "220",
+                "value": "102"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "default-afero-unknown",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "220",
+                "value": "100"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "default-standard-dimmable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "220",
+                "value": "300"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "afero-same-standard-nondimmable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "220",
+                "value": "203"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "standard-dimmable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "220",
+                "value": "301"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "afero-other",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "220",
+                "value": "103"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "afero-same-standard-dimmable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "220",
+                "value": "204"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "afero-same-standard-unknown",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "220",
+                "value": "202"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "afero-other-standard-dimmable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "220",
+                "value": "302"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "default-standard-nondimmable",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "220",
+                "value": "200"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "led-configuration",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "205",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "205",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "blink",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "205",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "bright-threshold",
+        "functionInstance": "bright-threshold",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "bright-threshold",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "206"
+              }
+            ],
+            "range": {
+              "min": 30,
+              "max": 95,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "sensor-mode",
+        "type": "category",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "manual",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "3",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "auto-off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "3",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "automatic",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "3",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "max-on-time",
+        "functionInstance": "gang-1",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "max-on-time-1",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 1440,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "vacation-mode-enable",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "49101",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "49101",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "trim",
+        "functionInstance": "high-trim",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "high-trim",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202"
+              }
+            ],
+            "range": {
+              "min": 50,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "abc-mode",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "always-transmit",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "221",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "only-transmit-not-connected",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "221",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "fade-duration",
+        "functionInstance": "fade-off",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "fade-off-duration",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "204"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 60,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "double-press-behavior",
+        "functionInstance": "gang-1-off-brightness",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "gang-1-double-press-off-brightness",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "216"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "schedule-pause",
+        "type": "object",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "schedule-pause-time",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "49999",
+                "format": "schedule-pause-time-array"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "schedule-pause",
+        "value": "off",
+        "lastUpdateTime": 0,
+        "functionInstance": "active"
+      },
+      {
+        "functionClass": "brightness-algorithm",
+        "value": "logarithmic",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "abc-receiver-keys",
+        "value": null,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "abc-state",
+        "value": "uninitialized",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "vacation-mode-group",
+        "value": "no-group",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "dark-threshold",
+        "value": 30,
+        "lastUpdateTime": 0,
+        "functionInstance": "dark-threshold"
+      },
+      {
+        "functionClass": "trim",
+        "value": 20,
+        "lastUpdateTime": 0,
+        "functionInstance": "low-trim"
+      },
+      {
+        "functionClass": "fade-duration",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": "fade-on"
+      },
+      {
+        "functionClass": "brightness",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "power-off-timer",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "power",
+        "value": "on",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "auto-off-timer",
+        "value": 120,
+        "lastUpdateTime": 0,
+        "functionInstance": "auto-off"
+      },
+      {
+        "functionClass": "grace-period",
+        "value": 15,
+        "lastUpdateTime": 0,
+        "functionInstance": "grace-period"
+      },
+      {
+        "functionClass": "abc-transmitter-key",
+        "value": null,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "pir-sensitivity",
+        "value": 40,
+        "lastUpdateTime": 0,
+        "functionInstance": "pir"
+      },
+      {
+        "functionClass": "double-press-behavior",
+        "value": 100,
+        "lastUpdateTime": 0,
+        "functionInstance": "gang-1-on-brightness"
+      },
+      {
+        "functionClass": "dark-determination",
+        "value": "light-sensor",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "circuit-mode",
+        "value": "standard-dimmable",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "led-configuration",
+        "value": "blink",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "bright-threshold",
+        "value": 55,
+        "lastUpdateTime": 0,
+        "functionInstance": "bright-threshold"
+      },
+      {
+        "functionClass": "sensor-mode",
+        "value": "automatic",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "max-on-time",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": "gang-1"
+      },
+      {
+        "functionClass": "vacation-mode-enable",
+        "value": "off",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "trim",
+        "value": 100,
+        "lastUpdateTime": 0,
+        "functionInstance": "high-trim"
+      },
+      {
+        "functionClass": "abc-mode",
+        "value": "always-transmit",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "fade-duration",
+        "value": 3,
+        "lastUpdateTime": 0,
+        "functionInstance": "fade-off"
+      },
+      {
+        "functionClass": "double-press-behavior",
+        "value": 20,
+        "lastUpdateTime": 0,
+        "functionInstance": "gang-1-off-brightness"
+      },
+      {
+        "functionClass": "schedule-pause",
+        "value": null,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "8879b4aa-ea23-4964-a84b-bc5e9dba8d7a",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -67,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "f5dea58f-e977-4dc4-9019-1ad6768aa660",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 1,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "fc4b37f1-170f-48be-a92c-e7f6c554d3a9",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [
+      {
+        "functionClass": "available",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "visible",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "direct",
+        "type": "boolean",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "type": "object",
+        "schedulable": null,
+        "functionInstance": "system-device-location",
+        "_opts": {}
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "type": "numeric",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "type": "category",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "not-connected",
+            "pending",
+            "connected",
+            "unknown-failure",
+            "association-failure",
+            "handshake-failed",
+            "echo-failed",
+            "ssid-not-found",
+            "ntp-failed"
+          ],
+          "categoryValues": [
+            {
+              "name": "not-connected",
+              "values": ["0"]
+            },
+            {
+              "name": "pending",
+              "values": ["1"]
+            },
+            {
+              "name": "connected",
+              "values": ["2"]
+            },
+            {
+              "name": "unknown-failure",
+              "values": ["3"]
+            },
+            {
+              "name": "association-failure",
+              "values": ["4"]
+            },
+            {
+              "name": "handshake-failed",
+              "values": ["5"]
+            },
+            {
+              "name": "echo-failed",
+              "values": ["6"]
+            },
+            {
+              "name": "ssid-not-found",
+              "values": ["7"]
+            },
+            {
+              "name": "ntp-failed",
+              "values": ["8"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "type": "string",
+        "schedulable": null,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "schedule-pause",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": "active",
+        "_opts": {
+          "values": ["off", "on"],
+          "categoryValues": [
+            {
+              "name": "off",
+              "values": ["0"]
+            },
+            {
+              "name": "on",
+              "values": ["1"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "brightness-algorithm",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["logarithmic", "linear"],
+          "categoryValues": [
+            {
+              "name": "logarithmic",
+              "values": ["2"]
+            },
+            {
+              "name": "linear",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "abc-receiver-keys",
+        "type": "object",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "abc-state",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "transmitter-and-receiver-initialized",
+            "transmitter-initialized",
+            "uninitialized",
+            "receiver-initialized",
+            "receiver-key-mismatch",
+            "transmitter-initialized-receiver-key-mismatch"
+          ],
+          "categoryValues": [
+            {
+              "name": "transmitter-and-receiver-initialized",
+              "values": ["4"]
+            },
+            {
+              "name": "transmitter-initialized",
+              "values": ["1"]
+            },
+            {
+              "name": "uninitialized",
+              "values": ["0"]
+            },
+            {
+              "name": "receiver-initialized",
+              "values": ["2"]
+            },
+            {
+              "name": "receiver-key-mismatch",
+              "values": ["3"]
+            },
+            {
+              "name": "transmitter-initialized-receiver-key-mismatch",
+              "values": ["5"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "vacation-mode-group",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "group-e",
+            "group-b",
+            "group-d",
+            "no-group",
+            "group-c",
+            "opt-out",
+            "group-a"
+          ],
+          "categoryValues": [
+            {
+              "name": "group-e",
+              "values": [
+                "0100EEEEEEEE020BFFFE000BFF010013FFFF0003FF1700053C0201000102006401010000"
+              ]
+            },
+            {
+              "name": "group-b",
+              "values": [
+                "0100BBBBBBBB020BFFFE000BFF010013FFFF0003FF1700053C0201000102006401010000"
+              ]
+            },
+            {
+              "name": "group-d",
+              "values": [
+                "0100DDDDDDDD020BFFFE000BFF010013FFFF0003FF1700053C0201000102006401010000"
+              ]
+            },
+            {
+              "name": "no-group",
+              "values": [
+                "010000000000020BFFFE000BFF010013FFFF0003FF1700053C0201000102006401010000"
+              ]
+            },
+            {
+              "name": "group-c",
+              "values": [
+                "0100CCCCCCCC020BFFFE000BFF010013FFFF0003FF1700053C0201000102006401010000"
+              ]
+            },
+            {
+              "name": "opt-out",
+              "values": [""]
+            },
+            {
+              "name": "group-a",
+              "values": [
+                "0100AAAAAAAA020BFFFE000BFF010013FFFF0003FF1700053C0201000102006401010000"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "dark-threshold",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "dark-threshold",
+        "_opts": {
+          "range": {
+            "min": 5,
+            "max": 30,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "trim",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "low-trim",
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 50,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "fade-duration",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "fade-on",
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 60,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "brightness",
+        "type": "numeric",
+        "schedulable": true,
+        "functionInstance": null,
+        "_opts": {
+          "range": {
+            "min": 1,
+            "max": 100,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "micro-hub-soul-mates",
+        "type": "string",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "power-off-timer",
+        "type": "numeric",
+        "schedulable": true,
+        "functionInstance": null,
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 1440,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "power",
+        "type": "category",
+        "schedulable": true,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["on", "off"],
+          "categoryValues": [
+            {
+              "name": "on",
+              "values": ["1"]
+            },
+            {
+              "name": "off",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "auto-off-timer",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "auto-off",
+        "_opts": {
+          "range": {
+            "min": 5,
+            "max": 3600,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "grace-period",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "grace-period",
+        "_opts": {
+          "range": {
+            "min": 15,
+            "max": 30,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "abc-transmitter-key",
+        "type": "object",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {}
+      },
+      {
+        "functionClass": "pir-sensitivity",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "pir",
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 100,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "double-press-behavior",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "gang-1-on-brightness",
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 100,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "dark-determination",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["light-sensor", "sunrise-sunset", "off"],
+          "categoryValues": [
+            {
+              "name": "light-sensor",
+              "values": ["0"]
+            },
+            {
+              "name": "sunrise-sunset",
+              "values": ["1"]
+            },
+            {
+              "name": "off",
+              "values": ["2"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "circuit-mode",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": [
+            "afero-same-other",
+            "afero-other-standard-nondimmable",
+            "standard-nondimmable",
+            "afero-unknown",
+            "afero-same",
+            "default-afero-unknown",
+            "default-standard-dimmable",
+            "afero-same-standard-nondimmable",
+            "standard-dimmable",
+            "afero-other",
+            "afero-same-standard-dimmable",
+            "afero-same-standard-unknown",
+            "afero-other-standard-dimmable",
+            "default-standard-nondimmable"
+          ],
+          "categoryValues": [
+            {
+              "name": "afero-same-other",
+              "values": ["104"]
+            },
+            {
+              "name": "afero-other-standard-nondimmable",
+              "values": ["205"]
+            },
+            {
+              "name": "standard-nondimmable",
+              "values": ["201"]
+            },
+            {
+              "name": "afero-unknown",
+              "values": ["101"]
+            },
+            {
+              "name": "afero-same",
+              "values": ["102"]
+            },
+            {
+              "name": "default-afero-unknown",
+              "values": ["100"]
+            },
+            {
+              "name": "default-standard-dimmable",
+              "values": ["300"]
+            },
+            {
+              "name": "afero-same-standard-nondimmable",
+              "values": ["203"]
+            },
+            {
+              "name": "standard-dimmable",
+              "values": ["301"]
+            },
+            {
+              "name": "afero-other",
+              "values": ["103"]
+            },
+            {
+              "name": "afero-same-standard-dimmable",
+              "values": ["204"]
+            },
+            {
+              "name": "afero-same-standard-unknown",
+              "values": ["202"]
+            },
+            {
+              "name": "afero-other-standard-dimmable",
+              "values": ["302"]
+            },
+            {
+              "name": "default-standard-nondimmable",
+              "values": ["200"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "led-configuration",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["on", "off", "blink"],
+          "categoryValues": [
+            {
+              "name": "on",
+              "values": ["1"]
+            },
+            {
+              "name": "off",
+              "values": ["2"]
+            },
+            {
+              "name": "blink",
+              "values": ["0"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "bright-threshold",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "bright-threshold",
+        "_opts": {
+          "range": {
+            "min": 30,
+            "max": 95,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "sensor-mode",
+        "type": "category",
+        "schedulable": true,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["manual", "auto-off", "automatic"],
+          "categoryValues": [
+            {
+              "name": "manual",
+              "values": ["0"]
+            },
+            {
+              "name": "auto-off",
+              "values": ["1"]
+            },
+            {
+              "name": "automatic",
+              "values": ["2"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "max-on-time",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "gang-1",
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 1440,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "vacation-mode-enable",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["off", "on"],
+          "categoryValues": [
+            {
+              "name": "off",
+              "values": ["0"]
+            },
+            {
+              "name": "on",
+              "values": ["1"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "trim",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "high-trim",
+        "_opts": {
+          "range": {
+            "min": 50,
+            "max": 100,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "abc-mode",
+        "type": "category",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {
+          "values": ["always-transmit", "only-transmit-not-connected"],
+          "categoryValues": [
+            {
+              "name": "always-transmit",
+              "values": ["0"]
+            },
+            {
+              "name": "only-transmit-not-connected",
+              "values": ["1"]
+            }
+          ]
+        }
+      },
+      {
+        "functionClass": "fade-duration",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "fade-off",
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 60,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "double-press-behavior",
+        "type": "numeric",
+        "schedulable": false,
+        "functionInstance": "gang-1-off-brightness",
+        "_opts": {
+          "range": {
+            "min": 0,
+            "max": 100,
+            "step": 1
+          }
+        }
+      },
+      {
+        "functionClass": "schedule-pause",
+        "type": "object",
+        "schedulable": false,
+        "functionInstance": null,
+        "_opts": {}
+      }
+    ],
+    "children": [],
+    "manufacturerName": "Commercial Electric",
+    "split": null,
+    "version_data": null
+  }
+]

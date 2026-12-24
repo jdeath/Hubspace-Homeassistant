@@ -46,3 +46,5 @@ call switch.steve_ac_switch turn_on {}
   switch.steve_ac_switch state: "off" -> "on"
 call switch.steve_ac_switch turn_off {}
   nothing
+call switch.steve_ac_switch turn_off after turn_on
+  sent put 67fc0e41-9e20-47b4-b015-cad08df65f7c/state power="off"

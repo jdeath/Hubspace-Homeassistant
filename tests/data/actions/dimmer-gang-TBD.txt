@@ -1,0 +1,21 @@
+cloud ad214a10-c2c2-4e66-8320-0265d7b85947 available=false
+  light.friendly_device_0 state: "off" -> "unavailable"
+cloud ad214a10-c2c2-4e66-8320-0265d7b85947 power|gang-1="on"
+  light.friendly_device_0 brightness: null -> 255
+  light.friendly_device_0 color_mode: null -> "brightness"
+  light.friendly_device_0 state: "off" -> "on"
+call light.friendly_device_0 turn_on {}
+  sent put ad214a10-c2c2-4e66-8320-0265d7b85947/state power|gang-1="on"
+  light.friendly_device_0 brightness: null -> 255
+  light.friendly_device_0 color_mode: null -> "brightness"
+  light.friendly_device_0 state: "off" -> "on"
+call light.friendly_device_0 turn_off {}
+  nothing
+call light.friendly_device_0 turn_off after turn_on
+  sent put ad214a10-c2c2-4e66-8320-0265d7b85947/state power|gang-1="off"
+call light.friendly_device_0 turn_on {"brightness": 100}
+  sent put ad214a10-c2c2-4e66-8320-0265d7b85947/state power|gang-1="on"
+  sent put ad214a10-c2c2-4e66-8320-0265d7b85947/state brightness|gang-1=39
+  light.friendly_device_0 brightness: null -> 99
+  light.friendly_device_0 color_mode: null -> "brightness"
+  light.friendly_device_0 state: "off" -> "on"

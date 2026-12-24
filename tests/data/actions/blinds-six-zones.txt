@@ -1,0 +1,115 @@
+cloud 3e26b24d-bb1b-41b8-a14f-6d79860fb477 available=false
+  cover.friendly_device_0_friendly_device_1 state: "open" -> "unavailable"
+  cover.friendly_device_0_friendly_device_2 state: "open" -> "unavailable"
+  cover.friendly_device_0_friendly_device_3 state: "open" -> "unavailable"
+  cover.friendly_device_0_friendly_device_4 state: "open" -> "unavailable"
+  cover.friendly_device_0_friendly_device_5 state: "open" -> "unavailable"
+  cover.friendly_device_0_friendly_device_6 state: "open" -> "unavailable"
+cloud 893cd2f5-a618-4855-bcff-388ad78f8556 available=false
+  cover.friendly_device_0_friendly_device_1 state: "open" -> "unavailable"
+cloud 893cd2f5-a618-4855-bcff-388ad78f8556 blinds-open|blinds-open-1=0
+  cover.friendly_device_0_friendly_device_1 current_position: 100 -> 0
+  cover.friendly_device_0_friendly_device_1 is_closed: false -> true
+  cover.friendly_device_0_friendly_device_1 state: "open" -> "closed"
+cloud d3c1b4c7-c396-4ffd-8377-a7589da55636 available=false
+  cover.friendly_device_0_friendly_device_2 state: "open" -> "unavailable"
+cloud d3c1b4c7-c396-4ffd-8377-a7589da55636 blinds-open|blinds-open-2=0
+  cover.friendly_device_0_friendly_device_2 current_position: 100 -> 0
+  cover.friendly_device_0_friendly_device_2 is_closed: false -> true
+  cover.friendly_device_0_friendly_device_2 state: "open" -> "closed"
+cloud c0c4fbd8-aa2d-4cb4-ba67-39e4048bd877 available=false
+  cover.friendly_device_0_friendly_device_3 state: "open" -> "unavailable"
+cloud c0c4fbd8-aa2d-4cb4-ba67-39e4048bd877 blinds-open|blinds-open-3=0
+  cover.friendly_device_0_friendly_device_3 current_position: 100 -> 0
+  cover.friendly_device_0_friendly_device_3 is_closed: false -> true
+  cover.friendly_device_0_friendly_device_3 state: "open" -> "closed"
+cloud fc46db0d-4172-4dcf-9ce6-c3ba1b3a2f72 available=false
+  cover.friendly_device_0_friendly_device_4 state: "open" -> "unavailable"
+cloud fc46db0d-4172-4dcf-9ce6-c3ba1b3a2f72 blinds-open|blinds-open-4=0
+  cover.friendly_device_0_friendly_device_4 current_position: 100 -> 0
+  cover.friendly_device_0_friendly_device_4 is_closed: false -> true
+  cover.friendly_device_0_friendly_device_4 state: "open" -> "closed"
+cloud 8d5f10f0-93fa-48a4-a684-37b1806b8712 available=false
+  cover.friendly_device_0_friendly_device_5 state: "open" -> "unavailable"
+cloud 8d5f10f0-93fa-48a4-a684-37b1806b8712 blinds-open|blinds-open-5=0
+  cover.friendly_device_0_friendly_device_5 current_position: 100 -> 0
+  cover.friendly_device_0_friendly_device_5 is_closed: false -> true
+  cover.friendly_device_0_friendly_device_5 state: "open" -> "closed"
+cloud 33ef549d-dd42-413a-b58d-54584fbb175d available=false
+  cover.friendly_device_0_friendly_device_6 state: "open" -> "unavailable"
+cloud 33ef549d-dd42-413a-b58d-54584fbb175d blinds-open|blinds-open-6=0
+  cover.friendly_device_0_friendly_device_6 current_position: 100 -> 0
+  cover.friendly_device_0_friendly_device_6 is_closed: false -> true
+  cover.friendly_device_0_friendly_device_6 state: "open" -> "closed"
+call cover.friendly_device_0_friendly_device_1 open_cover {}
+  sent put 893cd2f5-a618-4855-bcff-388ad78f8556/state blinds-open|blinds-open-1=100
+call cover.friendly_device_0_friendly_device_1 close_cover {}
+  sent put 893cd2f5-a618-4855-bcff-388ad78f8556/state blinds-open|blinds-open-1=0
+  cover.friendly_device_0_friendly_device_1 current_position: 100 -> 0
+  cover.friendly_device_0_friendly_device_1 is_closed: false -> true
+  cover.friendly_device_0_friendly_device_1 state: "open" -> "closed"
+call cover.friendly_device_0_friendly_device_1 stop_cover {}
+  sent put 893cd2f5-a618-4855-bcff-388ad78f8556/state stop-moving="stop"
+call cover.friendly_device_0_friendly_device_1 set_cover_position {"position": 42}
+  sent put 893cd2f5-a618-4855-bcff-388ad78f8556/state blinds-open|blinds-open-1=50
+  cover.friendly_device_0_friendly_device_1 current_position: 100 -> 50
+call cover.friendly_device_0_friendly_device_2 open_cover {}
+  sent put d3c1b4c7-c396-4ffd-8377-a7589da55636/state blinds-open|blinds-open-2=100
+call cover.friendly_device_0_friendly_device_2 close_cover {}
+  sent put d3c1b4c7-c396-4ffd-8377-a7589da55636/state blinds-open|blinds-open-2=0
+  cover.friendly_device_0_friendly_device_2 current_position: 100 -> 0
+  cover.friendly_device_0_friendly_device_2 is_closed: false -> true
+  cover.friendly_device_0_friendly_device_2 state: "open" -> "closed"
+call cover.friendly_device_0_friendly_device_2 stop_cover {}
+  sent put d3c1b4c7-c396-4ffd-8377-a7589da55636/state stop-moving="stop"
+call cover.friendly_device_0_friendly_device_2 set_cover_position {"position": 42}
+  sent put d3c1b4c7-c396-4ffd-8377-a7589da55636/state blinds-open|blinds-open-2=50
+  cover.friendly_device_0_friendly_device_2 current_position: 100 -> 50
+call cover.friendly_device_0_friendly_device_3 open_cover {}
+  sent put c0c4fbd8-aa2d-4cb4-ba67-39e4048bd877/state blinds-open|blinds-open-3=100
+call cover.friendly_device_0_friendly_device_3 close_cover {}
+  sent put c0c4fbd8-aa2d-4cb4-ba67-39e4048bd877/state blinds-open|blinds-open-3=0
+  cover.friendly_device_0_friendly_device_3 current_position: 100 -> 0
+  cover.friendly_device_0_friendly_device_3 is_closed: false -> true
+  cover.friendly_device_0_friendly_device_3 state: "open" -> "closed"
+call cover.friendly_device_0_friendly_device_3 stop_cover {}
+  sent put c0c4fbd8-aa2d-4cb4-ba67-39e4048bd877/state stop-moving="stop"
+call cover.friendly_device_0_friendly_device_3 set_cover_position {"position": 42}
+  sent put c0c4fbd8-aa2d-4cb4-ba67-39e4048bd877/state blinds-open|blinds-open-3=50
+  cover.friendly_device_0_friendly_device_3 current_position: 100 -> 50
+call cover.friendly_device_0_friendly_device_4 open_cover {}
+  sent put fc46db0d-4172-4dcf-9ce6-c3ba1b3a2f72/state blinds-open|blinds-open-4=100
+call cover.friendly_device_0_friendly_device_4 close_cover {}
+  sent put fc46db0d-4172-4dcf-9ce6-c3ba1b3a2f72/state blinds-open|blinds-open-4=0
+  cover.friendly_device_0_friendly_device_4 current_position: 100 -> 0
+  cover.friendly_device_0_friendly_device_4 is_closed: false -> true
+  cover.friendly_device_0_friendly_device_4 state: "open" -> "closed"
+call cover.friendly_device_0_friendly_device_4 stop_cover {}
+  sent put fc46db0d-4172-4dcf-9ce6-c3ba1b3a2f72/state stop-moving="stop"
+call cover.friendly_device_0_friendly_device_4 set_cover_position {"position": 42}
+  sent put fc46db0d-4172-4dcf-9ce6-c3ba1b3a2f72/state blinds-open|blinds-open-4=50
+  cover.friendly_device_0_friendly_device_4 current_position: 100 -> 50
+call cover.friendly_device_0_friendly_device_5 open_cover {}
+  sent put 8d5f10f0-93fa-48a4-a684-37b1806b8712/state blinds-open|blinds-open-5=100
+call cover.friendly_device_0_friendly_device_5 close_cover {}
+  sent put 8d5f10f0-93fa-48a4-a684-37b1806b8712/state blinds-open|blinds-open-5=0
+  cover.friendly_device_0_friendly_device_5 current_position: 100 -> 0
+  cover.friendly_device_0_friendly_device_5 is_closed: false -> true
+  cover.friendly_device_0_friendly_device_5 state: "open" -> "closed"
+call cover.friendly_device_0_friendly_device_5 stop_cover {}
+  sent put 8d5f10f0-93fa-48a4-a684-37b1806b8712/state stop-moving="stop"
+call cover.friendly_device_0_friendly_device_5 set_cover_position {"position": 42}
+  sent put 8d5f10f0-93fa-48a4-a684-37b1806b8712/state blinds-open|blinds-open-5=50
+  cover.friendly_device_0_friendly_device_5 current_position: 100 -> 50
+call cover.friendly_device_0_friendly_device_6 open_cover {}
+  sent put 33ef549d-dd42-413a-b58d-54584fbb175d/state blinds-open|blinds-open-6=100
+call cover.friendly_device_0_friendly_device_6 close_cover {}
+  sent put 33ef549d-dd42-413a-b58d-54584fbb175d/state blinds-open|blinds-open-6=0
+  cover.friendly_device_0_friendly_device_6 current_position: 100 -> 0
+  cover.friendly_device_0_friendly_device_6 is_closed: false -> true
+  cover.friendly_device_0_friendly_device_6 state: "open" -> "closed"
+call cover.friendly_device_0_friendly_device_6 stop_cover {}
+  sent put 33ef549d-dd42-413a-b58d-54584fbb175d/state stop-moving="stop"
+call cover.friendly_device_0_friendly_device_6 set_cover_position {"position": 42}
+  sent put 33ef549d-dd42-413a-b58d-54584fbb175d/state blinds-open|blinds-open-6=50
+  cover.friendly_device_0_friendly_device_6 current_position: 100 -> 50

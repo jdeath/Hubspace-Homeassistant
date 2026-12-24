@@ -136,6 +136,8 @@ call fan.office_fan turn_on {}
   fan.office_fan state: "off" -> "on"
 call fan.office_fan turn_off {}
   nothing
+call fan.office_fan turn_off after turn_on
+  sent put 965cf635-002b-4c94-900b-9933e063b578/state power|fan-power="off"
 call fan.office_fan set_percentage {"percentage": 0}
   nothing
 call fan.office_fan set_percentage {"percentage": 34}
@@ -168,6 +170,8 @@ call fan.office_fan set_preset_mode {"preset_mode": "breeze"}
   fan.office_fan state: "off" -> "on"
 call light.driveway_left turn_on {}
   nothing
+call light.driveway_left turn_on after turn_off
+  sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state power="on"
 call light.driveway_left turn_off {}
   sent put 20a7b6d8-37aa-4b4e-a70e-23b9131d923d/state power="off"
   light.driveway_left brightness: 255 -> null
@@ -288,6 +292,8 @@ call light.driveway_left turn_on {"effect": "focus"}
   light.driveway_left xy_color: [0.349, 0.371] -> [0.21, 0.313]
 call light.driveway_right turn_on {}
   nothing
+call light.driveway_right turn_on after turn_off
+  sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state power="on"
 call light.driveway_right turn_off {}
   sent put 5880057c-d57b-4ad7-bb19-416cfff3866e/state power="off"
   light.driveway_right brightness: 255 -> null
@@ -409,6 +415,8 @@ call light.driveway_right turn_on {"effect": "focus"}
   light.driveway_right xy_color: [0.349, 0.371] -> [0.299, 0.701]
 call light.office_fan turn_on {}
   nothing
+call light.office_fan turn_on after turn_off
+  sent put bc5e86f4-e575-499d-aff8-1a0023be277e/state power|light-power="on"
 call light.office_fan turn_off {}
   sent put bc5e86f4-e575-499d-aff8-1a0023be277e/state power|light-power="off"
   light.office_fan brightness: 204 -> null
@@ -438,3 +446,5 @@ call switch.smart_stake_timer_switch turn_on {}
   switch.smart_stake_timer_switch state: "off" -> "on"
 call switch.smart_stake_timer_switch turn_off {}
   nothing
+call switch.smart_stake_timer_switch turn_off after turn_on
+  sent put aaea5524-0c90-434c-8da0-132cbcb3be74/state power="off"

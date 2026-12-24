@@ -18,6 +18,8 @@ cloud 5240e1d0-958e-4861-a9cd-d273943a0d64 power="off"
   humidifier.server_closet_dehumidifier state: "on" -> "off"
 call humidifier.server_closet_dehumidifier turn_on {}
   nothing
+call humidifier.server_closet_dehumidifier turn_on after turn_off
+  sent put 5240e1d0-958e-4861-a9cd-d273943a0d64/state power="on"
 call humidifier.server_closet_dehumidifier turn_off {}
   sent put 5240e1d0-958e-4861-a9cd-d273943a0d64/state power="off"
   humidifier.server_closet_dehumidifier state: "on" -> "off"

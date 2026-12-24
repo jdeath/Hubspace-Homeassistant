@@ -37,6 +37,8 @@ cloud dd883754-e9f2-4c48-b755-09bf6ce776be color-mode="color"
   light.friendly_device_53 xy_color: [0.365, 0.42] -> [0.413, 0.536]
 call light.friendly_device_53 turn_on {}
   nothing
+call light.friendly_device_53 turn_on after turn_off
+  sent put dd883754-e9f2-4c48-b755-09bf6ce776be/state power="on"
 call light.friendly_device_53 turn_off {}
   sent put dd883754-e9f2-4c48-b755-09bf6ce776be/state power="off"
   light.friendly_device_53 brightness: 128 -> null

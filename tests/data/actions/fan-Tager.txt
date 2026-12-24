@@ -1,0 +1,61 @@
+cloud e6ddeb2f-f049-4c0d-82f1-8f2511319740 available=false
+  fan.friendly_device_0 state: "off" -> "unavailable"
+cloud e6ddeb2f-f049-4c0d-82f1-8f2511319740 toggle|comfort-breeze="enabled"
+  fan.friendly_device_0 preset_mode: null -> "breeze"
+cloud e6ddeb2f-f049-4c0d-82f1-8f2511319740 fan-reverse|fan-reverse="in-progress"
+  fan.friendly_device_0 direction: "forward" -> "reverse"
+cloud e6ddeb2f-f049-4c0d-82f1-8f2511319740 fan-reverse|fan-reverse="reverse"
+  fan.friendly_device_0 direction: "forward" -> "reverse"
+cloud e6ddeb2f-f049-4c0d-82f1-8f2511319740 fan-speed|fan-speed="fan-speed-9-090"
+  fan.friendly_device_0 percentage: 100 -> 88
+cloud e6ddeb2f-f049-4c0d-82f1-8f2511319740 fan-speed|fan-speed="fan-speed-9-080"
+  fan.friendly_device_0 percentage: 100 -> 77
+cloud e6ddeb2f-f049-4c0d-82f1-8f2511319740 fan-speed|fan-speed="fan-speed-9-070"
+  fan.friendly_device_0 percentage: 100 -> 66
+cloud e6ddeb2f-f049-4c0d-82f1-8f2511319740 fan-speed|fan-speed="fan-speed-9-060"
+  fan.friendly_device_0 percentage: 100 -> 55
+cloud e6ddeb2f-f049-4c0d-82f1-8f2511319740 fan-speed|fan-speed="fan-speed-9-050"
+  fan.friendly_device_0 percentage: 100 -> 44
+cloud e6ddeb2f-f049-4c0d-82f1-8f2511319740 fan-speed|fan-speed="fan-speed-9-040"
+  fan.friendly_device_0 percentage: 100 -> 33
+cloud e6ddeb2f-f049-4c0d-82f1-8f2511319740 fan-speed|fan-speed="fan-speed-9-030"
+  fan.friendly_device_0 percentage: 100 -> 22
+cloud e6ddeb2f-f049-4c0d-82f1-8f2511319740 fan-speed|fan-speed="fan-speed-9-020"
+  fan.friendly_device_0 percentage: 100 -> 11
+cloud e6ddeb2f-f049-4c0d-82f1-8f2511319740 power|fan-power="on"
+  fan.friendly_device_0 state: "off" -> "on"
+call fan.friendly_device_0 turn_on {}
+  sent put e6ddeb2f-f049-4c0d-82f1-8f2511319740/state power|fan-power="on"
+  fan.friendly_device_0 state: "off" -> "on"
+call fan.friendly_device_0 turn_off {}
+  nothing
+call fan.friendly_device_0 turn_off after turn_on
+  sent put e6ddeb2f-f049-4c0d-82f1-8f2511319740/state power|fan-power="off"
+call fan.friendly_device_0 set_percentage {"percentage": 0}
+  nothing
+call fan.friendly_device_0 set_percentage {"percentage": 34}
+  sent put e6ddeb2f-f049-4c0d-82f1-8f2511319740/state power|fan-power="on"
+  sent put e6ddeb2f-f049-4c0d-82f1-8f2511319740/state fan-speed|fan-speed="fan-speed-9-050"
+  fan.friendly_device_0 percentage: 100 -> 44
+  fan.friendly_device_0 state: "off" -> "on"
+call fan.friendly_device_0 set_percentage {"percentage": 100}
+  sent put e6ddeb2f-f049-4c0d-82f1-8f2511319740/state power|fan-power="on"
+  fan.friendly_device_0 state: "off" -> "on"
+call fan.friendly_device_0 turn_on {"percentage": 50}
+  sent put e6ddeb2f-f049-4c0d-82f1-8f2511319740/state power|fan-power="on"
+  sent put e6ddeb2f-f049-4c0d-82f1-8f2511319740/state fan-speed|fan-speed="fan-speed-9-060"
+  fan.friendly_device_0 percentage: 100 -> 55
+  fan.friendly_device_0 state: "off" -> "on"
+call fan.friendly_device_0 set_direction {"direction": "forward"}
+  sent put e6ddeb2f-f049-4c0d-82f1-8f2511319740/state power|fan-power="on"
+  fan.friendly_device_0 state: "off" -> "on"
+call fan.friendly_device_0 set_direction {"direction": "reverse"}
+  sent put e6ddeb2f-f049-4c0d-82f1-8f2511319740/state power|fan-power="on"
+  sent put e6ddeb2f-f049-4c0d-82f1-8f2511319740/state fan-reverse|fan-reverse="reverse"
+  fan.friendly_device_0 direction: "forward" -> "reverse"
+  fan.friendly_device_0 state: "off" -> "on"
+call fan.friendly_device_0 set_preset_mode {"preset_mode": "breeze"}
+  sent put e6ddeb2f-f049-4c0d-82f1-8f2511319740/state power|fan-power="on"
+  sent put e6ddeb2f-f049-4c0d-82f1-8f2511319740/state toggle|comfort-breeze="enabled"
+  fan.friendly_device_0 preset_mode: null -> "breeze"
+  fan.friendly_device_0 state: "off" -> "on"

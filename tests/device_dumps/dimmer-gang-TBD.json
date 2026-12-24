@@ -1,0 +1,443 @@
+[
+  {
+    "id": "ad214a10-c2c2-4e66-8320-0265d7b85947",
+    "device_id": "b574ad7a-025c-41b1-9ae6-cbc031e4e82f",
+    "model": "TBD",
+    "device_class": "switch",
+    "default_name": "Smart Dimmer",
+    "default_image": "slide-dimmer-icon",
+    "friendly_name": "friendly-device-0",
+    "functions": [
+      {
+        "functionClass": "power",
+        "functionInstance": "gang-1",
+        "type": "category",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "10",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "10",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "fade-duration",
+        "functionInstance": "gang-1-fade-off",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "fade-off-duration",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "204"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 60,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "brightness",
+        "functionInstance": "gang-1",
+        "type": "numeric",
+        "schedulable": true,
+        "values": [
+          {
+            "name": "brightness",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "20"
+              }
+            ],
+            "range": {
+              "min": 1,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "timer",
+        "functionInstance": "gang-1",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "timer",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "52"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 1440,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "double-press-behavior",
+        "functionInstance": "gang-1-on-brightness",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "gang-1-double-press-on-brightness",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "215"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "trim",
+        "functionInstance": "gang-1-high-trim",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "high-trim",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "202"
+              }
+            ],
+            "range": {
+              "min": 50,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "double-press-behavior",
+        "functionInstance": "gang-1-off-brightness",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "gang-1-double-press-off-brightness",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "216"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 100,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "max-on-time",
+        "functionInstance": "gang-1",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "max-on-time-1",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "101"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 1440,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "led-configuration",
+        "type": "category",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "off",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "205",
+                "value": "2"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "blink",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "205",
+                "value": "0"
+              }
+            ],
+            "range": {}
+          },
+          {
+            "name": "on",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "205",
+                "value": "1"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "fade-duration",
+        "functionInstance": "gang-1-fade-on",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "fade-on-duration",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "203"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 60,
+              "step": 1
+            }
+          }
+        ]
+      },
+      {
+        "functionClass": "micro-hub-soul-mates",
+        "type": "string",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "soul-mate",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "65073",
+                "format": "string"
+              }
+            ],
+            "range": {}
+          }
+        ]
+      },
+      {
+        "functionClass": "trim",
+        "functionInstance": "gang-1-low-trim",
+        "type": "numeric",
+        "schedulable": false,
+        "values": [
+          {
+            "name": "low-trim",
+            "deviceValues": [
+              {
+                "type": "attribute",
+                "key": "201"
+              }
+            ],
+            "range": {
+              "min": 0,
+              "max": 50,
+              "step": 1
+            }
+          }
+        ]
+      }
+    ],
+    "states": [
+      {
+        "functionClass": "power",
+        "value": "off",
+        "lastUpdateTime": 0,
+        "functionInstance": "gang-1"
+      },
+      {
+        "functionClass": "fade-duration",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": "gang-1-fade-off"
+      },
+      {
+        "functionClass": "brightness",
+        "value": 100,
+        "lastUpdateTime": 0,
+        "functionInstance": "gang-1"
+      },
+      {
+        "functionClass": "timer",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": "gang-1"
+      },
+      {
+        "functionClass": "double-press-behavior",
+        "value": 100,
+        "lastUpdateTime": 0,
+        "functionInstance": "gang-1-on-brightness"
+      },
+      {
+        "functionClass": "trim",
+        "value": 100,
+        "lastUpdateTime": 0,
+        "functionInstance": "gang-1-high-trim"
+      },
+      {
+        "functionClass": "double-press-behavior",
+        "value": 20,
+        "lastUpdateTime": 0,
+        "functionInstance": "gang-1-off-brightness"
+      },
+      {
+        "functionClass": "max-on-time",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": "gang-1"
+      },
+      {
+        "functionClass": "led-configuration",
+        "value": "blink",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "fade-duration",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": "gang-1-fade-on"
+      },
+      {
+        "functionClass": "trim",
+        "value": 20,
+        "lastUpdateTime": 0,
+        "functionInstance": "gang-1-low-trim"
+      },
+      {
+        "functionClass": "wifi-ssid",
+        "value": "1c37fd36-00ba-4045-be9b-7d4c2619701c",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-rssi",
+        "value": -60,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-steady-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-setup-state",
+        "value": "connected",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "wifi-mac-address",
+        "value": "432a16a1-cbef-467a-97e3-f7a076c04046",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "geo-coordinates",
+        "value": {
+          "geo-coordinates": {
+            "latitude": "0",
+            "longitude": "0"
+          }
+        },
+        "lastUpdateTime": 0,
+        "functionInstance": "system-device-location"
+      },
+      {
+        "functionClass": "scheduler-flags",
+        "value": 0,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "available",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "visible",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "direct",
+        "value": true,
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      },
+      {
+        "functionClass": "ble-mac-address",
+        "value": "21ace77a-9275-4cfe-9d1d-0ec3cb13290a",
+        "lastUpdateTime": 0,
+        "functionInstance": null
+      }
+    ],
+    "capabilities": [],
+    "children": [],
+    "manufacturerName": "Commercial Electric",
+    "split": null,
+    "version_data": null
+  }
+]

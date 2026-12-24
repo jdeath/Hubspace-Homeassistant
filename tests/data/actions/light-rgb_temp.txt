@@ -19,6 +19,8 @@ call light.friendly_device_0 turn_on {}
   light.friendly_device_0 xy_color: null -> [0.374, 0.453]
 call light.friendly_device_0 turn_off {}
   nothing
+call light.friendly_device_0 turn_off after turn_on
+  sent put cbd4d0e7-c703-42b0-8cc8-f774d39e202c/state power="off"
 call light.friendly_device_0 turn_on {"brightness": 100}
   sent put cbd4d0e7-c703-42b0-8cc8-f774d39e202c/state power="on"
   sent put cbd4d0e7-c703-42b0-8cc8-f774d39e202c/state brightness=39

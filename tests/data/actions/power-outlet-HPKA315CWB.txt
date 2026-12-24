@@ -1,0 +1,21 @@
+cloud c921cca6-05b4-408d-a0b7-e2ec18ecb1f0 available=false
+  switch.friendly_device_0_outlet_1 state: "off" -> "unavailable"
+  switch.friendly_device_0_outlet_2 state: "off" -> "unavailable"
+cloud c921cca6-05b4-408d-a0b7-e2ec18ecb1f0 toggle|outlet-2="on"
+  switch.friendly_device_0_outlet_2 state: "off" -> "on"
+cloud c921cca6-05b4-408d-a0b7-e2ec18ecb1f0 toggle|outlet-1="on"
+  switch.friendly_device_0_outlet_1 state: "off" -> "on"
+call switch.friendly_device_0_outlet_1 turn_on {}
+  sent put c921cca6-05b4-408d-a0b7-e2ec18ecb1f0/state toggle|outlet-1="on"
+  switch.friendly_device_0_outlet_1 state: "off" -> "on"
+call switch.friendly_device_0_outlet_1 turn_off {}
+  nothing
+call switch.friendly_device_0_outlet_1 turn_off after turn_on
+  sent put c921cca6-05b4-408d-a0b7-e2ec18ecb1f0/state toggle|outlet-1="off"
+call switch.friendly_device_0_outlet_2 turn_on {}
+  sent put c921cca6-05b4-408d-a0b7-e2ec18ecb1f0/state toggle|outlet-2="on"
+  switch.friendly_device_0_outlet_2 state: "off" -> "on"
+call switch.friendly_device_0_outlet_2 turn_off {}
+  nothing
+call switch.friendly_device_0_outlet_2 turn_off after turn_on
+  sent put c921cca6-05b4-408d-a0b7-e2ec18ecb1f0/state toggle|outlet-2="off"

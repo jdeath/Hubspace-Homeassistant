@@ -83,6 +83,8 @@ call fan.friendly_device_2 set_preset_mode {"preset_mode": "breeze"}
   nothing
 call light.friendly_device_2 turn_on {}
   nothing
+call light.friendly_device_2 turn_on after turn_off
+  sent put 3a0c5015-c19d-417f-8e08-e71cd5bc221b/state power|light-power="on"
 call light.friendly_device_2 turn_off {}
   sent put 3a0c5015-c19d-417f-8e08-e71cd5bc221b/state power|light-power="off"
   light.friendly_device_2 brightness: 115 -> null

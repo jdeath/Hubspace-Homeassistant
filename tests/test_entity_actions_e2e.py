@@ -49,6 +49,12 @@ MAIN_PLATFORMS = (
     "switch",
     "valve",
 )
+OPPOSITES = {
+    "turn_on": "turn_off",
+    "turn_off": "turn_on",
+    "open_valve": "close_valve",
+    "close_valve": "open_valve",
+}
 # Enough to see that options are told apart without listing every effect
 MAX_OPTIONS = 8
 
@@ -278,7 +284,7 @@ def cloud_changes(raw: list[dict]) -> Iterator[tuple[str, list[dict]]]:
 @pytest.mark.parametrize("dump", DUMPS)
 async def test_actions(dump, mocked_entry, mocker, request):
     """Cloud updates and Home Assistant actions do what is committed."""
-    if dump in ("fan-ZandraFan.json", "hs_data.json"):
+    if dump in ("fan-ZandraFan.json", "fan-ceiling-52133.json", "hs_data.json"):
         request.applymarker(
             pytest.mark.xfail(
                 raises=ValueError,
@@ -297,6 +303,12 @@ async def test_actions(dump, mocked_entry, mocker, request):
         outcome = await recorder.run(recorder.call(name, service, data))
         lines.append(f"call {name} {service} {json.dumps(data)}")
         lines += outcome or ["nothing"]
+        if not outcome and not data and service in OPPOSITES:
+            # It is already in that state, so start from the other one
+            lines.append(f"call {name} {service} after {OPPOSITES[service]}")
+            await recorder.call(name, OPPOSITES[service], {})
+            await recorder.settle()
+            lines += await recorder.run(recorder.call(name, service, {}))
     actual = [
         line if line.startswith(("cloud ", "call ")) else f"  {line}" for line in lines
     ]

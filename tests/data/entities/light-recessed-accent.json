@@ -1,0 +1,67 @@
+{
+  "button.hubspace_api_username_generate_debug": {
+    "unique_id": "username-anon",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Debug"
+    }
+  },
+  "button.hubspace_api_username_generate_raw": {
+    "unique_id": "username-raw",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "unknown",
+    "attributes": {
+      "friendly_name": "hubspace-username Generate Raw"
+    }
+  },
+  "light.friendly_device_0_main": {
+    "unique_id": "c881ade7-2d4a-4c71-b144-2741749b0cf3-light-main",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "brightness": null,
+      "color_mode": null,
+      "color_temp_kelvin": null,
+      "friendly_name": "friendly-device-0 main",
+      "hs_color": null,
+      "max_color_temp_kelvin": 6500,
+      "min_color_temp_kelvin": 2700,
+      "rgb_color": null,
+      "supported_color_modes": ["color_temp", "rgb"],
+      "supported_features": 0,
+      "xy_color": null
+    }
+  },
+  "light.friendly_device_0_trim": {
+    "unique_id": "c881ade7-2d4a-4c71-b144-2741749b0cf3-light-trim",
+    "entity_category": null,
+    "disabled_by": null,
+    "state": "off",
+    "attributes": {
+      "brightness": null,
+      "color_mode": null,
+      "friendly_name": "friendly-device-0 trim",
+      "hs_color": null,
+      "rgb_color": null,
+      "supported_color_modes": ["rgb", "white"],
+      "supported_features": 0,
+      "xy_color": null
+    }
+  },
+  "sensor.friendly_device_0_wifi_rssi": {
+    "unique_id": "c881ade7-2d4a-4c71-b144-2741749b0cf3.wifi-rssi",
+    "entity_category": "diagnostic",
+    "disabled_by": null,
+    "state": "-40",
+    "attributes": {
+      "device_class": "signal_strength",
+      "friendly_name": "friendly-device-0 wifi-rssi",
+      "state_class": "measurement",
+      "unit_of_measurement": "dB"
+    }
+  }
+}

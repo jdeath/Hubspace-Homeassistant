@@ -1,0 +1,128 @@
+cloud c881ade7-2d4a-4c71-b144-2741749b0cf3 available=false
+  light.friendly_device_0_main state: "off" -> "unavailable"
+  light.friendly_device_0_trim state: "off" -> "unavailable"
+cloud c881ade7-2d4a-4c71-b144-2741749b0cf3 power|main="on"
+  light.friendly_device_0_main brightness: null -> 125
+  light.friendly_device_0_main color_mode: null -> "color_temp"
+  light.friendly_device_0_main color_temp_kelvin: null -> 2700
+  light.friendly_device_0_main hs_color: null -> [28.395, 65.723]
+  light.friendly_device_0_main rgb_color: null -> [167, 255, 87]
+  light.friendly_device_0_main state: "off" -> "on"
+  light.friendly_device_0_main xy_color: null -> [0.388, 0.525]
+cloud c881ade7-2d4a-4c71-b144-2741749b0cf3 power|trim="on"
+  light.friendly_device_0_trim brightness: null -> 255
+  light.friendly_device_0_trim color_mode: null -> "rgb"
+  light.friendly_device_0_trim hs_color: null -> [30.622, 94.51]
+  light.friendly_device_0_trim rgb_color: null -> [137, 14, 255]
+  light.friendly_device_0_trim state: "off" -> "on"
+  light.friendly_device_0_trim xy_color: null -> [0.383, 0.598]
+call light.friendly_device_0_main turn_on {}
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state power|main="on"
+  light.friendly_device_0_main brightness: null -> 125
+  light.friendly_device_0_main color_mode: null -> "color_temp"
+  light.friendly_device_0_main color_temp_kelvin: null -> 2700
+  light.friendly_device_0_main hs_color: null -> [28.395, 65.723]
+  light.friendly_device_0_main rgb_color: null -> [167, 255, 87]
+  light.friendly_device_0_main state: "off" -> "on"
+  light.friendly_device_0_main xy_color: null -> [0.388, 0.525]
+call light.friendly_device_0_main turn_off {}
+  nothing
+call light.friendly_device_0_main turn_off after turn_on
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state power|main="off"
+call light.friendly_device_0_main turn_on {"brightness": 100}
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state power|main="on"
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state brightness|main=39
+  light.friendly_device_0_main brightness: null -> 99
+  light.friendly_device_0_main color_mode: null -> "color_temp"
+  light.friendly_device_0_main color_temp_kelvin: null -> 2700
+  light.friendly_device_0_main hs_color: null -> [28.395, 65.723]
+  light.friendly_device_0_main rgb_color: null -> [167, 255, 87]
+  light.friendly_device_0_main state: "off" -> "on"
+  light.friendly_device_0_main xy_color: null -> [0.388, 0.525]
+call light.friendly_device_0_main turn_on {"color_temp_kelvin": 2700}
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state power|main="on"
+  light.friendly_device_0_main brightness: null -> 125
+  light.friendly_device_0_main color_mode: null -> "color_temp"
+  light.friendly_device_0_main color_temp_kelvin: null -> 2700
+  light.friendly_device_0_main hs_color: null -> [28.395, 65.723]
+  light.friendly_device_0_main rgb_color: null -> [167, 255, 87]
+  light.friendly_device_0_main state: "off" -> "on"
+  light.friendly_device_0_main xy_color: null -> [0.388, 0.525]
+call light.friendly_device_0_main turn_on {"color_temp_kelvin": 6500}
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state power|main="on"
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state color-temperature|main="6500"
+  light.friendly_device_0_main brightness: null -> 125
+  light.friendly_device_0_main color_mode: null -> "color_temp"
+  light.friendly_device_0_main color_temp_kelvin: null -> 6500
+  light.friendly_device_0_main hs_color: null -> [1.944, 49.231]
+  light.friendly_device_0_main rgb_color: null -> [250, 254, 255]
+  light.friendly_device_0_main state: "off" -> "on"
+  light.friendly_device_0_main xy_color: null -> [0.326, 0.333]
+call light.friendly_device_0_main turn_on {"rgb_color": [10, 20, 30]}
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state power|main="on"
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state color-rgb|main={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state color-mode|main="color"
+  light.friendly_device_0_main brightness: null -> 125
+  light.friendly_device_0_main color_mode: null -> "rgb"
+  light.friendly_device_0_main hs_color: null -> [210.0, 66.667]
+  light.friendly_device_0_main rgb_color: null -> [10, 20, 30]
+  light.friendly_device_0_main state: "off" -> "on"
+  light.friendly_device_0_main xy_color: null -> [0.211, 0.25]
+call light.friendly_device_0_main turn_on {"rgb_color": [10, 20, 30], "brightness": 100}
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state power|main="on"
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state color-rgb|main={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state color-mode|main="color"
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state brightness|main=39
+  light.friendly_device_0_main brightness: null -> 99
+  light.friendly_device_0_main color_mode: null -> "rgb"
+  light.friendly_device_0_main hs_color: null -> [210.0, 66.667]
+  light.friendly_device_0_main rgb_color: null -> [10, 20, 30]
+  light.friendly_device_0_main state: "off" -> "on"
+  light.friendly_device_0_main xy_color: null -> [0.211, 0.25]
+call light.friendly_device_0_trim turn_on {}
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state power|trim="on"
+  light.friendly_device_0_trim brightness: null -> 255
+  light.friendly_device_0_trim color_mode: null -> "rgb"
+  light.friendly_device_0_trim hs_color: null -> [30.622, 94.51]
+  light.friendly_device_0_trim rgb_color: null -> [137, 14, 255]
+  light.friendly_device_0_trim state: "off" -> "on"
+  light.friendly_device_0_trim xy_color: null -> [0.383, 0.598]
+call light.friendly_device_0_trim turn_off {}
+  nothing
+call light.friendly_device_0_trim turn_off after turn_on
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state power|trim="off"
+call light.friendly_device_0_trim turn_on {"brightness": 100}
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state power|trim="on"
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state brightness|trim=39
+  light.friendly_device_0_trim brightness: null -> 99
+  light.friendly_device_0_trim color_mode: null -> "rgb"
+  light.friendly_device_0_trim hs_color: null -> [30.622, 94.51]
+  light.friendly_device_0_trim rgb_color: null -> [137, 14, 255]
+  light.friendly_device_0_trim state: "off" -> "on"
+  light.friendly_device_0_trim xy_color: null -> [0.383, 0.598]
+call light.friendly_device_0_trim turn_on {"rgb_color": [10, 20, 30]}
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state power|trim="on"
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state color-rgb|trim={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  light.friendly_device_0_trim brightness: null -> 255
+  light.friendly_device_0_trim color_mode: null -> "rgb"
+  light.friendly_device_0_trim hs_color: null -> [210.0, 66.667]
+  light.friendly_device_0_trim rgb_color: null -> [10, 20, 30]
+  light.friendly_device_0_trim state: "off" -> "on"
+  light.friendly_device_0_trim xy_color: null -> [0.211, 0.25]
+call light.friendly_device_0_trim turn_on {"rgb_color": [10, 20, 30], "brightness": 100}
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state power|trim="on"
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state color-rgb|trim={"color-rgb": {"b": 30, "g": 20, "r": 10}}
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state brightness|trim=39
+  light.friendly_device_0_trim brightness: null -> 99
+  light.friendly_device_0_trim color_mode: null -> "rgb"
+  light.friendly_device_0_trim hs_color: null -> [210.0, 66.667]
+  light.friendly_device_0_trim rgb_color: null -> [10, 20, 30]
+  light.friendly_device_0_trim state: "off" -> "on"
+  light.friendly_device_0_trim xy_color: null -> [0.211, 0.25]
+call light.friendly_device_0_trim turn_on {"white": 100}
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state power|trim="on"
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state color-mode|trim="white"
+  sent put c881ade7-2d4a-4c71-b144-2741749b0cf3/state brightness|trim=39
+  light.friendly_device_0_trim brightness: null -> 99
+  light.friendly_device_0_trim color_mode: null -> "white"
+  light.friendly_device_0_trim state: "off" -> "on"

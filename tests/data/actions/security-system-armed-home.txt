@@ -1,0 +1,27 @@
+cloud 874f8749-ee50-4489-8626-b2c8b220e300 available=false
+  alarm_control_panel.friendly_device_0 state: "armed_home" -> "unavailable"
+cloud 874f8749-ee50-4489-8626-b2c8b220e300 alarm-state="arm-away"
+  alarm_control_panel.friendly_device_0 state: "armed_home" -> "armed_away"
+cloud 874f8749-ee50-4489-8626-b2c8b220e300 alarm-state="learning"
+  alarm_control_panel.friendly_device_0 state: "armed_home" -> "unknown"
+cloud 874f8749-ee50-4489-8626-b2c8b220e300 alarm-state="alarming"
+  alarm_control_panel.friendly_device_0 state: "armed_home" -> "triggered"
+cloud 874f8749-ee50-4489-8626-b2c8b220e300 alarm-state="alarming-sos"
+  alarm_control_panel.friendly_device_0 state: "armed_home" -> "triggered"
+cloud 874f8749-ee50-4489-8626-b2c8b220e300 alarm-state="arm-started-stay"
+  alarm_control_panel.friendly_device_0 state: "armed_home" -> "arming"
+cloud 874f8749-ee50-4489-8626-b2c8b220e300 alarm-state="disarmed"
+  alarm_control_panel.friendly_device_0 state: "armed_home" -> "disarmed"
+cloud 874f8749-ee50-4489-8626-b2c8b220e300 alarm-state="triggered"
+  alarm_control_panel.friendly_device_0 state: "armed_home" -> "pending"
+cloud 874f8749-ee50-4489-8626-b2c8b220e300 alarm-state="arm-started-away"
+  alarm_control_panel.friendly_device_0 state: "armed_home" -> "arming"
+call alarm_control_panel.friendly_device_0 alarm_arm_home {}
+  sent put 874f8749-ee50-4489-8626-b2c8b220e300/state siren-action={"security-siren-action": {"command": 4, "resultCode": 0}}
+call alarm_control_panel.friendly_device_0 alarm_arm_away {}
+  sent put 874f8749-ee50-4489-8626-b2c8b220e300/state siren-action={"security-siren-action": {"command": 2, "resultCode": 0}}
+call alarm_control_panel.friendly_device_0 alarm_trigger {}
+  sent put 874f8749-ee50-4489-8626-b2c8b220e300/state siren-action={"security-siren-action": {"command": 5, "resultCode": 0}}
+call alarm_control_panel.friendly_device_0 alarm_disarm {"code": "1234"}
+  sent put 874f8749-ee50-4489-8626-b2c8b220e300/state disarm="1234"
+  raised HomeAssistantError: Request failed: Disarm PIN was not accepted
