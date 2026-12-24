@@ -1,0 +1,252 @@
+{
+  "dump": "thermostat.json",
+  "device": 0,
+  "issue": 143,
+  "steps": [
+    {
+      "changes": [
+        {
+          "functionClass": "temperature-units",
+          "functionInstance": null,
+          "value": "fahrenheit"
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "fan-mode",
+          "functionInstance": null,
+          "value": "intermittent"
+        },
+        {
+          "functionClass": "fan-runtime-in-intermittent-mode",
+          "functionInstance": null,
+          "value": 10
+        },
+        {
+          "functionClass": "mode",
+          "functionInstance": null,
+          "value": "fan"
+        },
+        {
+          "functionClass": "run-mode",
+          "functionInstance": null,
+          "value": "hold"
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "current-temp",
+          "value": 21.60000610351562
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "heating-target",
+          "value": 21.0
+        },
+        {
+          "functionClass": "temperature-units",
+          "functionInstance": null,
+          "value": "fahrenheit"
+        }
+      ],
+      "missing": [["move-to-preset", null]]
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "current-fan-state",
+          "functionInstance": null,
+          "value": "on"
+        },
+        {
+          "functionClass": "fan-mode",
+          "functionInstance": null,
+          "value": "on"
+        },
+        {
+          "functionClass": "fan-runtime-in-intermittent-mode",
+          "functionInstance": null,
+          "value": 10
+        },
+        {
+          "functionClass": "mode",
+          "functionInstance": null,
+          "value": "fan"
+        },
+        {
+          "functionClass": "run-mode",
+          "functionInstance": null,
+          "value": "hold"
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "current-temp",
+          "value": 21.10000610351562
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "heating-target",
+          "value": 21.0
+        },
+        {
+          "functionClass": "temperature-units",
+          "functionInstance": null,
+          "value": "fahrenheit"
+        }
+      ],
+      "missing": [["move-to-preset", null]]
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "fan-runtime-in-intermittent-mode",
+          "functionInstance": null,
+          "value": 10
+        },
+        {
+          "functionClass": "run-mode",
+          "functionInstance": null,
+          "value": "hold"
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "current-temp",
+          "value": 21.10000610351562
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "heating-target",
+          "value": 21.0
+        },
+        {
+          "functionClass": "temperature-units",
+          "functionInstance": null,
+          "value": "fahrenheit"
+        }
+      ],
+      "missing": [["move-to-preset", null]]
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "current-fan-state",
+          "functionInstance": null,
+          "value": "on"
+        },
+        {
+          "functionClass": "current-system-state",
+          "functionInstance": null,
+          "value": "heating"
+        },
+        {
+          "functionClass": "fan-runtime-in-intermittent-mode",
+          "functionInstance": null,
+          "value": 10
+        },
+        {
+          "functionClass": "run-mode",
+          "functionInstance": null,
+          "value": "hold"
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "current-temp",
+          "value": 21.10000610351562
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "heating-target",
+          "value": 22.0
+        },
+        {
+          "functionClass": "temperature-units",
+          "functionInstance": null,
+          "value": "fahrenheit"
+        }
+      ],
+      "missing": [["move-to-preset", null]]
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "current-fan-state",
+          "functionInstance": null,
+          "value": "on"
+        },
+        {
+          "functionClass": "fan-mode",
+          "functionInstance": null,
+          "value": "on"
+        },
+        {
+          "functionClass": "fan-runtime-in-intermittent-mode",
+          "functionInstance": null,
+          "value": 10
+        },
+        {
+          "functionClass": "run-mode",
+          "functionInstance": null,
+          "value": "hold"
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "current-temp",
+          "value": 21.10000610351562
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "heating-target",
+          "value": 21.0
+        },
+        {
+          "functionClass": "temperature-units",
+          "functionInstance": null,
+          "value": "fahrenheit"
+        }
+      ],
+      "missing": [["move-to-preset", null]]
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "fan-runtime-in-intermittent-mode",
+          "functionInstance": null,
+          "value": 10
+        },
+        {
+          "functionClass": "run-mode",
+          "functionInstance": null,
+          "value": "hold"
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "auto-cooling-target",
+          "value": 26.66665649414062
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "auto-heating-target",
+          "value": 18.33332824707031
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "current-temp",
+          "value": 19.80000305175781
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "heating-target",
+          "value": 15.5
+        },
+        {
+          "functionClass": "temperature-units",
+          "functionInstance": null,
+          "value": "fahrenheit"
+        }
+      ],
+      "missing": [["move-to-preset", null]]
+    }
+  ]
+}

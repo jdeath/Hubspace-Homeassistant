@@ -1,0 +1,157 @@
+{
+  "dump": "portable-ac-f.json",
+  "device": 0,
+  "issue": 162,
+  "steps": [
+    {
+      "changes": [
+        {
+          "functionClass": "power",
+          "functionInstance": null,
+          "value": "on"
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "cooling-target",
+          "value": 22.0
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "current-temp",
+          "value": 37.5
+        },
+        {
+          "functionClass": "timer",
+          "functionInstance": null,
+          "value": 30
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "power",
+          "functionInstance": null,
+          "value": "on"
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "cooling-target",
+          "value": 22.0
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "current-temp",
+          "value": 36.5
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "power",
+          "functionInstance": null,
+          "value": "on"
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "cooling-target",
+          "value": 23.0
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "current-temp",
+          "value": 37.5
+        },
+        {
+          "functionClass": "timer",
+          "functionInstance": null,
+          "value": 90
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "power",
+          "functionInstance": null,
+          "value": "on"
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "cooling-target",
+          "value": 22.0
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "current-temp",
+          "value": 37.5
+        },
+        {
+          "functionClass": "timer",
+          "functionInstance": null,
+          "value": 90
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "power",
+          "functionInstance": null,
+          "value": "on"
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "cooling-target",
+          "value": 24.5
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "current-temp",
+          "value": 30.5
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "power",
+          "functionInstance": null,
+          "value": "on"
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "cooling-target",
+          "value": 24.0
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "current-temp",
+          "value": 30.5
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "temperature",
+          "functionInstance": "cooling-target",
+          "value": 22.0
+        },
+        {
+          "functionClass": "temperature",
+          "functionInstance": "current-temp",
+          "value": 35.0
+        }
+      ],
+      "missing": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "dump": "light-globe-flood-pir.json",
+  "device": 0,
+  "issue": 254,
+  "steps": [
+    {
+      "changes": [],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "brightness",
+          "functionInstance": null,
+          "value": 100
+        },
+        {
+          "functionClass": "motion-detection",
+          "functionInstance": "motion-detection",
+          "value": "no-motion"
+        }
+      ],
+      "missing": []
+    }
+  ]
+}

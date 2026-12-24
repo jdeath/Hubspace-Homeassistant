@@ -1,0 +1,26 @@
+{
+  "dump": "fan-ceiling-52133.json",
+  "device": 1,
+  "issue": 272,
+  "steps": [
+    {
+      "changes": [
+        {
+          "functionClass": "fan-speed",
+          "functionInstance": "fan-speed",
+          "value": "fan-speed-075"
+        },
+        {
+          "functionClass": "power",
+          "functionInstance": "fan-power",
+          "value": "on"
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [],
+      "missing": []
+    }
+  ]
+}

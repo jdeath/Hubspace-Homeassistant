@@ -1,0 +1,498 @@
+{
+  "dump": "security-system-disarmed.json",
+  "device": 0,
+  "issue": 168,
+  "steps": [
+    {
+      "changes": [
+        {
+          "functionClass": "battery-level",
+          "functionInstance": null,
+          "value": 5
+        },
+        {
+          "functionClass": "bypass-allowed",
+          "functionInstance": null,
+          "value": "now-allowed"
+        },
+        {
+          "functionClass": "disarmed-by",
+          "functionInstance": null,
+          "value": "pin-1"
+        },
+        {
+          "functionClass": "history-event",
+          "functionInstance": null,
+          "value": "sensor-triggered"
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-3",
+          "value": null
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-5",
+          "value": null
+        },
+        {
+          "functionClass": "sensor-state",
+          "functionInstance": "sensor-2",
+          "value": {
+            "security-sensor-state": {
+              "deviceType": 2,
+              "tampered": 0,
+              "triggered": 1,
+              "missing": 0,
+              "versionBuild": 3,
+              "versionMajor": 2,
+              "versionMinor": 0,
+              "batteryLevel": 100
+            }
+          }
+        },
+        {
+          "functionClass": "sensor-state",
+          "functionInstance": "sensor-3",
+          "value": null
+        },
+        {
+          "functionClass": "sensor-state",
+          "functionInstance": "sensor-5",
+          "value": null
+        },
+        {
+          "functionClass": "siren-action",
+          "functionInstance": null,
+          "value": {
+            "security-siren-action": {
+              "resultCode": 0,
+              "command": 4
+            }
+          }
+        },
+        {
+          "functionClass": "temporary-bypass-time",
+          "functionInstance": null,
+          "value": 60
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "alarm-state",
+          "functionInstance": null,
+          "value": "triggered"
+        },
+        {
+          "functionClass": "battery-level",
+          "functionInstance": null,
+          "value": 100
+        },
+        {
+          "functionClass": "disarmed-by",
+          "functionInstance": null,
+          "value": "pin-1"
+        },
+        {
+          "functionClass": "history-event",
+          "functionInstance": null,
+          "value": "sensor-triggered"
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-1",
+          "value": {
+            "security-sensor-config-v2": {
+              "chirpMode": 1,
+              "triggerType": 3,
+              "bypassType": 0
+            }
+          }
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-2",
+          "value": {
+            "security-sensor-config-v2": {
+              "chirpMode": 0,
+              "triggerType": 1,
+              "bypassType": 0
+            }
+          }
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-3",
+          "value": {
+            "security-sensor-config-v2": {
+              "chirpMode": 1,
+              "triggerType": 3,
+              "bypassType": 0
+            }
+          }
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-4",
+          "value": {
+            "security-sensor-config-v2": {
+              "chirpMode": 1,
+              "triggerType": 2,
+              "bypassType": 0
+            }
+          }
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-5",
+          "value": {
+            "security-sensor-config-v2": {
+              "chirpMode": 0,
+              "triggerType": 3,
+              "bypassType": 0
+            }
+          }
+        },
+        {
+          "functionClass": "sensor-state",
+          "functionInstance": "sensor-5",
+          "value": {
+            "security-sensor-state": {
+              "deviceType": 1,
+              "tampered": 0,
+              "triggered": 1,
+              "missing": 0,
+              "versionBuild": 2,
+              "versionMajor": 2,
+              "versionMinor": 0,
+              "batteryLevel": 100
+            }
+          }
+        },
+        {
+          "functionClass": "siren-action",
+          "functionInstance": null,
+          "value": {
+            "security-siren-action": {
+              "resultCode": 0,
+              "command": 4
+            }
+          }
+        },
+        {
+          "functionClass": "volume",
+          "functionInstance": "siren",
+          "value": "volume-00"
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "battery-level",
+          "functionInstance": null,
+          "value": 100
+        },
+        {
+          "functionClass": "disarmed-by",
+          "functionInstance": null,
+          "value": "pin-1"
+        },
+        {
+          "functionClass": "history-event",
+          "functionInstance": null,
+          "value": "sensor-triggered"
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-1",
+          "value": {
+            "security-sensor-config-v2": {
+              "chirpMode": 1,
+              "triggerType": 3,
+              "bypassType": 0
+            }
+          }
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-2",
+          "value": {
+            "security-sensor-config-v2": {
+              "chirpMode": 0,
+              "triggerType": 1,
+              "bypassType": 1
+            }
+          }
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-3",
+          "value": {
+            "security-sensor-config-v2": {
+              "chirpMode": 1,
+              "triggerType": 3,
+              "bypassType": 0
+            }
+          }
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-4",
+          "value": {
+            "security-sensor-config-v2": {
+              "chirpMode": 1,
+              "triggerType": 2,
+              "bypassType": 0
+            }
+          }
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-5",
+          "value": null
+        },
+        {
+          "functionClass": "sensor-state",
+          "functionInstance": "sensor-2",
+          "value": {
+            "security-sensor-state": {
+              "deviceType": 2,
+              "tampered": 1,
+              "triggered": 1,
+              "missing": 0,
+              "versionBuild": 3,
+              "versionMajor": 2,
+              "versionMinor": 0,
+              "batteryLevel": 100
+            }
+          }
+        },
+        {
+          "functionClass": "sensor-state",
+          "functionInstance": "sensor-5",
+          "value": null
+        },
+        {
+          "functionClass": "siren-action",
+          "functionInstance": null,
+          "value": {
+            "security-siren-action": {
+              "resultCode": 0,
+              "command": 4
+            }
+          }
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "alarm-state",
+          "functionInstance": null,
+          "value": "arm-stay"
+        },
+        {
+          "functionClass": "disarmed-by",
+          "functionInstance": null,
+          "value": "pin-1"
+        },
+        {
+          "functionClass": "siren-action",
+          "functionInstance": null,
+          "value": {
+            "security-siren-action": {
+              "resultCode": 0,
+              "command": 4
+            }
+          }
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "alarm-state",
+          "functionInstance": null,
+          "value": "arm-started-stay"
+        },
+        {
+          "functionClass": "arm-exit-delay",
+          "functionInstance": "stay",
+          "value": 120
+        },
+        {
+          "functionClass": "disarmed-by",
+          "functionInstance": null,
+          "value": "pin-1"
+        },
+        {
+          "functionClass": "siren-action",
+          "functionInstance": null,
+          "value": {
+            "security-siren-action": {
+              "resultCode": 0,
+              "command": 4
+            }
+          }
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "battery-level",
+          "functionInstance": null,
+          "value": 90
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-1",
+          "value": {
+            "security-sensor-config-v2": {
+              "chirpMode": 1,
+              "triggerType": 3,
+              "bypassType": 1
+            }
+          }
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-5",
+          "value": {
+            "security-sensor-config-v2": {
+              "chirpMode": 0,
+              "triggerType": 1,
+              "bypassType": 3
+            }
+          }
+        },
+        {
+          "functionClass": "siren-action",
+          "functionInstance": null,
+          "value": {
+            "security-siren-action": {
+              "resultCode": 0,
+              "command": 7
+            }
+          }
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "battery-level",
+          "functionInstance": null,
+          "value": 90
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-5",
+          "value": {
+            "security-sensor-config-v2": {
+              "chirpMode": 0,
+              "triggerType": 1,
+              "bypassType": 3
+            }
+          }
+        },
+        {
+          "functionClass": "siren-action",
+          "functionInstance": null,
+          "value": {
+            "security-siren-action": {
+              "resultCode": 0,
+              "command": 7
+            }
+          }
+        },
+        {
+          "functionClass": "temporary-bypass-time",
+          "functionInstance": null,
+          "value": 10
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "battery-level",
+          "functionInstance": null,
+          "value": 90
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-5",
+          "value": {
+            "security-sensor-config-v2": {
+              "chirpMode": 0,
+              "triggerType": 1,
+              "bypassType": 3
+            }
+          }
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "battery-level",
+          "functionInstance": null,
+          "value": 90
+        },
+        {
+          "functionClass": "history-event",
+          "functionInstance": null,
+          "value": "sensor-removed-door-window"
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-1",
+          "value": null
+        },
+        {
+          "functionClass": "sensor-config",
+          "functionInstance": "sensor-5",
+          "value": {
+            "security-sensor-config-v2": {
+              "chirpMode": 0,
+              "triggerType": 1,
+              "bypassType": 3
+            }
+          }
+        },
+        {
+          "functionClass": "sensor-state",
+          "functionInstance": "sensor-1",
+          "value": null
+        },
+        {
+          "functionClass": "siren-action",
+          "functionInstance": null,
+          "value": {
+            "security-siren-action": {
+              "resultCode": 0,
+              "command": 7
+            }
+          }
+        }
+      ],
+      "missing": []
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "dump": "rgbw-led-strip.json",
+  "device": 0,
+  "issue": 148,
+  "steps": [
+    {
+      "changes": [
+        {
+          "functionClass": "color-mode",
+          "functionInstance": null,
+          "value": "color"
+        },
+        {
+          "functionClass": "color-rgb",
+          "functionInstance": null,
+          "value": {
+            "color-rgb": {
+              "r": 255,
+              "b": 255,
+              "g": 255
+            }
+          }
+        },
+        {
+          "functionClass": "color-sequence",
+          "functionInstance": "custom",
+          "value": "christmas"
+        },
+        {
+          "functionClass": "color-sequence",
+          "functionInstance": "preset",
+          "value": "jump-7"
+        },
+        {
+          "functionClass": "restore-values",
+          "functionInstance": null,
+          "value": "restored"
+        },
+        {
+          "functionClass": "speed",
+          "functionInstance": "color-sequence",
+          "value": 1
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "color-mode",
+          "functionInstance": null,
+          "value": "color"
+        },
+        {
+          "functionClass": "color-rgb",
+          "functionInstance": null,
+          "value": {
+            "color-rgb": {
+              "r": 255,
+              "b": 250,
+              "g": 254
+            }
+          }
+        },
+        {
+          "functionClass": "color-sequence",
+          "functionInstance": "custom",
+          "value": "christmas"
+        },
+        {
+          "functionClass": "color-sequence",
+          "functionInstance": "preset",
+          "value": "jump-7"
+        },
+        {
+          "functionClass": "restore-values",
+          "functionInstance": null,
+          "value": "restored"
+        },
+        {
+          "functionClass": "speed",
+          "functionInstance": "color-sequence",
+          "value": 1
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "color-mode",
+          "functionInstance": null,
+          "value": "color"
+        },
+        {
+          "functionClass": "color-rgb",
+          "functionInstance": null,
+          "value": {
+            "color-rgb": {
+              "r": 255,
+              "b": 0,
+              "g": 0
+            }
+          }
+        },
+        {
+          "functionClass": "color-sequence",
+          "functionInstance": "custom",
+          "value": "christmas"
+        },
+        {
+          "functionClass": "color-sequence",
+          "functionInstance": "preset",
+          "value": "jump-7"
+        },
+        {
+          "functionClass": "restore-values",
+          "functionInstance": null,
+          "value": "restored"
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "color-rgb",
+          "functionInstance": null,
+          "value": {
+            "color-rgb": {
+              "r": 255,
+              "b": 0,
+              "g": 0
+            }
+          }
+        },
+        {
+          "functionClass": "color-sequence",
+          "functionInstance": "custom",
+          "value": "christmas"
+        },
+        {
+          "functionClass": "color-sequence",
+          "functionInstance": "preset",
+          "value": "jump-7"
+        },
+        {
+          "functionClass": "restore-values",
+          "functionInstance": null,
+          "value": "restored"
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "color-mode",
+          "functionInstance": null,
+          "value": "color"
+        },
+        {
+          "functionClass": "color-rgb",
+          "functionInstance": null,
+          "value": {
+            "color-rgb": {
+              "r": 255,
+              "b": 250,
+              "g": 254
+            }
+          }
+        },
+        {
+          "functionClass": "color-sequence",
+          "functionInstance": "custom",
+          "value": "christmas"
+        },
+        {
+          "functionClass": "color-sequence",
+          "functionInstance": "preset",
+          "value": "jump-7"
+        },
+        {
+          "functionClass": "restore-values",
+          "functionInstance": null,
+          "value": "restored"
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "color-rgb",
+          "functionInstance": null,
+          "value": {
+            "color-rgb": {
+              "r": 255,
+              "b": 141,
+              "g": 193
+            }
+          }
+        },
+        {
+          "functionClass": "color-sequence",
+          "functionInstance": "custom",
+          "value": "christmas"
+        },
+        {
+          "functionClass": "color-sequence",
+          "functionInstance": "preset",
+          "value": "custom"
+        },
+        {
+          "functionClass": "speed",
+          "functionInstance": "color-sequence",
+          "value": 1
+        }
+      ],
+      "missing": []
+    }
+  ]
+}

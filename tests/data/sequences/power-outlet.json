@@ -1,0 +1,21 @@
+{
+  "dump": "power-outlet-stake.json",
+  "device": 2,
+  "issue": 117,
+  "steps": [
+    {
+      "changes": [
+        {
+          "functionClass": "power",
+          "functionInstance": "primary",
+          "value": "off"
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [],
+      "missing": []
+    }
+  ]
+}

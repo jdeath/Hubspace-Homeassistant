@@ -1,0 +1,89 @@
+{
+  "dump": "hs_data.json",
+  "device": 1,
+  "issue": 143,
+  "steps": [
+    {
+      "changes": [
+        {
+          "functionClass": "color-mode",
+          "functionInstance": null,
+          "value": "color"
+        },
+        {
+          "functionClass": "color-sequence",
+          "functionInstance": "custom",
+          "value": "christmas"
+        },
+        {
+          "functionClass": "color-temperature",
+          "functionInstance": null,
+          "value": 2700
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "color-rgb",
+          "functionInstance": null,
+          "value": {
+            "color-rgb": {
+              "r": 0,
+              "b": 0,
+              "g": 255
+            }
+          }
+        },
+        {
+          "functionClass": "color-temperature",
+          "functionInstance": null,
+          "value": 3000
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "color-sequence",
+          "functionInstance": "custom",
+          "value": "christmas"
+        },
+        {
+          "functionClass": "color-temperature",
+          "functionInstance": null,
+          "value": 2700
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "brightness",
+          "functionInstance": null,
+          "value": 67
+        },
+        {
+          "functionClass": "color-rgb",
+          "functionInstance": null,
+          "value": {
+            "color-rgb": {
+              "r": 139,
+              "b": 0,
+              "g": 0
+            }
+          }
+        },
+        {
+          "functionClass": "color-temperature",
+          "functionInstance": null,
+          "value": 3000
+        }
+      ],
+      "missing": []
+    }
+  ]
+}

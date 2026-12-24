@@ -1,0 +1,111 @@
+{
+  "dump": "light-with-trim.json",
+  "device": 0,
+  "issue": 225,
+  "steps": [
+    {
+      "changes": [
+        {
+          "functionClass": "brightness",
+          "functionInstance": "global",
+          "value": 10
+        },
+        {
+          "functionClass": "brightness",
+          "functionInstance": "main",
+          "value": 74
+        },
+        {
+          "functionClass": "brightness",
+          "functionInstance": "trim",
+          "value": 10
+        },
+        {
+          "functionClass": "color-mode",
+          "functionInstance": "trim",
+          "value": "color"
+        },
+        {
+          "functionClass": "color-rgb",
+          "functionInstance": "main",
+          "value": {
+            "color-rgb": {
+              "r": 58,
+              "b": 255,
+              "g": 28
+            }
+          }
+        },
+        {
+          "functionClass": "color-rgb",
+          "functionInstance": "trim",
+          "value": {
+            "color-rgb": {
+              "r": 0,
+              "b": 255,
+              "g": 255
+            }
+          }
+        },
+        {
+          "functionClass": "power",
+          "functionInstance": "main",
+          "value": "off"
+        },
+        {
+          "functionClass": "power",
+          "functionInstance": "trim",
+          "value": "on"
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "color-mode",
+          "functionInstance": "trim",
+          "value": "color"
+        },
+        {
+          "functionClass": "color-rgb",
+          "functionInstance": "main",
+          "value": {
+            "color-rgb": {
+              "r": 255,
+              "b": 0,
+              "g": 255
+            }
+          }
+        },
+        {
+          "functionClass": "color-rgb",
+          "functionInstance": "trim",
+          "value": {
+            "color-rgb": {
+              "r": 255,
+              "b": 14,
+              "g": 137
+            }
+          }
+        },
+        {
+          "functionClass": "color-temperature",
+          "functionInstance": "main",
+          "value": 2700
+        },
+        {
+          "functionClass": "power",
+          "functionInstance": "global",
+          "value": "off"
+        },
+        {
+          "functionClass": "power",
+          "functionInstance": "main",
+          "value": "off"
+        }
+      ],
+      "missing": []
+    }
+  ]
+}

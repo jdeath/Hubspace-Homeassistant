@@ -1,0 +1,62 @@
+{
+  "dump": "door-lock-TBD.json",
+  "device": 0,
+  "issue": 143,
+  "steps": [
+    {
+      "changes": [
+        {
+          "functionClass": "battery-level",
+          "functionInstance": null,
+          "value": 75
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "battery-level",
+          "functionInstance": null,
+          "value": 75
+        },
+        {
+          "functionClass": "keypad-unlock",
+          "functionInstance": null,
+          "value": "admin-pin"
+        },
+        {
+          "functionClass": "last-event",
+          "functionInstance": null,
+          "value": "manual-unlock-success"
+        },
+        {
+          "functionClass": "lock-control",
+          "functionInstance": null,
+          "value": "unlocked"
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "battery-level",
+          "functionInstance": null,
+          "value": 70
+        },
+        {
+          "functionClass": "last-event",
+          "functionInstance": null,
+          "value": "manual-unlock-success"
+        },
+        {
+          "functionClass": "lock-control",
+          "functionInstance": null,
+          "value": "unlocked"
+        }
+      ],
+      "missing": []
+    }
+  ]
+}

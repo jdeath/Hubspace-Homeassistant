@@ -83,6 +83,11 @@ UPDATE_ENTITIES=1 uv run tox -e <pyXXX-haYYYYMM> -- tests/test_entity_actions_e2
 entity is back after a normal poll. It takes about two minutes and needs no update for
 a new dump.
 
+`tests/test_device_sequences_e2e.py` replays dumps that owners took one after another
+while changing their device: arming the alarm, removing a sensor and adding it again.
+However a device got into a state, its entities have to look the same.
+`tests/data/sequences/` holds copies of the files in aioafero.
+
 ## Overview
 
 Tests use [tox](https://tox.wiki/) with one environment per supported **Home Assistant release month**. Each environment installs:

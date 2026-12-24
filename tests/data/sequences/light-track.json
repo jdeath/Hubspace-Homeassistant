@@ -1,0 +1,77 @@
+{
+  "dump": "light-track-night-light.json",
+  "device": 0,
+  "issue": 253,
+  "steps": [
+    {
+      "changes": [
+        {
+          "functionClass": "color-mode",
+          "functionInstance": null,
+          "value": "white"
+        },
+        {
+          "functionClass": "color-rgb",
+          "functionInstance": null,
+          "value": {
+            "color-rgb": {
+              "r": 255,
+              "b": 242,
+              "g": 0
+            }
+          }
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "brightness",
+          "functionInstance": null,
+          "value": 5
+        },
+        {
+          "functionClass": "color-mode",
+          "functionInstance": null,
+          "value": "sequence"
+        },
+        {
+          "functionClass": "color-sequence",
+          "functionInstance": "custom",
+          "value": "nightlight"
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "color-mode",
+          "functionInstance": null,
+          "value": "night-light"
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [],
+      "missing": []
+    },
+    {
+      "changes": [
+        {
+          "functionClass": "color-sequence",
+          "functionInstance": "custom",
+          "value": "nightlight"
+        },
+        {
+          "functionClass": "power",
+          "functionInstance": null,
+          "value": "off"
+        }
+      ],
+      "missing": []
+    }
+  ]
+}

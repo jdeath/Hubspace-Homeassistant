@@ -1,0 +1,21 @@
+{
+  "dump": "blinds-six-zones.json",
+  "device": 1,
+  "issue": 272,
+  "steps": [
+    {
+      "changes": [
+        {
+          "functionClass": "blinds-open",
+          "functionInstance": "blinds-open-1",
+          "value": 0
+        }
+      ],
+      "missing": []
+    },
+    {
+      "changes": [],
+      "missing": []
+    }
+  ]
+}
